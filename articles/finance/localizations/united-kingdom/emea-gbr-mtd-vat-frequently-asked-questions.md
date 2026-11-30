@@ -6,7 +6,7 @@ ms.author: egolub
 ms.topic: faq
 ms.custom: 
   - bap-template
-ms.date: 05/12/2026
+ms.date: 11/30/2026
 ms.reviewer: johnmichalak
 ms.search.region: United Kingdom
 ms.search.validFrom: 2025-03-25
@@ -120,5 +120,28 @@ make sure you're using the following version ER configurations:
 - MTD VAT web request headers format (UK), version 46.**47**, under the Electronic Messages framework model
 - MTD VAT return response importing JSON (UK), version 46.**13**, under the Electronic Messages framework model
 - MTD VAT interoperation (UK), version 31.**10**, under the Tax declaration model
+
+## 9. I get a "code is invalid" error when I retrieve VAT obligations. What should I do?
+
+When you retrieve VAT obligations, the request to HMRC fails with the following error: `{"error":"invalid_request","error_description":"code is invalid"}`.
+
+This error usually occurs when the VAT registration number that Finance sends to HMRC isn't linked to the user ID and password that were used to sign in to the HMRC portal and get the authorization code. The VAT registration number, user ID, and password must belong to the same HMRC user, both when you test with HMRC's sandbox and in production.
+
+To fix the issue, follow these steps:
+
+1. Go to **Tax** \> **Setup** \> **Electronic messages** \> **Electronic message processing**, and select the processing that you use:
+
+    - **UK MTD VAT TEST** – For testing interoperation with HMRC's sandbox.
+    - **UK MTD VAT returns** – For interoperation with HMRC's production environment.
+
+1. On the **Message additional fields** FastTab, check the value of the **Tax registration number** field:
+
+    - **Sandbox testing** – The field must contain the VAT registration number of the same HMRC test user whose user ID and password you use to get the authorization code. If you create a new test user, update the field with the VAT registration number of that test user. For more information, see [Obtain test user credentials](emea-gbr-mtd-vat-integration-sandbox.md#user).
+    - **Production** – The field must contain the VAT registration number that's linked to the HMRC online account (Government Gateway account) whose user ID and password you sign in with. If the field is blank, Finance uses the registration ID of the legal entity that's associated with the **VAT ID** registration category. For more information, see [Set up the VAT registration number for the company that reports VAT](emea-gbr-mtd-vat-integration-setup.md#vrn).
+
+1. Retrieve the VAT obligations again. When the system redirects you to the HMRC portal, sign in with the user ID and password that are linked to the VAT registration number from the previous step, and then paste the new authorization code in Finance.
+
+> [!NOTE]
+> An authorization code is valid for only 10 minutes. If the code expires before you paste it in Finance, retrieve the VAT obligations again to get a new authorization code.
 
 [!INCLUDE[footer-include](../../../includes/footer-banner.md)]
