@@ -2,7 +2,7 @@
 title: Electronic invoicing for Poland
 description: Learn how to get started with electronic invoicing for Poland in Microsoft Dynamics 365 Finance.
 author: ikondratenko
-ms.date: 08/06/2026
+ms.date: 11/30/2026
 ms.update-cycle: 180-days
 ms.topic: how-to
 ms.collection:
@@ -206,6 +206,8 @@ To review and update the **Polish electronic invoice (PL)** electronic invoicing
 
 1. On the **Setups** tab, in the grid, select the **Import vendor invoices derived** feature setup and select **Edit**.
 1. On the **Import channel** tab, in the **Parameters** section, in the **Value** field for the **Start Date** parameter, enter the date starting from which the import is to be performed.
+   > [!IMPORTANT]
+   > The date must be entered in the **MM/DD/YYYY** format. All inbound invoices issued earlier this date will be skipped during the import process.
 1. On the **Applicability rules** tab, in the **Set up applicability rule** section, for the line with the **Channel** field, make sure that the previously defined [import channel name](#ImpChn) is defined in the **Value** field.
 1. <a id="OutputFile"></a>On the **Variables** tab, make a note of the **OutputFile** name, because you use it in later configuration steps.
 1. Select **Save**, and close the page.

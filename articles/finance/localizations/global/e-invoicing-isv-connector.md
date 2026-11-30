@@ -4,7 +4,7 @@ description: Learn how to configure and use the Electronic Invoicing service ISV
 author: ikondratenko
 ms.author: ikondratenko
 ms.topic: concept-article
-ms.date: 11/05/2026
+ms.date: 11/30/2026
 ms.reviewer: johnmichalak
 ms.collection: get-started
 ms.search.region: Global
@@ -153,9 +153,11 @@ To learn more about electronic invoicing for a specific country or region, selec
 | Costa Rica | [Get started with Electronic invoicing for Costa Rica](../iberoamerica/ltm-costa-rica-ei-connect-configuration.md) |
 | France | [Electronic invoicing for France](../france/emea-fra-einv-ereport.md)|
 | Denmark | [Use electronic invoicing for Denmark](../denmark/gs-e-invoicing-dk-get-started.md)|
+| France | [Electronic invoicing for France](../france/emea-fra-einv-ereport.md)|
 | Panama | [Get started with Electronic invoicing for Panama](../iberoamerica/ltm-panama-ei-connec-configuration.md) |
 | Paraguay |  [Get started with electronic invoicing for Paraguay](../iberoamerica/ltm-paraguay-electronic-invoice-configuration.md). |
 | Singapore | [Electronic invoicing for Singapore](../singapore/apac-singapore-electronic-invoices.md) |
+| UAE | [Electronic invoicing for United Arab Emirates](../mea/uae-e-invoicing.md) |
 | Uruguay | [Get started with Electronic invoicing for Uruguay](../iberoamerica/ltm-uruguay-electronic-invoice-configuration.md) |
 
 ## Additional resources

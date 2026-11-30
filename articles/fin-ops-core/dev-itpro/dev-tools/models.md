@@ -4,7 +4,8 @@ description: Learn about the concept of models and packages, including outlines 
 author: josaw1
 ms.author: johnmichalak
 ms.topic: concept-article
-ms.date: 03/30/2026
+ms.date: 11/30/2026
+ai-usage: ai-assisted
 ms.reviewer: johnmichalak
 audience: Developer
 ms.search.region: Global
@@ -65,11 +66,35 @@ This process generates a graph of all packages that the selected model depends o
 
 ## Deleting a model
 
-In a development or test environment, follow these steps to delete a model.
+The procedure you should use for deleting a model depends on whether you use a unified developer environment or a local development environment. Both methods are described in the following sections.
+
+### Delete a model from a unified developer environment
+
+Deleting a local model folder doesn't remove the model from the cloud runtime. Use **Delete Models from Online Environment** in Visual Studio to remove custom packages from the connected unified developer environment.
+
+Although the command name refers to models, you select packages for deletion. Removing a package removes all the models in that package from the online environment, not just an individual model.
+
+To delete a model from a unified developer environment, follow these steps:
+
+1. In Visual Studio, select **Tools** > **Connect to Dataverse**, and connect to the unified developer environment that contains the models to remove.
+1. Select **Extensions** > **Dynamics 365** > **Configure Metadata**, and verify that the active configuration includes the packages to remove and their dependencies. Packages can be in **Folder for your own custom metadata** or **Folders for reference metadata**.
+1. Select **Extensions** > **Dynamics 365** > **Deploy** > **Delete Models from Online Environment**.
+1. In the **Delete packages from online environment** dialog, use the search box under **Packages** to find each package, and select its checkbox.
+1. Review **Referencing Packages**. Select every package that references a selected package, including any further referencing packages, so that the full dependency chain is selected. The **Delete** button is available only when at least one package and all its referencing packages are selected. If you need to keep a referencing package, close the dialog, remove its dependency, build and deploy the updated package, and then retry.
+1. Review the complete selection, and select **Delete** to start the operation. The dialog closes after submitting the request. Closing the dialog doesn't mean that deletion has finished.
+1. Open the **Output** window, and select **FinOps Cloud Runtime** to monitor progress. Wait for the operation to complete successfully before starting another operation. If it fails, review the messages and the operation logs linked from the output.
+1. Run database synchronization separately. The deletion command doesn't request database synchronization. Select **Extensions** > **Dynamics 365** > **Synchronize Database** to synchronize all remaining models, and wait for synchronization to complete.
+1. Open the finance and operations app, and verify that the remaining customizations work as expected.
+
+If the dialog shows **No custom extension packages are available.**, check the active metadata configuration and the package folders on your development computer.
+
+For more information about connections, metadata configurations, and operation logs, see [Workflow to write, deploy, debug, and troubleshoot X++ code across multiple environments](/power-platform/developer/unified-experience/finance-operations-innerloop).
+
+### Delete a model from a local development environment
 
 The following steps assume the local model store folder is `C:\AOSService\PackagesLocalDirectory` and your model is named `MyModel1`.
 
-If your model belongs to its own package, such as an extension package with no other models in the package:
+If your model belongs to its own package, such as an extension package with no other models in the package, to delete it, follow these steps:
 
 1. Close all instances of Visual Studio.
 1. Stop the following services: AOS web service and Batch Management service.
