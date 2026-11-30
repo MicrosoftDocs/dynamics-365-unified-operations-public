@@ -4,7 +4,7 @@ description: Learn about the release schedule for proactive quality updates (PQU
 author: rashmansur
 ms.author: sharmaaarsh
 ms.topic: article
-ms.date: 10/13/2026
+ms.date: 11/30/2026
 ms.custom: bap-template
 ms.reviewer: johnmichalak
 ms.search.region: Global
@@ -73,7 +73,7 @@ The following table shows the high-level train schedule. It includes a descripti
 | 10.0.47 PQU-14 | October 7, 2026 | October 7, 2026 to October 31, 2026| Completed | 10.0.2527.227 | 7.0.7858.178 |
 | 10.0.47 PQU-15 | October 21, 2026 | October 21, 2026 to November 14, 2026| Completed | 10.0.2527.237 | 7.0.7858.180 |
 | 10.0.47 PQU-16 | November 4, 2026 | November 4, 2026 to November 28, 2026| Canceled* | 10.0.2527.246 | 7.0.7858.181 |
-| 10.0.47 PQU-17 | November 25, 2026 | November 25, 2026 to December 19, 2026| Canceled* | | |
+| 10.0.47 PQU-17 | November 25, 2026 | November 25, 2026 to December 19, 2026| Canceled* | 10.0.2527.257 | 7.0.7858.185 |
 | 10.0.48 PQU-1 | July 8, 2026 | July 8, 2026 to August 1, 2026| Completed | 10.0.2645.81 | 7.0.7996.74 |
 | 10.0.48 PQU-2 | July 22, 2026 | July 22, 2026 to August 15, 2026| Completed | 10.0.2645.90 | 7.0.7996.81 |
 | 10.0.48 PQU-3 | August 5, 2026 | August 5, 2026 to August 29, 2026| Completed | 10.0.2645.99 | 7.0.7996.88 |
@@ -82,9 +82,9 @@ The following table shows the high-level train schedule. It includes a descripti
 | 10.0.48 PQU-6 | September 16, 2026 | September 16, 2026 to October 10, 2026| Completed | 10.0.2645.136 | 7.0.7996.119 |
 | 10.0.48 PQU-7 | September 30, 2026 | September 30, 2026 to October 24, 2026| Completed | 10.0.2645.147 | 7.0.7996.122 |
 | 10.0.48 PQU-8 | October 14, 2026 | October 14, 2026 to November 7, 2026| Completed | 10.0.2645.158 | 7.0.7996.126 |
-| 10.0.48 PQU-9 | October 28, 2026 | October 28, 2026 to November 21, 2026| In-Progress | 10.0.2645.169 | 7.0.7996.131 |
+| 10.0.48 PQU-9 | October 28, 2026 | October 28, 2026 to November 21, 2026| Completed | 10.0.2645.169 | 7.0.7996.131 |
 | 10.0.48 PQU-10 | November 11, 2026 | November 11, 2026 to December 5, 2026| Canceled* | 10.0.2645.178 | 7.0.7996.137 |
-| 10.0.48 PQU-11 | November 25, 2026 | November 25, 2026 to December 19, 2026| Canceled* | | |
+| 10.0.48 PQU-11 | November 25, 2026 | November 25, 2026 to December 19, 2026| Canceled* | 10.0.2645.190 | 7.0.7996.146 |
 | 10.0.48 PQU-12 | December 9, 2026 | December 9, 2026 to January 2, 2027| Canceled* | | |
 | 10.0.48 PQU-13 | December 23, 2026 | December 23, 2026 to January 16, 2027| Canceled* | | |
 | 10.0.48 PQU-14 | January 6, 2027 | January 6, 2027 to January 30, 2027| Not Started | | |
@@ -95,7 +95,7 @@ The following table shows the high-level train schedule. It includes a descripti
 | 10.0.49 PQU-2 | October 21, 2026 | October 21, 2026 to November 14, 2026 | Completed | 10.0.2790.105 | 7.0.8199.63 |
 | 10.0.49 PQU-3 | November 4, 2026 | November 4, 2026 to November 28, 2026 | Canceled* | 10.0.2790.108 | 7.0.8199.70 |
 | 10.0.49 PQU-4 | November 18, 2026 | November 18, 2026 to December 12, 2026 | Canceled* | 10.0.2790.117 | 7.0.8199.71 |
-| 10.0.49 PQU-5 | December 2, 2026 | December 2, 2026 to December 26, 2026 | Canceled* | | |
+| 10.0.49 PQU-5 | December 2, 2026 | December 2, 2026 to December 26, 2026 | Canceled* | 10.0.2790.127 | 7.0.8199.82 |
 | 10.0.49 PQU-6 | December 16, 2026 | December 16, 2026 to January 9, 2027 | Canceled* | | |
 | 10.0.49 PQU-7 | December 30, 2026 | December 30, 2026 to January 23, 2027 | Canceled* | | |
 | 10.0.49 PQU-8 | January 13, 2027 | January 13, 2027 to February 6, 2027 | Not Started | | |
@@ -115,85 +115,51 @@ The following table shows the high-level train schedule. It includes a descripti
 > For environments configured with a weekday update schedule, updates are applied on the selected weekday following the published rollout schedule.
 > Canceled* - PQU will occur only on Station-1. Releases for other stations have been canceled due to the holiday deployment freeze, and the build will be available for manual uptake.
 
-### <a name="schedule"></a> [NEW] Proactive quality update upcoming 10.0.47 Release-16 train schedule
+### <a name="schedule"></a> [NEW] Proactive quality update upcoming 10.0.47 Release-17 train schedule
 
-**App version: 10.0.2527.246**
+**App version: 10.0.2527.257**
 
-**Platform version: 7.0.7858.181**
+**Platform version: 7.0.7858.185**
 
-**Unified Environment Provisioning Application Version: 10.0.47.17**
+**Unified Environment Provisioning Application Version: 10.0.47.18**
 
 | Stations | Upcoming sandbox schedule | Upcoming production schedule |
 |---|---|---|
-| Station 1 | November 4 to November 7, 2026 | N/A |
+| Station 1 | December 1 to December 4, 2026 | N/A |
 | Station 2 | Canceled* | Canceled* |
 | Station 3 | Canceled* | Canceled* |
 | Station 4 | Canceled* | Canceled* |
 | Station 5 | Canceled* | Canceled* |
 | Station 6 | Canceled* | Canceled* |
 
-### <a name="schedule"></a> Proactive quality update upcoming 10.0.48 Release-9 train schedule
+### <a name="schedule"></a> [NEW] Proactive quality update upcoming 10.0.48 Release-11 train schedule
 
-**App version: 10.0.2645.169**
+**App version: 10.0.2645.190**
 
-**Platform version: 7.0.7996.131**
+**Platform version: 7.0.7996.146**
 
-**Unified Environment Provisioning Application Version: 10.0.48.10**
-
-| Stations | Upcoming sandbox schedule | Upcoming production schedule |
-|---|---|---|
-| Station 1 | October 28 to October 31, 2026 | N/A |
-| Station 2 | November 2 to November 5, 2026 | November 7 to November 8, 2026 |
-| Station 3 | November 2 to November 5, 2026 | November 7 to November 8, 2026 |
-| Station 4 | November 9 to November 12, 2026 | November 14 to November 15, 2026 |
-| Station 5 | November 16 to November 19, 2026 | November 21 to November 22, 2026 |
-| Station 6 | November 16 to November 19, 2026 | November 21 to November 22, 2026 |
-
-### <a name="schedule"></a> [NEW] Proactive quality update upcoming 10.0.48 Release-10 train schedule
-
-**App version: 10.0.2645.178**
-
-**Platform version: 7.0.7996.137**
-
-**Unified Environment Provisioning Application Version: 10.0.48.12**
+**Unified Environment Provisioning Application Version: 10.0.48.13**
 
 | Stations | Upcoming sandbox schedule | Upcoming production schedule |
 |---|---|---|
-| Station 1 | November 11 to November 14, 2026 | N/A |
+| Station 1 | December 1 to December 4, 2026 | N/A |
 | Station 2 | Canceled* | Canceled* |
 | Station 3 | Canceled* | Canceled* |
 | Station 4 | Canceled* | Canceled* |
 | Station 5 | Canceled* | Canceled* |
 | Station 6 | Canceled* | Canceled* |
 
-### <a name="schedule"></a> Proactive quality update upcoming 10.0.49 Release-3 train schedule
+### <a name="schedule"></a> [NEW] Proactive quality update upcoming 10.0.49 Release-5 train schedule
 
-**App version: 10.0.2790.108**
+**App version: 10.0.2790.127**
 
-**Platform version: 7.0.8199.70**
+**Platform version: 7.0.8199.82**
 
-**Unified Environment Provisioning Application Version: 10.0.49.6**
-
-| Stations | Upcoming sandbox schedule | Upcoming production schedule |
-|---|---|---|
-| Station 1 | November 4 to November 7, 2026 | N/A |
-| Station 2 | Canceled* | Canceled* |
-| Station 3 | Canceled* | Canceled* |
-| Station 4 | Canceled* | Canceled* |
-| Station 5 | Canceled* | Canceled* |
-| Station 6 | Canceled* | Canceled* |
-
-### <a name="schedule"></a> [NEW] Proactive quality update upcoming 10.0.49 Release-4 train schedule
-
-**App version: 10.0.2790.117**
-
-**Platform version: 7.0.8199.71**
-
-**Unified Environment Provisioning Application Version: 10.0.49.7**
+**Unified Environment Provisioning Application Version: 10.0.49.8**
 
 | Stations | Upcoming sandbox schedule | Upcoming production schedule |
 |---|---|---|
-| Station 1 | November 18 to November 21, 2026 | N/A |
+| Station 1 | December 1 to December 4, 2026 | N/A |
 | Station 2 | Canceled* | Canceled* |
 | Station 3 | Canceled* | Canceled* |
 | Station 4 | Canceled* | Canceled* |
