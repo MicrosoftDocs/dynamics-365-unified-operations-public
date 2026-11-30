@@ -595,7 +595,7 @@ items:
              href: agency-procedure.md
            - name: Troubleshoot Agency management
              href: agency-troubleshooting.md     
-        - name: Offer management (preview)
+        - name: Offer management 
           items:
            - name: Offer management overview
              href: hr-offer-management-procedure.md
