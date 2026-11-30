@@ -340,9 +340,11 @@ items:
                     - name: Onboarding for Electronic invoicing in Saudi Arabia
                       href: ../finance/localizations/mea/gs-e-invoicing-sa-onboarding.md?context=/dynamics365/context/supply-chain
                     - name: Simplified electronic invoices in Commerce for Saudi Arabia
-                      href: ../commerce/localizations//mea/emea-sau-simplified-e-invoices.md?context=/dynamics365/context/supply-chain
+                      href: ../commerce/localizations/mea/emea-sau-simplified-e-invoices.md?context=/dynamics365/context/supply-chain
                 - name: Singapore
                   href: ../finance/localizations/singapore/apac-singapore-electronic-invoices.md?context=/dynamics365/context/supply-chain
+                - name: United Arab Emirates
+                  href: ../finance/localizations/mea/uae-e-invoicing.md?context=/dynamics365/context/supply-chain
                 - name: Uruguay
                   href: ../finance/localizations//iberoamerica/ltm-uruguay-electronic-invoice-configuration.md?context=/dynamics365/context/supply-chain
             - name: Electronic Invoicing FAQ

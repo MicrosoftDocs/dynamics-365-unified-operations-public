@@ -1811,11 +1811,11 @@
                     - name: Italy
                       href: localizations/italy/gs-e-invoicing-ita-fatturapa-get-started.md?context=/dynamics365/context/finance
                     - name: Malaysia
-                      href: localizations//malaysia/apac-mys-e-invoices.md?context=/dynamics365/context/finance
+                      href: localizations/malaysia/apac-mys-e-invoices.md?context=/dynamics365/context/finance
                     - name: Panama
-                      href: localizations//iberoamerica/ltm-panama-ei-connec-configuration.md?context=/dynamics365/context/finance 
+                      href: localizations/iberoamerica/ltm-panama-ei-connec-configuration.md?context=/dynamics365/context/finance 
                     - name: Paraguay
-                      href: localizations//iberoamerica/ltm-paraguay-electronic-invoice-configuration.md?context=/dynamics365/context/finance                          
+                      href: localizations/iberoamerica/ltm-paraguay-electronic-invoice-configuration.md?context=/dynamics365/context/finance                          
                     - name: Poland
                       href: localizations/poland/gs-e-invoicing-pol-get-started.md?context=/dynamics365/context/finance
                     - name: Saudi Arabia
@@ -1825,11 +1825,13 @@
                         - name: Onboarding for Electronic invoicing in Saudi Arabia
                           href: localizations/mea/gs-e-invoicing-sa-onboarding.md?context=/dynamics365/context/finance
                         - name: Simplified electronic invoices in Commerce for Saudi Arabia
-                          href: ../commerce/localizations//mea/emea-sau-simplified-e-invoices.md?context=/dynamics365/context/finance
+                          href: ../commerce/localizations/mea/emea-sau-simplified-e-invoices.md?context=/dynamics365/context/finance
                     - name: Singapore
                       href: localizations/singapore/apac-singapore-electronic-invoices.md?context=/dynamics365/context/finance
+                    - name: United Arab Emirates
+                      href: localizations/mea/uae-e-invoicing.md?context=/dynamics365/context/finance
                     - name: Uruguay
-                      href: localizations//iberoamerica/ltm-uruguay-electronic-invoice-configuration.md?context=/dynamics365/context/finance
+                      href: localizations/iberoamerica/ltm-uruguay-electronic-invoice-configuration.md?context=/dynamics365/context/finance
                 - name: Electronic Invoicing FAQ
                   href: localizations/global/gs-e-invoicing-faq.md?context=/dynamics365/context/finance
             - name: Tax

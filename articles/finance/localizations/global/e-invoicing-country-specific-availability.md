@@ -4,7 +4,7 @@ description: Learn about the out-of-box features that are available for each cou
 author: ilikond
 ms.author: ikondratenko
 ms.topic: concept-article
-ms.date: 08/06/2026
+ms.date: 11/30/2026
 ms.custom: 
   - bap-template
 ms.reviewer: johnmichalak
@@ -56,6 +56,7 @@ The following table shows the Electronic invoicing globalization features that a
 | Saudi Arabia | [Saudi Arabian Zatca compliance check (SA)](../mea/gs-e-invoicing-sa-onboarding.md) | Onboarding process |
 | Singapore | [Singaporean electronic invoice (SG)](../singapore/apac-singapore-electronic-invoices.md) | Sales invoices and project invoices |
 | Spain | Spanish electronic invoice (ES) | Sales invoices and project invoices |
+| United Arab Emirates | [UAE electronic invoice (AE)](../mea/uae-e-invoicing.md) | Sales invoices and project invoices, and vendor invoices |
 | Uruguay | [Uruguay Electronic Invoice (UY)](../iberoamerica/ltm-uruguay-electronic-invoice-configuration.md) | Sales invoices, project invoices, and packing slips |
 
 > [!IMPORTANT]
