@@ -1,12 +1,12 @@
 ---
 title: Configure printing for the simplified Electronic Sales and Income Registry (RVIE) report for Peru
 description: Learn how to configure printing for the simplified version of the Electronic Sales and Income Registry (RVIE) report for Peru in Microsoft Dynamics 365 Finance.
-author: Fhernandez0088
-ms.date: 04/13/2026
+author: MatiasPizmeny01
+ms.date: 12/01/2026
 ms.topic: how-to
 ms.custom: bap-template
 ms.reviewer: johnmichalak
-ms.author: v-federicohe
+ms.author: v-mpizmeny
 ---
 # Configure printing for the simplified Electronic Sales and Income Registry (RVIE) report for Peru
 
@@ -18,26 +18,32 @@ The simplified RVIE report in Peru is a record of sales and income. It's used to
 
 ## Prerequisites
 
-Before you can generate and print simplified RVIE reports, the following prerequisites must be met:
+Before completing the procedures in this article, ensure the following prerequisites are met:
 
-- The legal entity's address must be in Peru.
-- You must enable both the general LATAM feature and the country/region-specific LATAM feature for Peru.
-- You must download the specific report configuration from the Dataverse configuration repository. Learn more in [Import Electronic reporting (ER) configurations from Dataverse](../global/workspace/gsw-import-er-config-dataverse.md).
-- You must configure the Electronic reporting (ER) parameters. Learn more in [Configure the Electronic reporting (ER) framework](../../../fin-ops-core/dev-itpro/analytics/electronic-reporting-er-configure-parameters.md).
-- The simplified RVIE report consists of the following formats that you must import:
+- Enable both the country/region-specific Latin American (LATAM) feature for Peru and the general LATAM feature.
+- Set the company's address to Peru.
+- Download the specific report configurations from the Dataverse configuration repository:
 
-    - LTM Tax Report mapping
-    - LTM Tax Report
-    - REG Vtas E Ing Simplicado
-    - PE Simplified Sales Register (Excel output)
+| Element |                    Format name                    |
+|:-------:|:-------------------------------------------------:|
+| Model   | :::no-loc text="LTM Tax Report":::|
+| Mapping | :::no-loc text="LTM Tax Report mapping":::|
+| Format  | :::no-loc text="REG Vtas E Ing Simplicado":::|
+| Format  | :::no-loc text="PE Simplified Sales Register":::|
+
+Learn more in [Import Electronic reporting (ER) configurations from Dataverse](../global/workspace/gsw-import-er-config-dataverse.md).
+- Configure the Electronic reporting (ER) parameters. Learn more in [Configure the Electronic reporting (ER) framework](../../../fin-ops-core/dev-itpro/analytics/electronic-reporting-er-configure-parameters.md).
+
+> [!NOTE]
+> The Excel output files are intended for internal control and validation purposes only.
 
 ## Additional configuration required for simplified RVIE annex reports including the Excel output
 
 - You must create a SUNAT tax application code to use on the report. Learn more in [Tax application for Latin America](ltm-core-tax-application.md).
-- When you configure document classes for purchase invoices, debit notes, and credit notes, the tax application code must be set according to SUNAT table 3, "Types of Payment Receipts or Documents."
+- When you configure document classes for sales invoices, debit notes, and credit notes, the tax application code must be set according to SUNAT table 3, "Types of Payment Receipts or Documents."
 - You can associate debit notes and credit notes with invoices through the source document as required.
 
-    1. In Dynamics 365 Finance, go to **Accounts payable** \> **Inquiries and reports** \> **Invoice** \> **Invoice journal**.
+    1. In Dynamics 365 Finance, go to **Accounts receivable** \> **Inquiries and reports** \> **Invoice** \> **Invoice journal**.
     1. On the FastTab for the desired transaction, select **LATAM** \> **Source Documents**.
     1. Select **New**.
     1. Add the required record.
