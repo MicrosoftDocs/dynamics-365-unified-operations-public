@@ -1,12 +1,12 @@
 ---
 title: Configure printing for the simplified annex of the Electronic Purchase Register (RCE) for Peru
 description: Learn how to configure printing for the simplified annex of the Electronic Purchase Register (RCE) for Peru in Microsoft Dynamics 365 Finance.
-author: Fhernandez0088
-ms.date: 04/13/2026
+author: MatiasPizmeny01
+ms.date: 12/01/2026
 ms.topic: how-to
 ms.custom: bap-template
 ms.reviewer: johnmichalak
-ms.author: v-federicohe
+ms.author: v-mpizmeny
 ---
 # Configure printing for the simplified annex of the Electronic Purchase Register (RCE) for Peru
 
@@ -20,18 +20,24 @@ The simplified version of the RCE includes annex 13.5.3.
 
 ## Prerequisites
 
-Before you can generate and print the reports, the following prerequisites must be met:
+Before completing the procedures in this article, ensure the following prerequisites are met:
 
-- The legal entity's address must be in Peru.
-- You must enable both the general LATAM feature and the country/region-specific LATAM feature for Peru.
-- You must download the specific report configuration from the Dataverse configuration repository. Learn more in [Import Electronic reporting (ER) configurations from Dataverse](../global/workspace/gsw-import-er-config-dataverse.md).
-- You must configure the Electronic reporting (ER) parameters. Learn more in [Configure the Electronic reporting (ER) framework](../../../fin-ops-core/dev-itpro/analytics/electronic-reporting-er-configure-parameters.md).
-- The simplified annex of the RCE consists of the following formats. You must import all these formats.
+- Enable both the country/region-specific Latin American (LATAM) feature for Peru and the general LATAM feature.
+- Set the company's address to Peru.
+- Download the specific report configurations from the Dataverse configuration repository:
 
-    - Last twelve months (LTM) Tax Report
-    - LTM Tax Report mapping
-    - RCE-ANEXO 13.5.3
-    - PE Simply Purchase Register (Excel output)
+| Element |                    Format name                    |
+|:-------:|:-------------------------------------------------:|
+| Model   | :::no-loc text="LTM Tax Report":::|
+| Mapping | :::no-loc text="LTM Tax Report mapping":::|
+| Format  | :::no-loc text="RCE-ANEXO 13 5.3":::|
+| Format  | :::no-loc text="PE Simply Purchase Registe":::|
+
+Learn more in [Import Electronic reporting (ER) configurations from Dataverse](../global/workspace/gsw-import-er-config-dataverse.md).
+- Configure the Electronic reporting (ER) parameters. Learn more in [Configure the Electronic reporting (ER) framework](../../../fin-ops-core/dev-itpro/analytics/electronic-reporting-er-configure-parameters.md).
+
+> [!NOTE]
+> The Excel output files are intended for internal control and validation purposes only.
 
 ## Additional configuration required for the RCE simplified reports including the Excel output
 
