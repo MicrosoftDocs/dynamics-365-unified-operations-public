@@ -3,7 +3,7 @@ title: Dynamics 365 Commerce Model Context Protocol (MCP) server (preview)
 description: Learn how the Dynamics 365 Commerce MCP server (preview) enables agentic commerce experiences for retailers, including tools, authenticated shopper workflows, client integration, and self-service enablement on a Commerce Scale Unit.
 author: ashishmsft
 ms.topic: overview
-ms.date: 11/24/2026
+ms.date: 11/30/2026
 ms.author: asharchw
 ms.reviewer: mirao
 ms.search.region: Global
@@ -106,6 +106,24 @@ Starting in Commerce version 10.0.50, the store MCP endpoint provides tools for 
 | `suspend_return_cart` | Suspend a prepared return for recall and completion through POS. |
 
 For the prerequisites, tool parameters, confirmation requirements, and payment-safe recovery guidance, see [Commerce MCP tools for assisted returns](commerce-mcp-returns.md).
+
+### Shift and cash management
+
+The store MCP endpoint provides tools for authenticated employees to review and manage shifts and cash transactions in their store. Register-dependent operations require activated-register context.
+
+| Tool | Description |
+| ---- | ----------- |
+| `get_registers` | List store registers and, when available, the calling register's configured drawers. |
+| `get_store_shifts` | List current nonclosed shifts and optional closed-shift history for an opening-time range. |
+| `open_shift` | Open one shift for the signed-in employee on the calling register. |
+| `get_shift_report` | Retrieve exact-shift details and applicable X or Z report content without physical printing. |
+| `close_shift` | Blind-close or fully close an eligible same-store shift. Doesn't declare counts or reconcile transactions. |
+| `get_cash_management_options` | Retrieve the calling register's currency, tender, counting, drop, and declaration-policy options. |
+| `get_safe_snapshot` | Retrieve configured safes and their balances for the calling register's open shift. |
+| `record_cash_movement` | Record one confirmed starting amount, float entry, tender removal, safe drop, bank drop, or tender declaration. |
+| `manage_cash_reconciliation` | Review cash management lines, reconcile selected lines, or undo eligible whole reconciliation groups. |
+
+For prerequisites, supported scenarios, and recovery guidance, see [Commerce MCP tools for shift and cash management](commerce-mcp-shift-cash.md).
 
 ### Inventory and locations
 
@@ -234,6 +252,7 @@ The Commerce platform handles authorization. The platform applies channel, role,
 
 > [!IMPORTANT]
 > Dynamics 365 Commerce MCP server is only available on cloud-hosted Commerce Scale Units. It isn't supported on self-hosted instances, including on-premises and hybrid deployments.
+>
 > Customers and partners who plan to test authenticated workflows with Dynamics 365 Commerce MCP server should contact the Microsoft team before testing. Required backend flights must be enabled before authenticated workflows using Dynamics 365 Commerce MCP server can be validated in a given environment.
 
 Before you enable Commerce MCP, confirm the following prerequisites:
@@ -246,6 +265,7 @@ Before you enable Commerce MCP, confirm the following prerequisites:
 
 > [!IMPORTANT]
 > Follow this section for existing Commerce e-commerce customers that already use Azure AD B2C for shopper identity. Don't reuse an ID-token-only site sign-in configuration for Commerce MCP authenticated calls.
+>
 > Ensure shoppers create accounts directly through the e-commerce sign-up flow and they sign in at least once on e-commerce websites. This process ensures Dynamics 365 Commerce correctly creates identity records so it can allow users to sign in through agents connected to Commerce MCP.
 
 This guidance applies to existing Dynamics 365 Commerce e-commerce framework customers that use Azure Active Directory B2C tenants to manage customer identities.

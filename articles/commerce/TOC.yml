@@ -3170,6 +3170,8 @@
         href: commerce-mcp.md
       - name: Use Commerce MCP tools for assisted returns (preview)
         href: commerce-mcp-returns.md
+      - name: Use Commerce MCP tools for shift and cash management (preview)
+        href: commerce-mcp-shift-cash.md
     - name: Responsible AI FAQs
       items: 
       - name: Overview
