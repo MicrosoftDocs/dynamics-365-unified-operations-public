@@ -4,7 +4,7 @@ description: Learn about the removal of Microsoft Dynamics Lifecycle Services Su
 author: dgorn
 ms.author: dgorn
 ms.topic: article
-ms.date: 03/06/2026
+ms.date: 12/01/2026
 ms.custom: 
   - bap-template
 ms.reviewer: johnmichalak
@@ -68,3 +68,19 @@ If a partner user creates a support ticket in Power Platform admin center while 
 ## Active issue submission
 
 Submission of active issues that are stored as Azure DevOps work items in the customer's project is no longer supported. Submission of active issues to Microsoft Support is disabled in Lifecycle Services. Submission of issues is being removed from the **Help** menu in Dynamics 365 finance and operations apps in a future update.
+
+## Environment updates after migration
+
+After you migrate your finance and operations environments from Lifecycle Services to Power Platform admin center, the following update behavior applies.
+
+### Service updates
+
+Service update scheduling changes to a station-based release approach for unified environments. Each station groups regions that share sandbox and production update windows. To determine when your environments receive service updates, use the calendar and station-to-region mapping published in [Release schedule for service updates (unified environments)](../get-started/service-update-unified-schedule.md).
+
+### Proactive quality updates
+
+Proactive quality updates (PQUs) continue to follow the same release trains and station-based rollout schedule as in Lifecycle Services. For rollout dates and station-to-region mappings, see [Release schedule for proactive quality updates](../get-started/quality-updates-schedule.md).
+
+### Manage updates for unified environments
+
+You can configure update settings for your unified environments in Power Platform admin center. For available options and configuration steps, see [Manage service updates for unified environments](/power-platform/admin/unified-experience/manage-service-updates-unified-environments).
