@@ -6,7 +6,7 @@ ms.author: egolub
 ms.topic: how-to
 ms.custom: 
   - bap-template
-ms.date: 05/12/2026
+ms.date: 11/30/2026
 ms.reviewer: johnmichalak
 ms.search.region: United Kingdom
 ms.search.validFrom: 2021-08-06
@@ -46,6 +46,9 @@ To get your test user credentials, follow these steps:
 1. Save the **UserID**, **Password**, and **VAT Registration Number** values of the test user that you created. You use them in later steps of the process.
 1. In Dynamics 365 Finance, go to **Tax** \> **Setup** \> **Electronic messages** \> **Electronic message processing**, and select the **UK MTD VAT TEST** processing.
 1. On the **Message additional fields** FastTab, select the **Tax registration number** field, and enter the **VAT Registration Number** value of the test user that you created in the HMRC portal.
+
+> [!NOTE]
+> Each HMRC test user has its own VAT registration number. If you create a new test user, update the **Tax registration number** field, and sign in to the HMRC portal with the user ID and password of the same test user. For more information, see [Making Tax Digital (MTD) – VAT return integration - frequently asked questions](emea-gbr-mtd-vat-frequently-asked-questions.md).
 
 ## Retrieve VAT obligations from HMRC for testing interoperation
 

@@ -6,7 +6,7 @@ ms.author: egolub
 ms.topic: how-to
 ms.custom: 
   - bap-template
-ms.date: 08/14/2026
+ms.date: 11/30/2026
 ms.reviewer: johnmichalak
 ms.search.region: United Kingdom
 ms.search.validFrom: 2021-07-30
@@ -266,6 +266,9 @@ To define the VAT registration number that the MTD VAT feature in Finance uses t
 1. Save your changes.
 
 If you don't specify the VAT registration number in the **Tax registration number** additional field of the **UK MTD VAT returns** processing, the system retrieves it from the registration ID that you define in the properties of the legal entity that's associated with the **VAT ID** registration category. Learn about detailed concepts, setup guidance, and examples in [Registration IDs](../../../fin-ops-core/dev-itpro/organization-administration/registration-ids.md).
+
+> [!IMPORTANT]
+> Use the VAT registration number that's linked to the HMRC user ID and password that you sign in with during authorization. Otherwise, the request to retrieve VAT obligations fails with the "code is invalid" error. For more information, see [Making Tax Digital (MTD) – VAT return integration - frequently asked questions](emea-gbr-mtd-vat-frequently-asked-questions.md).
 
 ## <a id="format"></a>Generate the VAT statement (VAT 100 report) in paper format
 
