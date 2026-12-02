@@ -99,7 +99,7 @@ The **Layout** category contains the following settings:
     - *Small* – Always show the small spinner, which presents a compact control.
     - *Don't show* – Don't use spinners. Instead, allow workers to enter numerical values using an on-screen keypad.
 
-- **Text scale** – Specify the text size as a percentage of the standard size. Enter a value between 70 and 400. A value of *70* represents the smallest text scale, and a value of *400* represents the largest text scale. *100* is the standard text size.
+- **Text scale** – Specify the text size as a percentage of the standard size. Enter a value between 50 and 250. A value of *50* represents the smallest text scale, and a value of *250* represents the largest text scale. *100* is the standard text size.
 - **Button scale** – Specify the button size as a percentage of the standard size. Enter a value between 50 and 200. A value of *50* represents the smallest button scale, and a value of *200* represents the largest button scale. *100* is the standard button size.
 - **Scrollable details card** – Set this option to *Yes* to let workers scroll the details card so they can view more information on one screen. The default value is *No*. The scrollable details card is designed for larger screens. On smaller devices, the feature might not work as expected. On smaller screens, switching to landscape mode might reduce the available space, which could affect the scrolling behavior.
 - **Animations** – Set this option to *On* to play the animated step icons and error illustrations in the app. Set it to *Off* to show them as static images, which can help workers who are sensitive to motion. The default value is *On*.

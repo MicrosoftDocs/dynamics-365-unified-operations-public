@@ -50,6 +50,30 @@ Version 4.2.1.0 is a hotfix release. It's available in Microsoft App Center on O
 - **Work list detours** – Fixed an issue where the **Back** button didn't work in work list detours.
 - **Sign out** – Fixed an issue where signing out with automatic sign-in enabled didn't clear the work user session on the server.
 
+## Release notes for version 4.2.0.0 (October 12, 2026)
+
+### New features in version 4.2.0.0
+
+- **Media capture** – Workers can take photos and videos and attach them to records. For example, a worker who finds damaged goods during receiving can photograph the damage and attach it to the license plate or item, so the damage is on record. The app automatically makes files smaller before upload, so uploads are fast and reliable. This feature is included in this version of the app, and you can try it now in demo mode. To use it with your own data, you need Supply Chain Management version 10.0.50.0 or later. Learn more in [Capture photos and videos by using Warehouse Management mobile app detours (preview)](warehouse-app-media-capture.md).
+- **Easier connection setup** – A step-by-step setup that asks one question at a time replaces the long connection form. It includes help text and shows only the options that apply. The previous form is still available.
+- **Sign in with a QR code** – Frontline workers can sign in by scanning their badge and entering a PIN instead of typing a username and password. On shared devices, each worker always signs in with their own account. Learn more in [QR code and PIN sign-in for the Warehouse Management mobile app](warehouse-app-authenticate-qr-code.md).
+- **Give each device a name** – Device names make it easier to identify each device (DeviceName).  Learn more in [Settings](warehouse-app-client-settings.md#settings) and [Device name and telemetry](warehouse-app-client-settings.md#device-name)
+- **Prevent users from changing the app settings** – Admins can now prevent workers from changing the app settings (LockClientSettings) or the connection settings (LockConnectionSettings). Learn more in [Settings](warehouse-app-client-settings.md#settings) and [Lock settings](warehouse-app-client-settings.md#locks)
+- **Save battery** – The app now checks for policy updates less often, which saves battery.
+
+### Bug fixes in version 4.2.0.0
+
+- **Switching environments** – Workers can now switch between environments that use different accounts. Signing out of one connection no longer signs the worker out of the others.
+- **Missing information on menu items** – Fixed empty cards when all the fields on a card were hidden.
+- **Popup messages** – When a worker chooses not to see a step instruction again, it now stays hidden.
+- **Worker sign-in** – Tapping the sign-in button several times no longer causes a "session busy" error.
+- **Reconnect loop** – When a session expires, **Reconnect** now asks the user to sign in again instead of retrying without end.
+- **Connection list** – Long connection lists now have a search field.
+- **Scanner camera** – The scanner camera image is no longer mirrored. Workers can also change this setting on each device.
+- **Panels during loading** – Panels that slide over the screen now close when a new page starts loading.
+- **Physical numeric keypad** – Quantities typed on a physical numeric keypad now appear correctly.
+- **Suggested quantity** – Suggested quantities above 20 now appear when the quantity spinner is set to automatic.
+
 ## Release notes for version 4.1.6.0 (September 2, 2026)
 
 Version 4.1.6.0 is a hotfix release.
