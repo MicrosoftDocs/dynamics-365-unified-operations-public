@@ -6,7 +6,8 @@ ms.author: aevengir
 ms.reviewer: kamaybac
 ms.search.form: InventAgingStorage, InventAgingStorageChart, InventAgingStorageDetails
 ms.topic: how-to
-ms.date: 04/21/2026
+ms.date: 11/20/2026
+ai-usage: ai-assisted
 ms.custom: 
   - bap-template
 ---
@@ -18,6 +19,12 @@ ms.custom:
 This article presents some examples that show how to interpret the results of an **Inventory aging** report. This report categorizes on-hand quantity and inventory values for a selected item or item group into several period buckets. This article also shows the internal logic of the report.
 
 The examples in this article show results that are presented on a standard **Inventory aging** report. However, in general, we recommend that you use the [Inventory aging report storage](inventory-aging-report-storage.md) version of this report, especially when you have many items and warehouses that must be processed. Inventory aging report storage saves each report that you generate, shows the results as an interactive page and a chart, and lets you export any saved report.
+
+## Compare values by site and warehouse
+
+Adding warehouse details to a site-level **Inventory aging** report can change how on-hand quantities and amounts are distributed across aging periods. Check which storage dimensions are tracked financially before comparing the values.
+
+In the [site and warehouse comparison](#how-quantities-and-amounts-in-each-period-bucket-are-calculated), **Site** is a financial inventory dimension and **Warehouse** isn't. The report repeats **Inventory value quantity**, **Inventory value**, and **Average unit cost** for the site on each of its warehouse rows. Don't add the repeated values to get a site total.
 
 ## Sample data that is used in these examples
 
