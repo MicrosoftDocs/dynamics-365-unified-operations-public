@@ -27052,8 +27052,7 @@
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/production/late-selection-is-no.md",
-      "redirect_url": "/troubleshoot/dynamics-365/supply-chain/production/late-selection-not-respected-reset-status-recurring-batch-job",
-      "redirect_document_id": "false"
+      "redirect_url": "/dynamics365/supply-chain/production-control/reverse-production-order-status#late-selection-in-recurring-batch-jobs"
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/production/missing-report-finished-quantity.md",
@@ -27077,8 +27076,7 @@
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/production/raw-material-lines-a.md",
-      "redirect_url": "/troubleshoot/dynamics-365/supply-chain/production/unpick-raw-material-lines-for-reported-as-finished-products",
-      "redirect_document_id": "false"
+      "redirect_url": "/dynamics365/supply-chain/production-control/tasks/end-production-order#end-a-production-order-1"
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/production/resource-name-not-updated.md",
