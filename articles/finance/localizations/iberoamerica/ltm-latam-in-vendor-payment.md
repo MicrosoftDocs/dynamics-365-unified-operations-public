@@ -21,11 +21,11 @@ This article explains how to use the vendor payment process with the Latin Ameri
 
 Before you complete the procedures in this article, make sure you meet the following prerequisites:
 
-- Enable the **LATAM** globalization feature with a valid country/region.
+- Enable both the country/region-specific LATAM feature and the general LATAM feature.
 - Create a document class for each payment method.
 
 > [!NOTE]
-> Globalization for LATAM doesn't currently support vendor payment proposal functionality. To post vendor payments with LATAM information, follow the LATAM-specific process described in this article.
+> Payment proposals and Advanced bank reconciliation are not currently supported with LATAM localization enabled. To post vendor payments with LATAM information, follow the LATAM-specific process described in this article. To post bank expenses with LATAM information, please visit [Post bank expenses for Latin America](ltm-core-bank-expenses.md).
 
 ## Add LATAM information to vendor payment journal lines
 
