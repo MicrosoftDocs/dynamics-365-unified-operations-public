@@ -42,6 +42,7 @@ The following table lists the features that are included in this release. We mig
 | Warehouse management | Optimized 3D packing containerization | [Optimized 3D packing](../warehousing/wave-containerization.md#optimized-3d-packing) | Feature management:<br>*(Production ready preview) Optimized 3D packing containerization algorithm* |
 | Warehouse management | Prevent multiple owners in warehouse locations | [Prevent multiple owners in warehouse locations](../warehousing/prevent-multiple-owners-locations.md) | Enabled by default |
 | Warehouse management | Source system inventory status mapping | [Source system inventory status mapping](../warehousing/wms-only-mode-exchange-data.md#inventory-status-mapping) | Enabled by default |
+| Warehouse management | Warehouse spatial locations | [Warehouse spatial location overview (preview)](../warehousing/spatial-location-overview.md) | Feature management:<br>*Warehouse spatial locations* |
 
 ## <a name="enhancements"></a>Feature enhancements added in this release
 

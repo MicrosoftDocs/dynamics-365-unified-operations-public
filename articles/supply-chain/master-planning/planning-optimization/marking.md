@@ -6,7 +6,8 @@ ms.author: henrikan
 ms.reviewer: kamaybac
 ms.search.form: MpsIntegrationParameters, MpsFitAnalysis
 ms.topic: how-to
-ms.date: 07/21/2025
+ms.date: 12/02/2026
+ai-usage: ai-assisted
 ms.custom:
   - bap-template
 ---
@@ -28,6 +29,15 @@ Pegging starts by including relevant marking, on-hand reservations, and on-order
 1. Marking between demand and supply
 1. On-hand reservations
 1. On-order reservations
+
+The **Marking** page for manual marking is separate from the **Update marking** option used during firming. For an example of manual marking from a demand order line in a warehouse management scenario, see [Cross-dock finished goods to the outbound location](../../warehousing/auto-release-shipment-for-cross-docking.md#cross-dock-finished-goods-to-the-outbound-location).
+
+If a production order is missing from the **Marking** page in discrete manufacturing, check the product's setup:
+
+- Warehouse management doesn't support [inventory marking for catch weight products](../../warehousing/catch-weight-processing.md#unsupported-scenarios).
+- If the product uses standard costing, you can't [mark receipts or issues manually](../../cost-management/inventory-costing-faq.md#can-i-manually-mark-transactions-when-i-use-standard-costing-or-moving-average).
+
+For the reported discrete manufacturing scenario, see [Production orders aren't shown on the Marking page](/troubleshoot/dynamics-365/supply-chain/production/production-orders-marking-page).
 
 When you firm a planned order, the **Firming** dialog box provides an **Update marking** field that you use to set marking options for the orders that are created during firming. Select one of the following values:
 

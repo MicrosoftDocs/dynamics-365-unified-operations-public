@@ -4,9 +4,10 @@ description: Learn how to reverse production order status, including outlines on
 author: johanhoffmann
 ms.author: johanho
 ms.reviewer: kamaybac
-ms.search.form: ProdParmStatusDecrease, ProdSetupStatusDecrease
+ms.search.form: ProdParmStatusDecrease, ProdSetupStatusDecrease, ProdTableListPage
 ms.topic: how-to
-ms.date: 09/19/2025
+ms.date: 12/02/2026
+ai-usage: ai-assisted
 ms.custom:
   - bap-template
 ---
@@ -28,11 +29,15 @@ This article explains what occurs when you reverse the status of a production or
 - From *Released* to *Scheduled*
 - From *Started* to *Released*
 
+## Late selection in recurring batch jobs
+
+When you use **Reset status** to reverse production order status in a recurring batch job, the job doesn't support **Late selection** and ignores the setting even if you select it.
+
 ## From Estimated to Created
 
 When you reverse the status of a production order from *Estimated* to *Created*, the following events occur:
 
-- The system removes the item consumption that it calculated for the items in the bill of materials (BOM). 
+- The system removes the item consumption that it calculated for the items in the bill of materials (BOM).
 - The system deletes inventory transactions on the production line, and resets the **Remain status** field on the production order's BOM lines to *Ended*.
 - If the **Derived purchases** and **Derived production** options are selected, the system deletes any underlying purchase orders or production orders.
 - If you estimated the costs of the production order, or if you manually reserved items so that they could be used in production, the system removes those transactions.
@@ -42,7 +47,7 @@ When you reverse the status of a production order from *Estimated* to *Created*,
 When you reverse the status of a production order from *Scheduled* to *Estimated*, the following events occur:
 
 - The system removes the scheduled start and end dates and times.
-- The system removes capacity reservations that were made during scheduling, and deletes jobs that were created during job scheduling. 
+- The system removes capacity reservations that were made during scheduling, and deletes jobs that were created during job scheduling.
 - The system resets all information that is recorded about operation scheduling and job scheduling on the **Production order details** page.
 
 ## From Released to Scheduled

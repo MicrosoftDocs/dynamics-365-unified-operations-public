@@ -4,9 +4,10 @@ description: As part of the process to settle issue transactions with receipt tr
 author: AndersEvenGirke
 ms.author: aevengir
 ms.reviewer: kamaybac
-ms.search.form: InventClosing
+ms.search.form: InventClosing, InventOpenQtyCritical
 ms.topic: how-to
-ms.date: 07/21/2025
+ms.date: 11/20/2026
+ai-usage: ai-assisted
 ms.custom:
   - bap-template
 ---
@@ -24,6 +25,8 @@ After inventory close, you can no longer post in periods that are before the inv
 Items in inventory are assigned to one of two inventory types: item or service. Inventory close performs the same functions for both types. However, for service items, inventory close still settles issues to receipts.
 
 How often the inventory close process is run varies by company. However, transaction volume should help determine how often you decide to run inventory close. In general, most companies run inventory close as part of their month-end close and reconciliation procedures.
+
+Before you run inventory close, [check open quantities](#check-open-quantities-before-inventory-close) to find issues that can't be settled during the update.
 
 ## Inventory recalculation and the general ledger
 
@@ -49,8 +52,15 @@ The ledger accounts that are updated because of these tasks are linked to the or
 > [!NOTE]
 >
 > - Inventory close is a required step in the month-end closing procedure for all inventory models except moving average. You'll be warned if you try to close a financial period without first performing the inventory close as of the period end date.
-> - Before you run the closing procedure, you can view a list of items that can't be settled during the update.
 > - We recommend that you run inventory close during off-peak hours, to distribute computing resources more evenly.
+
+## Check open quantities before inventory close
+
+Use the **Check open quantities** report to find issue transactions that can't be settled against financially updated inventory receipts as of the selected closing date.
+
+In the report options, you can choose to include physical receipts. The report shows them only if they can cover those unsettled issues. If a purchase order doesn't appear, check its receipt status separately.
+
+Including physical receipts in the report doesn't settle the issue transactions or change the item model group's **[Include physical value](include-physical-value.md#include-physical-value)** setting.
 
 ## The inventory close log
 

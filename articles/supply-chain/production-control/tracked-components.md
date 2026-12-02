@@ -6,7 +6,8 @@ ms.author: johanho
 ms.reviewer: kamaybac
 ms.search.form:
 ms.topic: how-to
-ms.date: 08/13/2025
+ms.date: 12/02/2026
+ai-usage: ai-assisted
 ms.custom:
   - bap-template
 ---
@@ -26,6 +27,11 @@ Before you can use the features that are described in this article, your system 
 
 - You must be running Microsoft Dynamics 365 Supply Chain Management version 10.0.40 or later.
 - The feature that's named *Tracked components* must be turned on in [Feature management](../../fin-ops-core/fin-ops/get-started/feature-management/feature-management-overview.md). As of Supply Chain Management version 10.0.45, this feature is turned on by default.
+
+To trace a finished product's serial number to those of its consumed components, enable registration and set up the applicable products and policies. Then [register the serial number associations](#register-tracked-components-for-finished-items) during production.
+
+> [!NOTE]
+> If you can't use *Tracked components*, see the older [workaround to produce one unit per order](/troubleshoot/dynamics-365/supply-chain/production/trace-finished-goods-consumed-goods#workaround). To look up recorded inventory transactions by serial number, use [item tracing](../inventory/trace-items-raw-materials-inventory-production-sales.md). Tracing transactions isn't the same as registering a direct association between each finished unit and its components.
 
 ## Enable registration of tracked component information
 

@@ -26682,8 +26682,7 @@
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/costing/aging-report-discrepancies.md",
-      "redirect_url": "/troubleshoot/dynamics-365/supply-chain/costing/aging-report-discrepancies",
-      "redirect_document_id": "false"
+      "redirect_url": "/dynamics365/supply-chain/cost-management/inventory-aging-report#compare-values-by-site-and-warehouse"
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/costing/change-ledger-period-without-closing.md",
@@ -26702,8 +26701,7 @@
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/costing/indirect-costs-in-pr.md",
-      "redirect_url": "/troubleshoot/dynamics-365/supply-chain/costing/indirect-costs-process-report-has-deleted-orders",
-      "redirect_document_id": "false"
+      "redirect_url": "/previous-versions/troubleshoot/dynamics-365/supply-chain/costing/indirect-costs-process-report-has-deleted-orders"
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/costing/posting-to-purchase.md",
@@ -26712,8 +26710,7 @@
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/costing/purchase-orders-rece.md",
-      "redirect_url": "/troubleshoot/dynamics-365/supply-chain/costing/check-open-quantities-not-show-physically-received-purchase-orders",
-      "redirect_document_id": "false"
+      "redirect_url": "/dynamics365/supply-chain/cost-management/inventory-close#check-open-quantities-before-inventory-close"
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/costing/there-is-no-from-dat.md",
@@ -27055,8 +27052,7 @@
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/production/late-selection-is-no.md",
-      "redirect_url": "/troubleshoot/dynamics-365/supply-chain/production/late-selection-not-respected-reset-status-recurring-batch-job",
-      "redirect_document_id": "false"
+      "redirect_url": "/dynamics365/supply-chain/production-control/reverse-production-order-status#late-selection-in-recurring-batch-jobs"
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/production/missing-report-finished-quantity.md",
@@ -27080,8 +27076,7 @@
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/production/raw-material-lines-a.md",
-      "redirect_url": "/troubleshoot/dynamics-365/supply-chain/production/unpick-raw-material-lines-for-reported-as-finished-products",
-      "redirect_document_id": "false"
+      "redirect_url": "/dynamics365/supply-chain/production-control/tasks/end-production-order#end-a-production-order-1"
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/production/resource-name-not-updated.md",

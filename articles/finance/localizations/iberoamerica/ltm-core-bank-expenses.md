@@ -21,12 +21,12 @@ You can post journals for bank expenses directly to the bank account reconciliat
 
 Before you post a bank expense journal that has LATAM information, make sure you complete the following prerequisites:
 
-- Enable the **LATAM** globalization feature with a valid country or region.
+- Enable both the country/region-specific LATAM feature and the general LATAM feature.
 - Go to **Organization administration** > **Setup** > **LATAM** > **Bank Parameters – LATAM**, enable the use of bank expenses, and select a journal name to use.
 - Create a document class that's configured as a vendor invoice for the bank expenses.
 
 > [!NOTE]
-> Globalization for LATAM doesn't currently cover advanced bank reconciliation functionality. To post bank expenses with LATAM information, follow the LATAM-specific process described in this article.
+> Payment proposals and Advanced bank reconciliation are not currently supported with LATAM localization enabled. To post bank expenses with LATAM information, follow the LATAM-specific process described in this article. To post vendor payments with LATAM information, please visit [Use the LATAM extension in vendor payments journals](ltm-latam-in-vendor-payment.md). For customer payments, please visit [Use the LATAM extension in customer payments journals](ltm-latam-in-customer-payment.md).
 
 ## Post bank expenses with LATAM information
 

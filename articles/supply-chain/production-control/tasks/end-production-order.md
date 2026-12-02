@@ -4,9 +4,10 @@ description: Learn how to end a production order, including a step-by-step proce
 author: johanhoffmann
 ms.author: johanho
 ms.reviewer: kamaybac
-ms.search.form:
+ms.search.form: ProdTableListPage
 ms.topic: how-to
-ms.date: 05/27/2026
+ms.date: 12/02/2026
+ai-usage: ai-assisted
 ms.update-cycle: 1095-days
 ms.custom:
   - bap-template
@@ -20,6 +21,8 @@ ms.custom:
 This procedure shows how to end a production order. It is the final procedure out of seven procedures that explain the production order lifecycle.
 
 ## End a production order
+
+You can still unpick raw material lines after you report a product as finished. Make any adjustments to raw material consumption before the production order reaches the *Ended* status.
 
 To end a production order, follow these steps:
 

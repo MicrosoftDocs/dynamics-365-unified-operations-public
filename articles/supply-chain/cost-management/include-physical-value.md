@@ -26,7 +26,6 @@ This article explains these options and how to set them up.
 
 ## Include physical value
 
-
 You can choose whether the system should consider physically updated transactions when calculating the average cost price for items belonging to a given item model group. To set this option, follow these steps:
 
 1. Go to **Cost management** > **Inventory accounting policies setup** > **Item model groups**.
