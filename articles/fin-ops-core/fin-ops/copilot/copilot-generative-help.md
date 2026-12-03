@@ -13,6 +13,7 @@ ms.search.region: Global
 ms.custom: bap-template
 ms.collection:
   - bap-ai-copilot
+ai-usage: ai-assisted
 ---
 
 # Generative help and guidance with Copilot
@@ -28,6 +29,8 @@ Copilot provides in-app help and guidance that uses the power of generative AI t
 Copilot transforms the support experience by introducing a conversational sidecar in finance and operations apps. Therefore, users can enter questions or express their needs directly in the app. The system is effective at interpreting the context of user queries, and provides relevant, tailored information to help with task completion. Future enhancements are expected to expand the system's capabilities so that they include direct navigation and proactive action suggestions.
 
 When generative help and guidance with Copilot is enabled for your system, users can open the Copilot sidecar by using the **Copilot** button :::image type="icon" source="media/copilot-icon.png" border="false"::: at the top of each page.
+
+If Copilot in Dynamics 365 ERP apps (preview) is also enabled, select **Copilot** > **App Chat** to open generative help and guidance. Otherwise, selecting **Copilot** opens the sidecar directly. For more information, see [The Copilot button](copilot-for-finance-operations.md#the-copilot-button).
 
 :::image type="content" source="media/copilot-help-welcome.png" alt-text="Copilot help pane in the user experience." lightbox="media/copilot-help-welcome.png":::
 

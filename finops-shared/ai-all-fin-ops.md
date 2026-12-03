@@ -1,10 +1,11 @@
 ---
 author: edupont04
 ms.topic: include
-ms.date: 01/29/2026
+ms.date: 12/03/2026
 ms.author: edupont
 ms.service: dynamics-365-cross-app
 ms.reviewer: edupont
+ai-usage: ai-assisted
 ---
 You can add Copilot to solutions with finance and operations apps. The finance and operations apps in Dynamics 365 share Copilot capabilities, and there are also app-specific agentive features. This section provides an overview of Copilot and AI agent capabilities in the finance and operations apps.
 
@@ -12,6 +13,7 @@ The following Copilot experiences are available in all finance and operations ap
 
 | Feature | Description | Learn more |
 |---------|-------------|----------------|
+| **Copilot in Dynamics 365 ERP apps (preview)** | Users select **Copilot** > **M365 Copilot** to find, analyze, create, update, and delete ERP records with the Dynamics 365 ERP apps agent, in the context of the page they have open. | [Use Copilot in Dynamics 365 ERP apps](../articles/fin-ops-core/fin-ops/copilot/copilot-erp-use.md) |
 | **Generative help and guidance** | Copilot transforms the support experience with a conversational sidecar in finance and operations apps. Users can enter questions or express their needs directly in the app. | [Generative help and guidance with Copilot](/dynamics365/fin-ops-core/fin-ops/copilot/copilot-generative-help) |
 | **Workflow history summary** | Users can get an AI-generated summary of the workflow history that they're viewing on the **Workflow history** page. | [Workflow history summary](/dynamics365/fin-ops-core/fin-ops/organization-administration/workflow-history-summary) |
 | **Enhanced user feedback for Copilot and related experiences** | Users can provide product feedback to Microsoft by selecting thumbs-up or thumbs-down buttons. | [Enhanced user feedback for Copilot and related experiences](/dynamics365/fin-ops-core/dev-itpro/copilot/enable-copilot-feedback) |
