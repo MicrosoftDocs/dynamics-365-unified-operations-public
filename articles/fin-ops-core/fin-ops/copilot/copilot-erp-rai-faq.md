@@ -44,7 +44,7 @@ Copilot doesn't replace review of business records. Users should check answers a
 
 ## How was it evaluated? What metrics are used to measure performance?
 
-The evaluation of Copilot in Dynamics 365 ERP apps was conducted through rigorous testing across various scenarios within finance and operations apps such as the procure-to-pay business process. Performance metrics include accuracy, user satisfaction ratings, and overall impact on user productivity and application usability.
+The D365 ERP App was evaluated through rigorous testing across a range of scenarios in Finance and Operations apps, including the procure-to-pay business process. The evaluation dataset contains over thousands of examples and covers both action (Create/Update/Delete) and non-action (Read) operations. Performance was measured on task success rate (TSR), groundedness, recency, structure, depth, latency, cost (token count) and user satisfaction ratings. We also assessed the overall impact on user productivity and application usability. In addition, the App was tested on critical non-ERP scenarios, such as harmful content, security and compliance, and groundedness. These tests used both single-turn and multi-turn examples, and the App performed satisfactorily.
 
 ## How does Copilot process a request?
 
