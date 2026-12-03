@@ -6,7 +6,7 @@ ms.author: jodahl
 ms.reviewer: kamaybac
 ms.search.form:
 ms.topic: how-to
-ms.date: 10/23/2026
+ms.date: 11/30/2026
 ai-usage: ai-assisted
 ms.custom:
   - bap-template
@@ -69,15 +69,17 @@ To close a contract, follow these steps:
 1. Open the rental contract.
 1. Select **Contract closing** on the Action Pane to launch the contract closing wizard.
 1. On the **Select contract lines** step, choose the lines to include in the final invoice. You can select any line that isn't already closed, but the lines you select must all have the same line status and be closable together:
-        - You can include lines that are still *Active* when their estimated return dates match, and when the template doesn't use calendar-based invoicing.
+    - You can include lines that are still *Active* when their estimated return dates match, and when the template doesn't use calendar-based invoicing.
     - Lines that are called off must share one call-off date and time.
 
-        On templates that use the best rate calculation, select **Prorate calculation** to calculate the closing amount from each line's active price line, prorated per day, instead of from the daily, weekly, and monthly rates.
+    On templates that use the best rate calculation, select **Prorate calculation** to calculate the closing amount from each line's active price line, prorated per day, instead of from the daily, weekly, and monthly rates. The hours allowed of the active price line are prorated in the same way.
+
 1. On the **Review contract closing information** step, review the amounts in the **Fleet item** group. To see the best rate calculation (BRC) for a fleet item, select it and then select **Details**, where **Modify periods** lets you correct the period split. The BRC determines the optimal rate based on the actual rental duration. For example, if a customer rented a fleet item for 20 days at a daily rate, the BRC might determine that a weekly and daily combination over the same period results in a lower total cost for the customer. Templates that use calendar-based invoicing or hourly billing are totaled by their own method instead, and the best rate controls are disabled for hourly billing.
 1. Review any additional charges:
     - **Fuel charges** – Created when the inbound fleet item movement is received, if **Fuel calculation** or **Diesel calculation** is enabled on the contract and the rental template has a charge line with fee type *Fuel*. The amount of fuel added, recorded in **Fuel level** on the inbound movement, is the quantity. It's priced at the contract's **Fuel price** or **Diesel price**, according to the fuel type of the fleet item model. The rental template supplies the contract's default calculation settings and prices.
     - **Overtime hours** – Based on actual usage hours compared to the shift agreement (single shift, double shift, or continuous).
     - **Damage charges** – When you record damage on a fleet item movement for the contract, a once charge is added to the contract line of the fleet item. The charge is priced from the rental template line that has **Add damage charge to contract** selected. On the invoice, a charge line that has **Damage** selected lists the damage recorded for the fleet item on this contract.
+
 1. Review the **sales tax** on the same **Review contract closing information** step, and record the payment. The step shows the amount to be invoiced, the sales tax on it, and the resulting gross amount, so the figure you take payment against is the figure that the customer is invoiced.
 1. Adjust charges if needed. Select the optional final charges to add in **Select final charges** on the **Select contract lines** step. You can also add a one-time charge with **Add Line - Once charge**, or correct the period split of a fleet item with **Details** and **Modify periods**.
 1. On the **Finalize** step, choose how to complete the closing. **Generate and post invoice**, **Print invoice**, and **Remove fleet item from contract** are selected by default. Lines are closed and their fleet items removed only when **Generate and post invoice** and **Remove fleet item from contract** are both selected. To create the invoice schedule without posting it, clear **Generate and post invoice** and select **Create invoice schedule only**.
@@ -146,7 +148,7 @@ Select a contract line, and then select **Calculator** > **Last calculation** on
 The closing figures also include the charges identified during the return:
 
 - **Overtime hours** – If the customer used the fleet item for more hours than the shift agreement allowed, the extra hours are charged at the overtime rate. For example, if 40 hours were allowed on a weekly rental and 51 hours were put on the fleet item, 11 hours are overtime. Learn more in [Overtime at closing](#overtime-at-closing).
-- **Fuel charges** – The amount of fuel added, recorded in **Fuel level** on the received inbound fleet item movement, charged at the contract's **Fuel price** or **Diesel price**. The rental template supplies the default prices and **Fuel calculation** or **Diesel calculation** settings; the contract's settings determine whether the charge applies.
+- **Fuel charges** – Charge for the amount of fuel added, recorded in **Fuel level** on the received inbound fleet item movement, at the contract's **Fuel price** or **Diesel price**. The rental template supplies the default prices and **Fuel calculation** or **Diesel calculation** settings. The contract's settings determine whether the charge applies.
 - **Damage charges** – Once charges that are added to the contract line of the fleet item when damage is recorded on a fleet item movement for the contract. They're priced from the rental template line that has **Add damage charge to contract** selected.
 
 > [!TIP]
@@ -154,13 +156,21 @@ The closing figures also include the charges identified during the return:
 
 ### Overtime at closing
 
-The best rate calculation measures overtime on the same basis as the rate. Usage runs up to the meter reading recorded when the fleet item is received back on the inbound fleet item movement, or, if the fleet item hasn't been received, to the latest reading recorded during the contract. The hours allowed come from the hours allowance on the daily, weekly, and monthly prices, multiplied by the days, weeks, and months in the calculation, less any stand-down hours. Usage above the hours allowed is overtime, charged at the overtime rate, and the final invoice includes the overtime that hasn't been invoiced yet.
+The best rate calculation measures overtime on the same basis as the rate over the whole rental. With the default **Service meter unit calculation** of *Full period* on the rental template, usage runs from the reading taken at shipment, **SMU when shipped out**, to the meter reading recorded when the fleet item is received back on the inbound fleet item movement. If the fleet item isn't received, usage runs to the latest reading recorded during the contract. The hours allowed come from the hours allowance on the daily, weekly, and monthly prices, multiplied by the days, weeks, and months in the calculation, less any stand-down hours. Usage above the hours allowed is overtime, charged at the overtime rate.
 
-The **Overtime billing method** on the contract line decides how much overtime is left for the closing:
+The closing compares the rent and overtime for the whole rental with the amounts that are already invoiced, and the final invoice bills the difference. Hours below the allowance in one period offset hours above it in another. If the periodic invoices bill more than the value of the whole rental (for example, rent for a month that the customer didn't complete), the final invoice credits the difference.
 
-- *End of contract* – The closing bills the overtime for the whole rental. These lines have no approval step, so the overtime goes straight onto the final invoice.
-- *Period* – Overtime was billed for each invoice period during the rental, so the closing bills only the rest.
-- *Last reading* – Overtime was billed up to the latest reading in each invoice period, so the closing bills the usage after the last billed reading.
+The **Overtime billing method** on the contract line decides how much overtime is billed before the closing:
+
+- *End of contract* – No overtime is billed before the closing. The closing bills the overtime for the whole rental. These lines have no approval step, so the overtime goes straight onto the final invoice.
+- *Period* – The overtime for each invoice period is billed on the invoice that follows the period.
+- *Last reading* – The overtime up to the latest reading is billed in each invoice period.
+
+For example, a fleet item is rented from September 1 to October 12 at $31,000 a month with 200 hours allowed, $7,000 a week with 45.16 hours allowed, $1,000 a day with 6.45 hours allowed, and $155 for each hour of overtime. The meter reads 1,000 hours at shipment, 1,220 on September 30, and 1,300 at the return.
+
+- During the rental, September's 20 hours above the allowance are billed as overtime: $3,100.
+- At closing, the calculation assigns the 42 days to 1 month, 1 week, and 5 days. That's $43,000 of rent, with 277.41 hours allowed: 200 for the month, 45.16 for the week, and 32.25 for the 5 days. The customer used 300 hours, so 22.59 hours are overtime: $3,501.45.
+- The rental totals $46,501.45, and the final invoice bills the difference from the rent and overtime that are already invoiced.
 
 Learn more in [Invoice rental contracts](invoice-rental-contracts.md#handle-overtime-charges).
 

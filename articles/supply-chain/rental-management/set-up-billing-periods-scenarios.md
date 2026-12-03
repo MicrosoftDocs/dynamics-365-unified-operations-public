@@ -6,7 +6,7 @@ ms.author: jodahl
 ms.reviewer: kamaybac
 ms.search.form:
 ms.topic: how-to
-ms.date: 10/23/2026
+ms.date: 12/02/2026
 ai-usage: ai-assisted
 ms.custom:
   - bap-template
@@ -114,6 +114,8 @@ For each invoice method, configure the following fields:
 
 > [!NOTE]
 > **Invoice on specific day** can't be combined with **In arrears** or **Number of days**. The system clears the conflicting fields. Price periods measured in months are invoiced on the specific day and other price periods on the last day of each invoice period. The rental template must have a **Calendar** assigned.
+
+With **Invoice on specific day**, a monthly period that's shorter than the **Invoice days** of its period code, such as the first month of a rental that starts mid-month, is priced in proportion. Its price is the monthly rate divided by **Invoice days**, times the open days of the template's calendar in the period, and its hours allowed are prorated in the same proportion. For example, with 22 invoice days and a Monday-to-Friday calendar, a rental that starts on Sunday, August 16, 2026 has 11 open days until August 31. Its first month is billed at half the monthly rate, with half the hours allowed.
 
 ## Set up billing scenarios
 

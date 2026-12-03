@@ -6,7 +6,7 @@ ms.author: jodahl
 ms.reviewer: kamaybac
 ms.search.form:
 ms.topic: how-to
-ms.date: 10/23/2026
+ms.date: 12/02/2026
 ai-usage: ai-assisted
 ms.custom:
   - bap-template
@@ -28,6 +28,8 @@ Rental management supports two types of stand-down credits:
 
 The stand-down amount isn't always a flat daily-rate credit. It depends on the rental template settings and on whether you register a partial day.
 
+On a line whose rates include hours allowed, a stand-down also lowers the hours allowed, so the customer isn't billed overtime for hours that were credited. A partial-day stand-down lowers them by the hours that you register, and a full-day stand-down lowers them by the hours allowed for each day. With the *Last reading* overtime billing method, the hours allowed are lowered at contract closing. On a line that's billed through an SMU based charge, the hours of a partial-day stand-down lower the minimum of the charge for the period. Learn more in [Bill usage hours with a monthly minimum](invoice-rental-contracts.md#bill-usage-hours-with-a-monthly-minimum).
+
 ## Apply a stand-down credit
 
 To apply a stand-down credit to a rental contract, follow these steps:
@@ -35,12 +37,12 @@ To apply a stand-down credit to a rental contract, follow these steps:
 1. Open the rental contract.
 1. Select **Contract stand-down** on the Action Pane. The command is available while the contract is *Active*. To register a stand-down for a single line, select the line, and then select **Register stand-down**.
 1. In the stand-down form, select the relevant main lines on the **Rental contract items** tab. Attachments on a selected line get their own stand-down records.
-1. Set the **From date** and **To date** for the stand-down period. The number of stand-down days is read-only. The system derives it from the two dates, so you can't type a day count of your own. When the rental template uses **Calendar-based invoicing** or **Use calendar for stand-down**, the system counts only the days that are open in the template calendar. Otherwise, it counts every day from **From date** to **To date**.
-1. For a partial stand-down (hourly), select **Register partial day** and enter the number of hours that the fleet item was unused in **Hours**, which is editable only when you register a partial day. The system prorates the credit against the hours allowed on the rate, and recalculates **Days** and **To date** from the hours that you enter.
+1. Set the **From date** and **To date** for the stand-down period. Both dates must be within the rental period of the line. The number of stand-down days is read-only. The system derives it from the two dates, so you can't type a day count of your own. When the rental template uses **Calendar-based invoicing** or **Use calendar for stand-down**, the system counts only the days that are open in the template calendar. Otherwise, it counts every day from **From date** to **To date**.
+1. For a partial stand-down (hourly), select **Register partial day** and enter the number of hours that the fleet item was unused in **Hours**, which is editable only when you register a partial day. The system prorates the credit against the hours allowed on the rate, and recalculates **Days** and **To date** from the hours that you enter. When the rates of the line include hours allowed, enter at most the hours allowed for one day.
 1. Select a **Reason code** that explains why you apply the stand-down (for example, *Weather*, *Fleet item breakdown*, or *Customer request*).
 1. Select **OK** to create the stand-down record. **From date** can't be earlier than the earliest invoice period that can still be credited. If overtime is already approved for the period, you're asked to confirm, because the approved overtime doesn't change.
 
-The system calculates the stand-down amount for each line from the billing rate and the derived days or the hours that you entered. When you register from a line, the dialog shows it in **Stand-down amount**. If the **Prorate stand-down** option is enabled on the rental template, the calculation uses the prorated active rental rate rather than the base rate.
+The system calculates the stand-down amount for each line from the billing rate and the derived days or the hours that you entered. When you register from a line, the dialog shows it in **Stand-down amount**. If the **Prorate stand-down** option is enabled on the rental template, the calculation uses the prorated active rental rate rather than the base rate. For a partial day, each hour is credited at the day's rate divided by the hours allowed for one day.
 
 The stand-down credit appears on the next invoice, or on the final invoice when you close the contract.
 
