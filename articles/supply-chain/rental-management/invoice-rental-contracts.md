@@ -6,7 +6,7 @@ ms.author: jodahl
 ms.reviewer: kamaybac
 ms.search.form:
 ms.topic: how-to
-ms.date: 10/23/2026
+ms.date: 12/02/2026
 ai-usage: ai-assisted
 ms.custom:
   - bap-template
@@ -227,6 +227,28 @@ Two periodic jobs maintain the rows. **Update calendar calculation journals** re
 
 When you extend the estimated return date on the header, the prompt that cascades the change to the lines offers to update the calendar calculation journals.
 
+## Choose how to charge for SMU usage
+
+Rental management has two separate mechanisms for charging for the hours that a fleet item runs, as measured by its service meter unit (SMU) readings. They're set up in different places, calculated by different processes, and invoiced on different lines. Choose one mechanism for each fee before you set up the rental template and the rates.
+
+- **Hours allowed and overtime on the main line** – The rent of the main line includes a number of hours. Hours above them are overtime, charged at an hourly rate as part of the main line. The rates, the hours allowed, and the overtime rate come from the rental rates.
+- **An SMU based charge on a rental template line** – A separate miscellaneous charge bills the hours used in each period at a price for each hour, with a minimum for each period. The price and the minimum come from the rental template line, and the charge is billed on top of the rent of the main line.
+
+| Consideration | Hours allowed and overtime on the main line | SMU based charge on a template line |
+|---|---|---|
+| Use it for | Billing the rental by usage: a rent that includes hours, the hours above them, and a monthly minimum | A usage fee on top of the rent, such as tire wear or a repair reserve for each engine hour |
+| Price and minimum | The rental rates, so they can differ by rental class and customer | The template line: one price and one minimum for every rental class and customer that uses the template |
+| Review before invoicing | Optional, with overtime approvals | None |
+| Partial periods | Prorated and priced at contract closing with the weekly and daily rates and their hours allowed | The minimum is prorated by the days rented |
+| Stand-down | Credits the rent and lowers the hours allowed | The hours of a partial-day stand-down lower the minimum |
+| Contract closing | The best rate calculation recalculates the whole rental and settles all hours | Bills the usage of the last period |
+
+**Use hours allowed and overtime on the main line to bill a fleet item by usage.** The price, the hours included, and the minimum stay with the rental rates of each rental class and customer. Overtime can be reviewed before it's invoiced, and contract closing settles the whole rental at the best rate. This approach also applies when a customer pays only for usage with a monthly minimum—make the monthly rate the minimum hours at the hourly price, as described in [Bill usage hours with a monthly minimum](#bill-usage-hours-with-a-monthly-minimum).
+
+**Use an SMU-based charge only for a separate per-hour fee** that's the same for every fleet item on the template and comes on top of the rent. When a contract has both, each bills a different fee: the main line bills the rental, and the SMU-based charge bills the extra fee. Learn more in [The Line details FastTab](set-up-rental-templates.md#the-line-details-fasttab).
+
+**Hourly billing** on the rental template is a different thing again: it bills the clock hours that you record on the line, not meter readings. Learn more in [Record hours on an hourly billing line](#record-hours-on-an-hourly-billing-line).
+
 ## Handle overtime charges
 
 When a customer uses a fleet item for more hours than their shift agreement allows, the system creates an overtime approval record and bills the excess. The **Overtime billing method** on the contract line decides which window is measured:
@@ -242,6 +264,37 @@ For example, a customer rents a fleet item for one week on a single-shift agreem
 Whether anyone reviews the charge depends on **Approval required** on the contract line. When that flag is cleared, the system creates and approves the record in the same transaction, and writes the price line without review. No record is created when usage is inside the allowance, so an empty list means there was no overtime rather than a job that didn't run. Review pending records at **Rental management (Preview)** > **Common** > **Rental contracts** > **Rental overtime approvals**.
 
 Overtime settings are configured in the rental template. Learn more in [The Rental template header FastTab](set-up-rental-templates.md#the-rental-template-header-fasttab).
+
+### Record a meter reading for each invoice period
+
+With the *Period* method, the first window starts at the reading taken at shipment, and each later window starts at the reading that ended the window before it. A window ends at the reading whose capture date is the last day of the invoice period. Record a reading dated on the last day of each invoice period before you generate the next invoice schedule.
+
+A reading comes from a fleet item movement, or you can enter one on the fleet item. On the **Usage information** FastTab, enter the reading in **Last SMU** and its date and time in **Last SMU capture date**. The reading is added to the usage history of the fleet item.
+
+Overtime is measured up to the end of the last invoice period that's already invoiced. When the invoice method doesn't invoice in arrears, each invoice therefore bills the rent for its own period and the overtime for the period before it. Contract closing bills the overtime for the last period. It also measures the whole rental, so it settles all usage, including usage that the periodic invoices didn't bill. Learn more in [Overtime at closing](call-off-close-rental-contracts.md#overtime-at-closing).
+
+### Bill usage hours with a monthly minimum
+
+Some customers pay for the hours that a fleet item runs, with a minimum for each month. For example, a customer pays $155 for each hour of use, and for at least 200 hours a month. Bill this customer with hours allowed and overtime on the main line, not with an SMU-based charge. Learn why in [Choose how to charge for SMU usage](#choose-how-to-charge-for-smu-usage). Set it up as follows:
+
+1. Go to **Rental management (Preview)** > **Setup** > **Periods** > **Period codes** and [set up period codes](set-up-billing-periods-scenarios.md) for a month, a week, and a day, and an overtime period code. The monthly period code has the *Month* time unit, so that months are counted as calendar months. The day is the **Base period**. The overtime period code has the *Service meter unit* time unit, and **Overtime** set to *Yes*.
+1. Go to **Rental management (Preview)** > **Setup** > **Periods** > **Rental billing scenarios** and [create a billing scenario](set-up-billing-periods-scenarios.md) with the monthly price line at sequence number *1*, and the weekly, daily, and overtime price lines at sequence number *0*. The monthly price line produces the invoices. The other price lines supply the rates that contract closing and stand-down credits use.
+1. Go to **Rental management (Preview)** > **Setup** > **Rental rates** > **Rental rates** and [enter the rental rates](set-up-rental-rates-discounts.md). The monthly rate is the minimum hours times the hourly price, and its **Hours allowed** is the minimum. Give the weekly and daily rates, and their hours allowed, the same share of the month. The overtime rate is the hourly price.
+
+    | Period | Rate | Hours allowed |
+    |---|---|---|
+    | Month | $31,000 (200 hours at $155) | 200 |
+    | Week | $7,000 (7/31 of the month) | 45.16 |
+    | Day | $1,000 (1/31 of the month) | 6.45 |
+    | Overtime | $155 | - |
+
+1. Go to **Rental management (Preview)** > **Setup** > **Rental templates** and open the relevant rental template. Set **Overtime billing method** to *Period*. Set **Approval required** to *No*, so that generating an invoice schedule calculates the hours above the minimum and bills them without review. Learn more in [Set up rental templates](set-up-rental-templates.md).
+1. To bill by calendar month, use an invoice method that invoices on a specific day, with **Specific day to invoice** set to *31*. Learn more in [Set up invoice methods](set-up-billing-periods-scenarios.md#set-up-invoice-methods).
+1. During the rental, record a meter reading dated on the last day of each month. Learn more in [Record a meter reading for each invoice period](#record-a-meter-reading-for-each-invoice-period).
+
+Each month, the customer pays $31,000 for up to 200 hours and $155 for each hour above them. The hours above the minimum are billed on the invoice that follows the month. When the rental ends, contract closing prices the whole rental as months, weeks, and days, with the hours allowed of the same periods, and bills the difference from what's already invoiced. Learn more in [Overtime at closing](call-off-close-rental-contracts.md#overtime-at-closing).
+
+A partial-day stand-down credits the hours that you register and lowers the hours allowed by the same hours. For example, a stand-down of 7 hours lowers the month's hours allowed from 200 to 193, so the customer pays for at least 193 hours that month. Learn more in [Handle stand-down credits and concessions](handle-stand-down-credits-concessions.md).
 
 ## Record hours on an hourly billing line
 

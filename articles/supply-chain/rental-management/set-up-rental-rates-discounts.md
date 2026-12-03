@@ -6,7 +6,7 @@ ms.author: jodahl
 ms.reviewer: kamaybac
 ms.search.form:
 ms.topic: how-to
-ms.date: 11/19/2026
+ms.date: 11/24/2026
 ai-usage: ai-assisted
 ms.custom:
   - bap-template
@@ -104,6 +104,9 @@ To set up book rates, follow these steps:
 
 > [!NOTE]
 > After you save a rate record, you can't edit its key fields (account code and relation, class relation, price factors, and type). To correct a key, create a new record.
+
+> [!TIP]
+> To bill the hours that a fleet item runs, with a minimum for each month, enter the minimum as the **Hours allowed** of the monthly rate. Learn more in [Bill usage hours with a monthly minimum](invoice-rental-contracts.md#bill-usage-hours-with-a-monthly-minimum).
 
 ## Change rates in bulk
 

@@ -6,7 +6,7 @@ ms.author: jodahl
 ms.reviewer: kamaybac
 ms.search.form: RentalTemplate
 ms.topic: how-to
-ms.date: 10/23/2026
+ms.date: 12/02/2026
 ai-usage: ai-assisted
 ms.custom:
   - bap-template
@@ -113,7 +113,7 @@ The **Rental template header** FastTab identifies the template and defines defau
     - **Prorate stand-down** – Set to *Yes* to prorate stand-down credits from the active rate on contracts without calendar-based invoicing. Otherwise, the calculation uses the base rate. For stand-down recorded in days, this setting also controls the hours deducted from the included SMU allowance.
     - **Notify user of suggested attachments and bulk fleet items** – Set to *Yes* to notify coordinators when they add a main line whose rental class has suggested attachments or bulk fleet items.
 
-    Overtime billing requires a period code marked for overtime, and stand-down credits require a stand-down period code. Learn more in [Period code flags](set-up-billing-periods-scenarios.md#period-code-flags). Learn more about overtime approvals in [Handle overtime charges](invoice-rental-contracts.md#handle-overtime-charges).
+    Overtime billing requires a period code marked for overtime, and stand-down credits require a stand-down period code. Learn more in [Period code flags](set-up-billing-periods-scenarios.md#period-code-flags). Learn more about overtime approvals in [Handle overtime charges](invoice-rental-contracts.md#handle-overtime-charges). Learn when to bill usage with overtime and when with an SMU based charge in [Choose how to charge for SMU usage](invoice-rental-contracts.md#choose-how-to-charge-for-smu-usage).
 
     > [!IMPORTANT]
     > Enable **Prorate stand-down** for long-term rentals without calendar-based invoicing. Otherwise, a credit based on the daily rate can exceed the prorated value of the customer's monthly rental.
@@ -129,7 +129,7 @@ The **Rental template header** FastTab identifies the template and defines defau
     - **Payment** – Select the default payment terms.
 
 - The **Best rate calculation defaults** field group controls how the best rate calculation (BRC) evaluates rental duration and usage. Make the following settings in this group:
-    - **Service meter unit calculation** – Select whether SMU calculation covers the full period or only the last period.
+    - **Service meter unit calculation** – Select whether the best rate calculation measures service meter unit (SMU) usage over the full period or only over the last period. With *Full period*, contract closing measures usage over the whole rental, from the reading taken at shipment, against the hours allowed for the whole rental. Learn more in [Overtime at closing](call-off-close-rental-contracts.md#overtime-at-closing).
     - **Full period** – Set to *Yes* to evaluate the whole rental period. Set to *No* to evaluate only the part that hasn't been invoiced.
     - **Use calendar for best rate calculation** – Set to *Yes* to count days according to the template's work calendar during BRC. This setting is available only when a **Calendar** is selected.
     - **Use calendar for stand-down** – Set to *Yes* to use the template's work calendar for stand-down calculations. This setting is available only when a **Calendar** is selected.
@@ -149,7 +149,7 @@ The **Rental template lines** FastTab defines miscellaneous charges that can acc
 - **Delivery/pickup freight** – A final invoice charge, so that pickup costs are billed when the work is done.
 - **Environmental fee** – Typically 1.5% of the rental fee with a maximum cap.
 - **Damage waiver** – Optional fire, theft, and vandalism coverage.
-- **SMU-based charges** – Per-hour charges for tire wear, rental repair reserve, or other usage-based fees. Set **SMU based charge** on the template line, and use **Minimum hours** to guarantee a minimum charge.
+- **SMU-based charges** – Per-hour charges for tire wear, rental repair reserve, or other usage-based fees. Set **SMU based charge** on the template line, and use **Minimum SMU** to guarantee a minimum charge. An SMU based charge is billed on top of the rent. To bill the rental itself by usage, use hours allowed and overtime on the main line instead. Learn more in [Choose how to charge for SMU usage](invoice-rental-contracts.md#choose-how-to-charge-for-smu-usage).
 
 To create a charge definition, select **Add line** on the FastTab's toolbar. Edit a line directly in the grid or select it to change additional settings on the **Line details** FastTab. To delete a selected line, select **Remove** on the toolbar.
 
@@ -214,9 +214,11 @@ The **General** tab controls how to calculate the charge, attach it to a rental 
     - **No invoice on credit** – Set to *Yes* to exclude the charge when its main line produces a credit.
     - **Damage** – Set to *Yes* to use the miscellaneous charge to record damage on the contract. This setting is available only for line-level charges.
 
-- The **SMU based charge** field group defines usage-based miscellaneous charges. Make the following settings in this group:
+- The **SMU based charge** field group defines usage-based miscellaneous charges, which are billed on top of the rent of the main line. Make the following settings in this group:
     - **SMU based charge** – Set to *Yes* to base the charge on SMU usage. This setting is available for *Line - Recurring* charges and *Line - Once* charges marked for the final invoice. Use an *End of period* invoice method to avoid having to adjust calculated values manually.
-    - **Minimum hours** – Enter the minimum usage to bill for each period. The system bills actual usage when it exceeds this minimum. This field is available only when **SMU based charge** is set to *Yes*.
+    - **Minimum SMU** – Enter the minimum usage to bill for each period. The system bills actual usage when it exceeds this minimum. This field is available only when **SMU based charge** is set to *Yes*.
+
+    The first period's usage is measured from the reading taken at shipment. For a first or last period that covers only part of a month, the minimum is prorated by the days rented. For example, a minimum of 200 hours a month is 103.23 hours for October 16 to 31, which is 16 of the month's 31 days. The hours of a partial-day stand-down lower the minimum for the period. Learn more in [Handle stand-down credits and concessions](handle-stand-down-credits-concessions.md).
 
 The **Financial dimensions** tab holds the **Default financial dimensions** for the selected template line. Select a value for each dimension that you need, such as a department or cost center. The available dimensions depend on your organization's financial dimension setup, so the fields can differ between environments.
 
