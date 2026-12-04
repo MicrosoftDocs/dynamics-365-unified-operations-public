@@ -2343,6 +2343,14 @@ items:
         href: ../fin-ops/copilot/copilot-for-finance-operations.md
       - name: Generative help and guidance with Copilot
         href: ../fin-ops/copilot/copilot-generative-help.md
+      - name: Copilot in Dynamics 365 ERP apps (preview)
+        items:
+        - name: Turn on Copilot in Dynamics 365 ERP apps
+          href: copilot/copilot-erp-enable.md
+        - name: Use Copilot in Dynamics 365 ERP apps
+          href: ../fin-ops/copilot/copilot-erp-use.md
+        - name: Responsible AI FAQ for Copilot in Dynamics 365 ERP apps
+          href: ../fin-ops/copilot/copilot-erp-rai-faq.md
       - name: Deploy Dynamics 365 agents by using the agent deployment wizard
         href: ../dev-itpro/copilot/agent-deployment.md
       - name: Agent management
@@ -2433,6 +2441,8 @@ items:
         href: responsible-ai/responsible-ai-overview.md
       - name: Responsible AI FAQ for Generative help and guidance with Copilot
         href: ../fin-ops/copilot/faq-copilot-generative-help.md
+      - name: Responsible AI FAQ for Copilot in Dynamics 365 ERP apps (preview)
+        href: ../fin-ops/copilot/copilot-erp-rai-faq.md
       - name: Responsible AI FAQ for Workflow history summary
         href: ../fin-ops/copilot/workflow-history-summary-faq.md
       - name: Responsible AI FAQ for Immersive Home in finance and operations apps  

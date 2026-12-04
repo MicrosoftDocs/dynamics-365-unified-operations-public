@@ -22,6 +22,7 @@ ms.reviewer: johnmichalak
 [!INCLUDE[responsible-ai-features](../includes/responsible-ai-features.md)]
 
 - [Responsible AI FAQ for generative help and guidance with Copilot in finance and operations apps](../../fin-ops/copilot/faq-copilot-generative-help.md)
+- [Responsible AI FAQ for Copilot in Dynamics 365 ERP apps (preview)](../../fin-ops/copilot/copilot-erp-rai-faq.md)
 - [Responsible AI FAQ for workflow history summary](../../fin-ops/copilot/workflow-history-summary-FAQ.md)
 - [Responsible AI FAQ for Immersive Home in finance and operations apps](../../fin-ops/copilot/faq-immersive-home.md)
 
