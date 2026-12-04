@@ -24,6 +24,19 @@ Copilot in Dynamics 365 ERP apps is off by default. To make it available, an adm
 2. Turn on the feature in finance and operations apps.
 3. Optional: Roll out Copilot to specific users with finance and operations security roles.
 
+## Prerequisites
+
+Before you turn on Copilot, review the licensing requirements.
+
+### Licensing
+
+Users need an eligible Dynamics 365 license to use Copilot in Dynamics 365 ERP apps.
+
+- **Full users:** Eligible Finance, Supply Chain Management, Commerce, Project Operations, and Human Resources licenses, including Finance Premium and Supply Chain Management Premium, include the basic embedded experience without an additional Microsoft 365 Copilot license.
+- **Microsoft 365 grounding:** An additional eligible Microsoft 365 Copilot entitlement is required for grounding in Microsoft 365 content, such as email, chats, and files.
+
+Licensing doesn't grant additional access to ERP data or actions. Users must have the appropriate finance and operations security permissions.
+
 ## Make the agent available in Microsoft 365
 
 Do this step in the Microsoft 365 admin center. It controls which users can use the agent, both in the Microsoft 365 Copilot app and in the pane inside finance and operations apps.
