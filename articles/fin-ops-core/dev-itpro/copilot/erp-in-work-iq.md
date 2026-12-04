@@ -4,7 +4,7 @@ description: Learn how Dynamics 365 ERP in Work IQ brings finance and operations
 author: jaredha
 ms.author: jaredha
 ms.topic: how-to
-ms.date: 11/17/2026
+ms.date: 12/01/2026
 ms.update-cycle: 180-days
 ms.custom: bap-template
 ms.reviewer: twheeloc
@@ -62,6 +62,7 @@ Availability and use of Dynamics 365 ERP in Work IQ are subject to administrator
 
 Before you enable Dynamics 365 ERP in Work IQ, make sure that you meet the following prerequisites:
 
+- Your finance and operations apps environment is on version 10.0.50 or greater.
 - Your finance and operations apps environment meets the [prerequisites for the Dynamics 365 ERP MCP server](copilot-mcp.md#prerequisites).
 - Users have the security roles in finance and operations apps that they need for the data and tasks that they work with.
 - To use business skills, the **Business skills (preview)** feature is enabled. For more information, see [Business skills prerequisites](mcp/erp-business-skills.md#prerequisites).
@@ -100,8 +101,11 @@ The following table describes which capabilities are available in each client su
 | Microsoft Copilot Chat | Supported | Not supported | Enable Work IQ in Copilot Chat. Learn more in [Set up Business Applications in Work IQ](/power-platform/admin/business-applications-work-iq/quickstart). |
 | Copilot Cowork | Supported | Supported | Enable Work IQ in Copilot Cowork. Learn more in [Use the Business Applications in Work IQ plugin in Cowork](/microsoft-365/copilot/cowork/cowork-work-iq). |
 
-> [!TIP]
-> To update records and complete business processes in finance and operations apps from Copilot Cowork, use the Dynamics 365 ERP apps plugin for Copilot Cowork. For more information, see [Enable the Dynamics 365 ERP apps plugin for Copilot Cowork](enable-copilot-cowork-erp.md).
+> [!NOTE]
+> To update records and complete business processes in finance and operations apps from Copilot Cowork, use either the Business apps plugin or the Dynamics 365 ERP apps plugin. Don't use both plugins at the same time. When you enable the Business apps plugin, the Dynamics 365 ERP apps plugin is disabled. To select a plugin, consider which apps and environments users need to access:
+>
+> - **Business apps plugin:** Provides access to all enabled Dynamics 365 business applications in all environments. The Dynamics 365 ERP MCP server is one endpoint in this plugin, alongside the other Dynamics 365 apps, so the plugin includes all the same actions as the Dynamics 365 ERP apps plugin. Use this plugin when users need to work with more than one Dynamics 365 app or environment. For more information, see [Use the Business Applications in Work IQ plugin in Cowork](/microsoft-365/copilot/cowork/cowork-work-iq).
+> - **Dynamics 365 ERP apps plugin:** Provides access only to Dynamics 365 finance and operations apps in a single selected environment, through the operations of the Dynamics 365 ERP MCP server. Use this plugin when users need access only to finance and operations apps in one environment. For more information, see [Enable the Dynamics 365 ERP apps plugin for Copilot Cowork](enable-copilot-cowork-erp.md).
 
 ## Related information
 

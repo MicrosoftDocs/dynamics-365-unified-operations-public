@@ -4,7 +4,7 @@ description: This article lists the features and enhancements that are included 
 author: johnmichalak
 ms.author: johnmichalak
 ms.reviewer: johnmichalak
-ms.date: 10/26/2026
+ms.date: 12/01/2026
 ms.update-cycle: 1095-days
 ms.topic: whats-new
 ms.custom:
@@ -29,7 +29,8 @@ This section lists the features included in this release when available. The art
 
 | Module or feature area | Feature name | More information | Enabled by |
 | --- | --- | --- | --- |
-| Nothing at this time |  |  |  |
+| Agent foundation | Dynamics 365 ERP in Work IQ (preview) | [Dynamics 365 ERP in Work IQ](../../dev-itpro/copilot/erp-in-work-iq.md) brings finance and operations data, business logic, and business skills into Work IQ. Copilot and agents can use it to answer questions from ERP data and complete governed ERP tasks. | Admin |
+| Agent foundation | ERP business skills (preview) | [Business skills](../../dev-itpro/copilot/mcp/erp-business-skills.md) are reusable instructions that capture how your organization completes work in finance and operations apps, such as policies, approval rules, and exception handling. Agents access business skills through the Dynamics 365 ERP MCP server and Business Applications in Work IQ. | Admin |
 
 ## Feature enhancements included in this release
 

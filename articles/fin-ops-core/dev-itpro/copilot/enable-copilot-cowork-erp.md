@@ -1,11 +1,11 @@
 ---
 title: Enable the Dynamics 365 ERP apps plugin for Copilot Cowork
 description: Learn how to enable the Dynamics 365 ERP apps plugin for Microsoft Copilot Cowork so that users in your organization can work with finance and operations data through Cowork.
-author: anupams
+author: jaredha
 ms.author: anupams
-ms.reviewer: johnmichalak
+ms.reviewer: twheeloc
 ms.topic: how-to
-ms.date: 10/27/2026
+ms.date: 11/30/2026
 ms.update-cycle: 180-days
 ms.custom: bap-template
 ms.collection:
@@ -137,6 +137,12 @@ After you connect the environment, the plugin's tools become available in your c
 > [!IMPORTANT]
 > The Dynamics 365 ERP apps plugin respects all existing security roles and data access permissions. Users can only access data through Copilot Cowork that they can already access through the finance and operations applications.
 
+> [!NOTE]
+> You can also work with finance and operations apps in Copilot Cowork through the Business apps plugin. Don't use the Dynamics 365 ERP apps plugin and the Business apps plugin at the same time. If you enable the Business apps plugin, the Dynamics 365 ERP apps plugin is disabled. To decide which plugin to use, consider which apps and environments you need to access:
+>
+> - **Dynamics 365 ERP apps plugin:** Provides access only to Dynamics 365 finance and operations apps in the single environment that you select, through the operations of the Dynamics 365 ERP MCP server. Use this plugin when you need access only to finance and operations apps in one environment.
+> - **Business apps plugin:** Provides access to all enabled Dynamics 365 business applications in all environments. The Dynamics 365 ERP MCP server is one endpoint in this plugin, alongside the other Dynamics 365 apps, so the plugin includes all the same actions as the Dynamics 365 ERP apps plugin. Use this plugin instead when you need to work with more than one Dynamics 365 app or environment. Learn more in [Use the Business Applications in Work IQ plugin in Cowork](/microsoft-365/copilot/cowork/cowork-work-iq).
+
 To remove a plugin that you installed, find it under **My plugins**, and then select **Uninstall**.
 
 ### Request access to the plugin
@@ -163,7 +169,7 @@ After you install the plugin and configure the Finance & Operations connector, y
 The following table describes common issues and their resolutions.
 
 | Symptom | Cause | Resolution |
-|---|---|---|
+| --- | --- | --- |
 | Plugin shows *"Your admin has disabled this plugin."* | The Copilot Dataverse setting is disabled, or an administrator policy blocks the plugin. | Ask your Microsoft 365 tenant administrator to enable **Dataverse data available in Microsoft Copilot** under **Copilot** > **Settings**, or select **Request access** if that option is available. After the setting is enabled, allow up to one hour for the change to propagate. |
 | Plugin isn't visible under **Discover** | The plugin isn't available to the user because of an administrator deployment policy, licensing, or billing configuration. | Verify that the user has Microsoft 365 Copilot and a qualifying finance and operations apps license, and that usage-based billing is configured. An administrator can deploy the plugin from the Microsoft 365 admin center. |
 | Plugin shows *"You don't have a license to install this plugin."* | The user doesn't have a qualifying finance and operations apps license. | Assign a qualifying Dynamics 365 finance and operations apps license, allow the licensing change to propagate, and retry installation. |
