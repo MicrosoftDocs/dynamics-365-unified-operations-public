@@ -1,12 +1,12 @@
 ---
 title: Configure electronic invoice parameters for Ecuador
 description: Learn how to configure electronic invoice parameters for Ecuador.
-author: Fhernandez0088
-ms.date: 04/13/2026
+author: MatiasPizmeny01
+ms.date: 12/04/2026
 ms.topic: how-to
 ms.custom: bap-template
 ms.reviewer: johnmichalak
-ms.author: v-federicohe
+ms.author: v-mpizmeny
 ---
 
 # Configure electronic invoice parameters for Ecuador
@@ -17,10 +17,27 @@ This article explains how to configure the information that is required to gener
 
 ## Prerequisites
 
-Before you complete the procedure in this article, the following prerequisites must be met:
+Before completing the procedures in this article, ensure you meet the following prerequisites:
 
-* Both the country/region-specific Latin American (LATAM) feature for Ecuador and the general LATAM feature must be enabled.
-* The company address must be set to Ecuador.
+- Enable both the country/region-specific Latin American (LATAM) feature for Ecuador and the general LATAM feature.
+- Set the company's address to Ecuador.
+- Download the specific report configurations from the Dataverse configuration repository for Ecuadorian Electronic Invoices:
+
+| Element |                    Format name                    |
+|:-------:|:-------------------------------------------------:|
+| Model   | :::no-loc text="Invoice Model LATAM":::                               |
+| Mapping | :::no-loc text="Invoice Model mapping LATAM"::: |
+| Format  | :::no-loc text="Inventory e-Invoice (EC)":::                   |
+| Format  | :::no-loc text="e-Shipping Guide (EC)":::                       |
+| Format  | :::no-loc text="Inventory Credit Note (EC)":::                        |
+| Format  | :::no-loc text="Inventory Debit Note (EC)":::                          |
+| Format  | :::no-loc text="Project e-invoice(EC)":::                     |
+| Format  | :::no-loc text="Project Credit Note (EC)":::                         |
+| Format  | :::no-loc text="Project Debit Note (EC)":::                          |
+
+For more information, see [Import Electronic reporting (ER) configurations from Dataverse](../global/workspace/gsw-import-er-config-dataverse.md).
+- Configure the Electronic reporting (ER) parameters. For more information, see [Configure the Electronic reporting (ER) framework](../../../fin-ops-core/dev-itpro/analytics/electronic-reporting-er-configure-parameters.md).
+- Configure all the LATAM extensions before continuing with the configuration in this article.
 
 ## Required configuration for Ecuadorian electronic invoices
 

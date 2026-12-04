@@ -1,12 +1,12 @@
 ---
 title: Configure electronic invoice parameters for Paraguay
 description: Learn how to configure the information required to generate the electronic invoice XML for Paraguay.
-author: Fhernandez0088
+author: MatiasPizmeny01
 ms.topic: how-to
-ms.date: 04/13/2026
+ms.date: 12/04/2026
 ms.custom: bap-template
 ms.reviewer: johnmichalak
-ms.author: v-federicohe
+ms.author: v-mpizmeny
 ---
 
 # Configure electronic invoice parameters for Paraguay
@@ -17,12 +17,24 @@ This article explains how to configure the information that is required to gener
 
 ## Prerequisites
 
-Before you complete the procedures in this article, the following prerequisites must be met:
+Before completing the procedures in this article, ensure you meet the following prerequisites:
 
-- Both the country/region-specific Latin American (LATAM) feature for Paraguay and the general LATAM feature must be enabled.
-- The company's address must be set to Paraguay.
-- You must download the specific report configurations from the Dataverse configuration repository for Paraguay Electronic Invoices. Learn more in [Import Electronic reporting (ER) configurations from Dataverse](../global/workspace/gsw-import-er-config-dataverse.md).
-- You must configure the Electronic reporting (ER) parameters. Learn more in [Configure the Electronic reporting (ER) framework](../../../fin-ops-core/dev-itpro/analytics/electronic-reporting-er-configure-parameters.md).
+- Enable both the country/region-specific Latin American (LATAM) feature for Paraguay and the general LATAM feature.
+- Set the company's address to Paraguay.
+- Download the specific report configurations from the Dataverse configuration repository for Paraguayan Electronic Invoices:
+
+| Element |                    Format name                    |
+|:-------:|:-------------------------------------------------:|
+| Model   | :::no-loc text="Invoice Model LATAM":::                               |
+| Mapping | :::no-loc text="Invoice Model mapping LATAM"::: |
+| Format  | :::no-loc text="Inventory e-Invoice (PY)":::                   |
+| Format  | :::no-loc text="Inventory (PY)":::                       |
+| Format  | :::no-loc text="PackingSlip (PY)":::                        |
+| Format  | :::no-loc text="Project e-invoice (PY)":::                          |
+
+For more information, see [Import Electronic reporting (ER) configurations from Dataverse](../global/workspace/gsw-import-er-config-dataverse.md).
+- Configure the Electronic reporting (ER) parameters. For more information, see [Configure the Electronic reporting (ER) framework](../../../fin-ops-core/dev-itpro/analytics/electronic-reporting-er-configure-parameters.md).
+- Configure all the LATAM extensions before continuing with the configuration in this article.
 
 ## Configuration required for Paraguay electronic invoices
 
