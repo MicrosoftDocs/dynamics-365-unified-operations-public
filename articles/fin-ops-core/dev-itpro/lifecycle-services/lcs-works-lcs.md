@@ -4,7 +4,8 @@ description: Learn about Microsoft Dynamics 365 Lifecycle Services for finance a
 author: angelmarshall
 ms.author: johnmichalak
 ms.topic: overview
-ms.date: 03/06/2026
+ms.date: 12/04/2026
+ai-usage: ai-generated
 ms.reviewer: twheeloc
 audience: Developer, IT Pro
 ms.search.region: Global
@@ -21,6 +22,9 @@ ms.custom: sfi-image-nochange
 [!include [LCS freeze](../../../includes/lcs-freeze-banner.md)]
 
 This article is for customers who sign up for the current versions of finance and operations apps. Partners who work with customers to help them move through the lifecycle of their Microsoft Dynamics 365 Lifecycle Services project also find this information useful.
+
+> [!IMPORTANT]
+> Starting February 16, 2026, Lifecycle Services doesn't create implementation projects for new customers. Deploy and manage new environments in the [Power Platform admin center](/power-platform/admin/unified-experience/finance-operations-apps-overview) instead. If your scenario still needs a Lifecycle Services project, such as a Dynamics 365 Commerce implementation or a Dynamics AX 2012 upgrade, you must submit an exception request and get approval before you can create the project. For more information, see [Lifecycle Services project creation freeze](lcs-project-creation-freeze.md#exception-process).
 
 ## Lifecycle Services workspace for the current versions of the finance and operations apps
 
