@@ -16,7 +16,7 @@ ai-usage: ai-assisted
 # Use Copilot in Dynamics 365 ERP apps (preview)
 
 > [!IMPORTANT]
-> This is a preview feature. Preview features aren't meant for production use and might have restricted functionality. These features are subject to [supplemental terms of use](https://go.microsoft.com/fwlink/?linkid=2216214), and are available before an official release so customers can get early access and provide feedback. Use this feature only in sandbox environments.
+> This is a preview feature. Preview features aren't meant for production use and might have restricted functionality. These features are subject to [supplemental terms of use](https://learn.microsoft.com/en-us/legal/microsoft-365/supplemental-terms), and are available before an official release so customers can get early access and provide feedback. Use this feature only in sandbox environments.
 
 Copilot in Dynamics 365 ERP apps puts a Microsoft 365 Copilot chat pane inside your finance and operations apps. From the pane, you can ask questions about your enterprise resource planning (ERP) data in plain language, without leaving the page you're working on.
 
