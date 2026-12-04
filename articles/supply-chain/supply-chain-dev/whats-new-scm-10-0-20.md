@@ -63,7 +63,7 @@ We have recently added or significantly updated the following help articles. The
 | Inventory management | [Inventory Visibility Add-in](../inventory/inventory-visibility.md)<br><br>[Quality and nonconformance management overview](../inventory/quality-management-processes.md) (plus all related quality-management articles) |
 | Procurement and sourcing | [Maintain vendor certification](../../finance/public-sector/manage-vendor-certification.md) |
 | Production control | [Style the production floor execution interface](../production-control/production-floor-execution-styles.md) |
-| Warehouse management | [Assign step icons and titles for the Warehouse Management mobile app](../warehousing/step-icons-titles.md)<br><br>[Deferred processing of manual inventory movement](../warehousing/deferred-processing-manual-inventory-movement.md) |
+| Warehouse management | [Assign step icons and titles for the Warehouse Management mobile app](../supply-chain-management-mobile-app/step-icons-titles.md)<br><br>[Deferred processing of manual inventory movement](../warehousing/deferred-processing-manual-inventory-movement.md) |
 
 ## Related information
 

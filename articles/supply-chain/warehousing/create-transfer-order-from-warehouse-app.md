@@ -72,7 +72,7 @@ This scenario provides an overview of the process for getting transfer orders cr
 
 To work through this scenario by using the values suggested, you must work on a system with demo data installed and select the *USMF* legal entity before you begin.
 
-This scenario assumes that you already set up the [warehouse app event processing](warehouse-app-events.md) capability.
+This scenario assumes that you already set up the [warehouse app event processing](../supply-chain-management-mobile-app/events.md) capability.
 
 In addition to setting up the create transfer order in the mobile device menu items, additional templates, location directives, and batch jobs must also be set up and enabled.
 
@@ -253,7 +253,7 @@ Typical issues could be related to missing setup for the process, like a missing
 
 Within production environments, the exceptions are more process related, such as having a requested license plate, which at the batch job processing time is empty and thereby no transfer order lines are created. This failed event message can either be removed by using the **Delete** option or you can add the needed physical on-hand on the license plate and use the **Reset** option for all the related event messages.
 
-Learn more in [Warehouse app event processing](warehouse-app-events.md).
+Learn more in [Warehouse app event processing](../supply-chain-management-mobile-app/events.md).
 
 ### Follow up on the example scenario processing
 
@@ -291,7 +291,7 @@ No, you can't add more license plates to a transfer order that has a **Complete 
 
 #### How can I find existing transfer orders to use through the "Select transfer order" button in the Warehouse Management mobile app, if the order isn't yet created in the backend system?
 
-By using the [data inquiry](warehouse-app-data-inquiry.md) capability, workers can look up transfer order numbers in the Warehouse Management mobile app. For example, you could create a [detour](warehouse-app-detours.md) mobile device menu item that queries for the data displayed on the web client's **Warehouse app events** page (`WHSMobileDeviceQueueMessageCollection`) as part of the *Select order - MobileDeviceQueueMessageCollectionIdentifierId* step. The transfer order number matches the value shown in the **Identifier** field. To learn more, see [Inquire into the warehouse app events](#inquire-the-warehouse-app-events).
+By using the [data inquiry](../supply-chain-management-mobile-app/data-inquiry.md) capability, workers can look up transfer order numbers in the Warehouse Management mobile app. For example, you could create a [detour](../supply-chain-management-mobile-app/detours.md) mobile device menu item that queries for the data displayed on the web client's **Warehouse app events** page (`WHSMobileDeviceQueueMessageCollection`) as part of the *Select order - MobileDeviceQueueMessageCollectionIdentifierId* step. The transfer order number matches the value shown in the **Identifier** field. To learn more, see [Inquire into the warehouse app events](#inquire-the-warehouse-app-events).
 
 #### Can I manually select the transfer order number to use from the Warehouse Management mobile app?
 

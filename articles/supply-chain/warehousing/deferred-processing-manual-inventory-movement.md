@@ -17,7 +17,7 @@ This article describes how to use deferred processing of manual inventory moveme
 
 Deferred processing lets warehouse workers continue to do other work while a put operation is processed in the background. Deferred processing is useful when the server can have occasional or unplanned increases in processing time, and the increased processing time might affect worker productivity. The *Inventory movement* work type has now been added to the set of work types that this feature supports.
 
-Background processing is achieved by using the [Process warehouse app events feature](warehouse-app-events.md).
+Background processing is achieved by using the [Process warehouse app events feature](../supply-chain-management-mobile-app/events.md).
 
 ## Configure the work processing policies
 
@@ -64,7 +64,7 @@ The batch job will process the warehouse app events according to the recurrence 
 
 The details of the message contain the details of the movement (for example, the "from" and "to" locations).
 
-Learn more in [Warehouse app event processing](warehouse-app-events.md).
+Learn more in [Warehouse app event processing](../supply-chain-management-mobile-app/events.md).
 
 ## Configure the mobile device menu to skip the deferred processing policy
 
@@ -77,7 +77,7 @@ For details about the impact on closed work dates, see [Deferred processing of w
 ## Related information
 
 - [Deferred processing of warehouse work](deferred-put.md)
-- [Warehouse app event processing](warehouse-app-events.md)
-- [Create and configure mobile device menu items](configure-mobile-devices-warehouse.md)
+- [Warehouse app event processing](../supply-chain-management-mobile-app/events.md)
+- [Create and configure mobile device menu items](../supply-chain-management-mobile-app/mobile-device-menu-items.md)
 
 [!INCLUDE[footer-include](../../includes/footer-banner.md)]

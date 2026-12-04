@@ -281,7 +281,7 @@ A print line isn't a step that workers complete on their mobile device. It has n
 
 ## Run a scenario to print license plate labels
 
-To experiment with printing license plate labels, set up a scenario for mixed license plate receiving through the Warehouse Management mobile app. Learn more in [Mixed license plate receiving](mixed-license-plate-receiving.md). Follow the instructions in that article, and confirm that the scenario described in this article is supported.
+To experiment with printing license plate labels, set up a scenario for mixed license plate receiving through the Warehouse Management mobile app. Learn more in [Mixed license plate receiving](../supply-chain-management-mobile-app/mixed-license-plate-receiving.md). Follow the instructions in that article, and confirm that the scenario described in this article is supported.
 
 ## Related information
 
@@ -290,4 +290,4 @@ To experiment with printing license plate labels, set up a scenario for mixed li
 - [Custom label layouts and printing](custom-label-layouts-and-printing.md)
 - [Configure number sequences for warehouse flows](configure-number-sequence-extensions.md)
 - [Dynamic printer selection](dynamic-printing-selection.md)
-- [Create and configure mobile device menu items](configure-mobile-devices-warehouse.md)
+- [Create and configure mobile device menu items](../supply-chain-management-mobile-app/mobile-device-menu-items.md)

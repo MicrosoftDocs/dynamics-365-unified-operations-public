@@ -4,7 +4,7 @@ description: Learn how to configure the information required to generate the ele
 author: SandraYamamoto0602
 ms.author: v-sandraya
 ms.topic: how-to
-ms.date: 06/09/2026
+ms.date: 12/04/2026
 ms.custom: bap-template
 ms.reviewer: johnmichalak
 ---
@@ -17,10 +17,28 @@ This article explains how to configure the information that's required to genera
 
 ## Prerequisites
 
-Before you complete the procedure in this article, ensure that the following prerequisites are met:
+Before completing the procedures in this article, ensure you meet the following prerequisites:
 
-- Enable the country/region-specific Latin American (LATAM) feature for Chile and the general LATAM feature.
-- Set the company address to Chile.
+- Enable both the country/region-specific Latin American (LATAM) feature for Chile and the general LATAM feature.
+- Set the company's address to Chile.
+- Download the specific report configurations from the Dataverse configuration repository for Chilean Electronic Invoices:
+
+| Element |                    Format name                    |
+|:-------:|:-------------------------------------------------:|
+| Model   | :::no-loc text="Invoice Model LATAM":::                               |
+| Mapping | :::no-loc text="Invoice Model mapping LATAM"::: |
+| Format  | :::no-loc text="Inventory e-invoice (CL) XML":::                   |
+| Format  | :::no-loc text="e-Shipping guide (CL)":::                       |
+| Format  | :::no-loc text="Invent transfer (CL)":::                        |
+| Format  | :::no-loc text="Inventory e-invoice (CL)":::                          |
+| Format  | :::no-loc text="Inventory Export e-Invoice (CL)":::                     |
+| Format  | :::no-loc text="Project e-invoice (CL) XML":::                         |
+| Format  | :::no-loc text="Project e-invoice (CL)":::                          |
+| Format  | :::no-loc text="Project Export e-Invoice (CL)":::                          |
+
+For more information, see [Import Electronic reporting (ER) configurations from Dataverse](../global/workspace/gsw-import-er-config-dataverse.md).
+- Configure the Electronic reporting (ER) parameters. For more information, see [Configure the Electronic reporting (ER) framework](../../../fin-ops-core/dev-itpro/analytics/electronic-reporting-er-configure-parameters.md).
+- Configure all the LATAM extensions before continuing with the configuration in this article.
 
 ## Configuration required for Chilean electronic invoices
 

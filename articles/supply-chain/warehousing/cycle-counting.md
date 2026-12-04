@@ -96,6 +96,6 @@ You can adjust differences in the counted value and then accept the counted valu
 
 ## Related information
 
-- [Create and configure mobile device menu items](configure-mobile-devices-warehouse.md)
+- [Create and configure mobile device menu items](../supply-chain-management-mobile-app/mobile-device-menu-items.md)
 
 [!INCLUDE[footer-include](../../includes/footer-banner.md)]

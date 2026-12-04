@@ -15,7 +15,7 @@ ms.search.form: WHSWorkPolicy
 
 [!INCLUDE [banner](../includes/banner.md)]
 
-This article explains how to set up the system and the Warehouse Management mobile app to support work policies. Use this functionality to quickly register inventory without creating putaway work when you receive purchase or transfer orders, or when you complete manufacturing processes. This article provides general information. For detailed information related to license plate receiving, see [License plate receiving via the Warehouse Management mobile app](warehousing-mobile-device-app-license-plate-receiving.md).
+This article explains how to set up the system and the Warehouse Management mobile app to support work policies. Use this functionality to quickly register inventory without creating putaway work when you receive purchase or transfer orders, or when you complete manufacturing processes. This article provides general information. For detailed information related to license plate receiving, see [License plate receiving via the Warehouse Management mobile app](../supply-chain-management-mobile-app/license-plate-receiving.md).
 
 A work policy controls whether warehouse work is created when a manufactured item is reported as finished, or when goods are received by using the Warehouse Management mobile app. Set up each work policy by defining the conditions where it applies: the work order types and processes, the inventory location, and (optionally) the products. For example, a purchase order for product *A0001* must be received in location *RECV* in warehouse *24*. Later, the product is consumed in another process at location *RECV*. In this case, set up a work policy to prevent putaway work from being created when a worker reports product *A0001* as received in location *RECV*.
 
@@ -276,9 +276,9 @@ When the production order is reported as finished, no work is generated for puta
 
 ## More information
 
-For more information about mobile device menu items, see [Create and configure mobile device menu items](configure-mobile-devices-warehouse.md).
+For more information about mobile device menu items, see [Create and configure mobile device menu items](../supply-chain-management-mobile-app/mobile-device-menu-items.md).
 
-For more information about license plate receiving and work policies, see [License plate receiving via the Warehouse Management mobile app](warehousing-mobile-device-app-license-plate-receiving.md).
+For more information about license plate receiving and work policies, see [License plate receiving via the Warehouse Management mobile app](../supply-chain-management-mobile-app/license-plate-receiving.md).
 
 For more information about inbound load management, see [Warehouse handling of inbound loads for purchase orders](inbound-load-handling.md).
 

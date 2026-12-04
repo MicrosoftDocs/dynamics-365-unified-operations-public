@@ -4,7 +4,7 @@ description: Learn how to prepare for and migrate finance and operations environ
 author: laneswenka
 ms.author: laswenka
 ms.topic: how-to
-ms.date: 11/24/2026
+ms.date: 12/04/2026
 ai-usage: ai-generated
 ms.reviewer: johnmichalak
 ms.search.region: Global
@@ -96,6 +96,7 @@ Before you migrate an environment, complete the following preparation steps:
 1. Link the environment to a Power Platform environment. For more information, see [Enable the Power Platform integration](../power-platform/enable-power-platform-integration.md).
 1. Resolve any [Power Platform storage capacity deficit](/power-platform/admin/finance-operations-storage-capacity). Available database capacity is validated before migration.
 1. Ensure that the person who starts the migration is an administrator of the linked Power Platform environment.
+1. Review the add-ins that are installed for the environment. In Lifecycle Services, check the **Environment add-ins** section on the **Power Platform Integration** tab of the environment details page. If the environment uses Electronic Invoicing, Expense Management, or Optimize year-end close, plan to install these add-ins again after migration. For more information, see [Install add-ins after migration](#install-add-ins-after-migration).
 1. If the environment is the last sandbox in the project that's managed in Lifecycle Services, and production is still managed in Lifecycle Services, review how migration affects production updates. For more information, see [Recommended migration sequence](#recommended-migration-sequence).
 1. Prepare your development and ALM processes in parallel:
    - Deploy Unified Developer Environments to replace cloud-hosted developer environments that you won't migrate.
@@ -147,6 +148,33 @@ Complete these steps separately for every environment that you want to migrate. 
 1. Wait until **Migration status** is **Migrated**, and then select **Open in Power Platform Admin Center**.
 
     :::image type="content" source="media/lifecycle-services-power-platform-admin-center-migration-complete.png" alt-text="Screenshot of the Power Platform migration section in Lifecycle Services after migration, showing a Migrated status and a link to open the environment in Power Platform admin center.":::
+
+## Install add-ins after migration
+
+Some add-ins that you installed in Lifecycle Services must be installed again after migration. If the environment uses any of the following add-ins, install the corresponding app in the migrated environment from the Power Platform admin center. Then validate the add-in before you migrate another environment.
+
+| Add-in | App to install in the Power Platform admin center | Feature documentation |
+| --- | --- | --- |
+| Electronic Invoicing | **Dynamics 365 EInvoicing AddIn** | [Electronic invoicing configuration](../../../finance/localizations/global/gs-e-invoicing-set-up-overview.md) |
+| Expense Management | **Dynamics 365 Expense Management** | [Install and configure the Dynamics 365 expense management mobile app](/dynamics365/project-operations/expense/new-expense-mobile-app-install-and-configure) |
+| Optimize year-end close | **Optimize year-end close** | [Optimize year-end close](../../../finance/general-ledger/optimize-year-end-close.md) |
+
+To install an add-in in a migrated environment, follow these steps:
+
+1. Sign in to the [Power Platform admin center](https://admin.powerplatform.microsoft.com/), and open the migrated environment.
+1. In the command bar, expand **Resources**, and then select **Dynamics 365 apps**.
+1. Select **Install app**, select the app for the add-in, and then follow the prompts to install it.
+1. Wait until the installation is complete. Repeat these steps for each add-in in the preceding table that the environment uses.
+1. In finance and operations apps, verify that the business processes that use each add-in work as expected.
+
+For more information about installing apps, see [Manage Dynamics 365 apps](/power-platform/admin/manage-apps).
+
+If you migrate many environments, you can also use the [Power Platform CLI application commands](/power-platform/developer/cli/reference/application). Run `pac application list` to find the unique name of each app that isn't installed in the environment, and then run `pac application install` to install it.
+
+```powershell
+pac application list --environment <environment-id> --installState NotInstalled
+pac application install --environment <environment-id> --application-name <application-unique-name>
+```
 
 ## Validate the migrated environment
 

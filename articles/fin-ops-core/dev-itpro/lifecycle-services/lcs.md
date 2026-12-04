@@ -4,7 +4,8 @@ description: Lifecycle Services for Microsoft Dynamics provides an environment a
 author: johnmichalak
 ms.author: johnmichalak
 ms.topic: article
-ms.date: 03/06/2026
+ms.date: 12/04/2026
+ai-usage: ai-generated
 ms.reviewer: johnmichalak
 audience: Developer, IT Pro
 ms.search.region: Global
@@ -21,7 +22,11 @@ ms.assetid: 5bd51009-9047-4694-9f95-9fc1207ed583
 
 Lifecycle Services for Microsoft Dynamics is a collaboration portal that provides an environment and a set of regularly updated services that can help you manage the application lifecycle of your implementations of finance and operations apps.
 
+> [!IMPORTANT]
+> New Lifecycle Services project creation is frozen for new customers. New deployments go through the [Power Platform admin center](/power-platform/admin/unified-experience/finance-operations-apps-overview). If your scenario still needs a Lifecycle Services project, such as a Dynamics 365 Commerce implementation or a Dynamics AX 2012 upgrade, you must submit an exception request. For more information, see [Lifecycle Services project creation freeze](lcs-project-creation-freeze.md).
+
 - [What's new in Lifecycle Services](whats-new-lcs.md)
+- [Lifecycle Services project creation freeze](lcs-project-creation-freeze.md)
 - [Lifecycle Services user guide](lcs-user-guide.md)
 - [Projects in Lifecycle Services](/dynamicsax-2012/appuser-itpro/projects-lifecycle-services-lcs)
 - [Project onboarding](project-onboarding.md)

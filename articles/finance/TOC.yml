@@ -222,6 +222,8 @@
                   href: accounts-payable/vendor-copy.md
                 - name: Apply a payment schedule to the invoice journal
                   href: accounts-payable/payment-invoice-journal.md
+            - name: IRS IRIS 1099 tax reporting overview
+              href: accounts-payable/iris-1099.md
             - name: Accounts payable invoice matching
               items:
                 - name: Three-way matching policies
@@ -1462,6 +1464,8 @@
               href: general-ledger/financial-reporting-getting-started.md
             - name: Financial reporting overview
               href: ../fin-ops-core/fin-ops/analytics/financial-reporting-intro.md?context=/dynamics365/context/finance
+            - name: IFRS 18 reporting overview
+              href: ../fin-ops-core/fin-ops/analytics/ifrs18-reporting-docs.md
             - name: Configure Microsoft Power Platform for use with the Financial reporting add-in
               href: general-ledger/configure-power.md
             - name: Financial reporting best practices
@@ -4108,6 +4112,8 @@
                       href: localizations/poland/emea-pol-pkwiu-code.md
                     - name: Payment terms in commercial transactions report
                       href: localizations/poland/emea-pol-payment-terms-report.md
+                    - name: KSeF numbers and collective identifiers in vendor payments for Poland (preview)
+                      href: localizations/poland/emea-pol-vendor-payments-kseft.md                  
                 - name: Qatar
                   items:
                     - name: Qatar overview

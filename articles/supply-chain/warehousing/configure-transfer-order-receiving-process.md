@@ -62,4 +62,4 @@ To configure the receiving process for a warehouse, follow these steps:
 
 ## Related information
 
-- Learn more about how to use a mobile device for license plate receiving in [License plate receiving via the Warehouse Management mobile app](warehousing-mobile-device-app-license-plate-receiving.md).
+- Learn more about how to use a mobile device for license plate receiving in [License plate receiving via the Warehouse Management mobile app](../supply-chain-management-mobile-app/license-plate-receiving.md).

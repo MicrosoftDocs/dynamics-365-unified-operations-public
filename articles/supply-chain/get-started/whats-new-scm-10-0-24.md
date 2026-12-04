@@ -60,7 +60,7 @@ We have recently added or significantly updated the following help articles. The
 | Production control | [Customize the production floor execution interface](../production-control/production-floor-execution-customize.md) |
 | Production control | [Style the production floor execution interface](../production-control/production-floor-execution-styles.md) |
 | Sales and marketing | [Schedule sales history data cleanup](../sales-marketing/sales-update-history-cleanup-performance-improvements.md) |
-| Warehouse management | [Mobile device user accounts](../warehousing/mobile-device-work-users.md) |
+| Warehouse management | [Mobile device user accounts](../supply-chain-management-mobile-app/mobile-device-work-users.md) |
 
 ## Related information
 

@@ -79,11 +79,11 @@ To allow a worker to use manual item reallocation, follow these steps:
 1. On the **Work** FastTab, set the **Allow manual item reallocation** option to *Yes*.
 1. On the Action Pane, select **Save**.
 
-Learn more about the other settings that are available for each user account in [Mobile device user accounts](../mobile-device-work-users.md).
+Learn more about the other settings that are available for each user account in [Mobile device user accounts](../../supply-chain-management-mobile-app/mobile-device-work-users.md).
 
 ## Related information
 
-- [Mobile device user accounts](../mobile-device-work-users.md)
+- [Mobile device user accounts](../../supply-chain-management-mobile-app/mobile-device-work-users.md)
 - [View and manage the work exceptions log](../work-exceptions-log.md)
 - [Reprint and void wave labels](../reprint-and-void-wave-labels.md)
 - [Cycle counting](../cycle-counting.md)

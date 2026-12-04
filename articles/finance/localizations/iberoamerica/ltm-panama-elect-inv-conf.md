@@ -4,7 +4,7 @@ description: Learn how to generate electronic invoices in XML format for Panama,
 author: Fhernandez0088
 ms.author: v-federicohe
 ms.topic: how-to
-ms.date: 04/13/2026
+ms.date: 12/04/2026
 ms.custom: bap-template
 ms.reviewer: johnmichalak
 ---
@@ -17,10 +17,22 @@ This article explains how to generate electronic invoices in XML format for Pana
 
 ## Prerequisites
 
-Before you complete the procedure in this article, the following prerequisites must be met:
+Before completing the procedures in this article, ensure you meet the following prerequisites:
 
-- The country/region-specific Latin American (LATAM) feature for Panama and the general LATAM feature must be enabled.
-- The company address must be set to Panama.
+- Enable both the country/region-specific Latin American (LATAM) feature for Panama and the general LATAM feature.
+- Set the company's address to Panama.
+- Download the specific report configurations from the Dataverse configuration repository for Panamanian Electronic Invoices:
+
+| Element |                    Format name                    |
+|:-------:|:-------------------------------------------------:|
+| Model   | :::no-loc text="Invoice Model LATAM":::                               |
+| Mapping | :::no-loc text="Invoice Model mapping LATAM"::: |
+| Format  | :::no-loc text="Inventory e-invoice(PA)":::                   |
+| Format  | :::no-loc text="Project e-invoice(PA)":::               |
+
+For more information, see [Import Electronic reporting (ER) configurations from Dataverse](../global/workspace/gsw-import-er-config-dataverse.md).
+- Configure the Electronic reporting (ER) parameters. For more information, see [Configure the Electronic reporting (ER) framework](../../../fin-ops-core/dev-itpro/analytics/electronic-reporting-er-configure-parameters.md).
+- Configure all the LATAM extensions before continuing with the configuration in this article.
 
 ## Configuration required for Panamanian electronic invoices
 

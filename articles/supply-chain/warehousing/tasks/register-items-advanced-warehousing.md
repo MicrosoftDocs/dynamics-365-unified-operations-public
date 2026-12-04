@@ -73,6 +73,6 @@ To register the arrival of items against a purchase order, create an item arriva
 
 - [Register items by using an item arrival journal](../../inventory/register-items-item-arrival-journal.md)
 - [Warehouse handling of inbound loads for purchase and inbound shipment orders](../inbound-load-handling.md)
-- [License plate receiving via the Warehouse Management mobile app](../warehousing-mobile-device-app-license-plate-receiving.md)
+- [License plate receiving via the Warehouse Management mobile app](../../supply-chain-management-mobile-app/license-plate-receiving.md)
 - [Create or modify an inbound load](../create-or-modify-an-inbound-load.md)
 - [Import inbound ASNs through data entities](../import-asn-data-entity.md)

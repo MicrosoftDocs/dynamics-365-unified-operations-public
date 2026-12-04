@@ -71,7 +71,7 @@ The following illustration shows an example of the workload page in the Warehous
 
 :::image type="content" source="../warehousing/media/wma-insights-worklines.png" alt-text="Screenshots of the initial and detailed views of unstarted work lines scheduled for the current warehouse." lightbox="../warehousing/media/wma-insights-worklines.png":::
 
-Learn more in [Workload insights with Copilot in the Warehouse Management mobile app](../warehousing/warehouse-management-mobile-app-insights.md).
+Learn more in [Workload insights with Copilot in the Warehouse Management mobile app](../supply-chain-management-mobile-app/mobile-app-insights.md).
 
 ## Product hover summaries
 
@@ -159,6 +159,6 @@ Traceability provides a comprehensive where-used insight report, which lets you 
 
 ## Related information
 
-- [Workload insights with Copilot in the Warehouse Management mobile app](../warehousing/warehouse-management-mobile-app-insights.md)
+- [Workload insights with Copilot in the Warehouse Management mobile app](../supply-chain-management-mobile-app/mobile-app-insights.md)
 - [Responsible AI FAQ for AI summaries with Copilot](../faq-summaries.md)
 - [Responsible AI FAQ for Workload insights with Copilot](../faq-wma-copilot.md)

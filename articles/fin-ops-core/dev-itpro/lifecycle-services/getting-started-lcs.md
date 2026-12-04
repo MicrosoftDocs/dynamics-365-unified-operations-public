@@ -4,7 +4,8 @@ description: Learn about how partners can get started with Microsoft Dynamics Li
 author: angelmarshall
 ms.author: johnmichalak
 ms.topic: concept-article
-ms.date: 03/06/2026
+ms.date: 12/04/2026
+ai-usage: ai-generated
 ms.reviewer: johnmichalak
 ms.collection: get-started
 audience: Developer, IT Pro
@@ -45,5 +46,8 @@ Create a Microsoft Dynamics AX 2012 project workspace. Use the project to suppor
 ## Projects for customers in Lifecycle Services
 
 When a customer signs up for Lifecycle Services, the sign-up process automatically creates an Implementation project workspace for that customer. As a partner, you can't create an Implementation project. For more information about the Implementation project workspace, see [Lifecycle Services for finance and operations apps customers](lcs-works-lcs.md). Services within project workspaces behave in the same manner. However, an important difference between an Implementation project and other project types is the ability to configure the current version of finance and operations, which is managed by Microsoft.
+
+> [!IMPORTANT]
+> Starting February 16, 2026, Lifecycle Services doesn't create implementation projects for new customers. New deployments go through the [Power Platform admin center](/power-platform/admin/unified-experience/finance-operations-apps-overview). If your customer's scenario still needs a Lifecycle Services project, such as a Dynamics 365 Commerce implementation or a Dynamics AX 2012 upgrade, the customer must submit an exception request. For more information, see [Lifecycle Services project creation freeze](lcs-project-creation-freeze.md#exception-process).
 
 [!INCLUDE[footer-include](../../../includes/footer-banner.md)]

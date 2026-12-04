@@ -4,7 +4,7 @@
 title: Preboarding in Dynamics 365 Human Resources (preview)
 description: Learn how to preboard new hires in Microsoft Dynamics 365 Human Resources.
 author: ramagadu
-ms.date: 10/29/2026
+ms.date: 12/01/2026
 ms.topic: overview
 ms.reviewer: twheeloc
 # optional metadata
@@ -72,10 +72,9 @@ You choose, per legal entity, whether preboarding happens before or after the of
 - **Preboarding first** – The candidate completes preboarding and the pre-employment check first. The offer follows.
 - **Offer first** – The candidate accepts the offer first. Preboarding follows.
 
-If you use **Offer management** in the Recruiting app, the offer outcome is reported to Human Resources automatically. If you don't use **Offer management**, the offer phase is completed automatically.
+If you use offer management in the Recruiting app, the offer outcome is reported to Human Resources automatically. When the offer is sent, the candidate's offer phase starts. When the candidate accepts it, the offer phase is complete. When the offer is declined or rejected, the candidate is **Not hired**, and any open preboarding is withdrawn. You can also require that offers are created only for candidates who are **Ready for offer**. For more information, see [Use preboarding with offer management](hr-preboarding-setup.md#use-preboarding-with-offer-management).
 
-> [!NOTE]
-> **Offer management** in the Recruiting app isn't released yet. The offer phase is completed automatically until it's released, regardless of which option you choose.
+If you don't use offer management, the offer phase is completed automatically.
 
 ### Use preboarding with another recruiting solution
 

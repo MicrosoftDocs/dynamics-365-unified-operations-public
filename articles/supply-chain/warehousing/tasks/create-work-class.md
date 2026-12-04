@@ -66,7 +66,7 @@ This step is optional. Complete it when workers who process this class must put 
 
 ## Related information
 
-- [Create and configure mobile device menu items](../configure-mobile-devices-warehouse.md)
+- [Create and configure mobile device menu items](../../supply-chain-management-mobile-app/mobile-device-menu-items.md)
 - [Control warehouse work by using work templates and location directives](../control-warehouse-location-directives.md)
 - [Dynamic work classification](../dynamic-work-classification.md)
 - [Work policies](../warehouse-work-policies.md)

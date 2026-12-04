@@ -30,8 +30,8 @@ The following table lists the features that are included in this release. The *F
 | Feature area | Feature | More information | Enabled by |
 |---|---|---|---|
 | Global address book | Define a default state/province for each country/region in address setup | You can now define a default state/province for each country/region in the address setup for the global address book. When a default state/province is set, it will be the default value entered in state/province fields when you create a new county or city record for that country/region. Learn more in [Address setup](../../fin-ops-core/fin-ops/organization-administration/global-address-book-address-setup.md?toc=/dynamics365/supply-chain/toc.json) | Enabled by default. |
-| Inventory&nbsp;and&nbsp;logistics | [Pause tasks in the Warehouse Management mobile app](/dynamics365-release-plan/2021wave2/finance-operations/dynamics365-supply-chain-management/park-tasks-warehouse-management-mobile-app) | [Configure detours for steps in mobile device menu items](../warehousing/warehouse-app-detours.md) | Feature management (*Warehouse management app detours*) |
-| Inventory&nbsp;and&nbsp;logistics | [Warehouse app promoted fields](/dynamics365-release-plan/2021wave2/finance-operations/dynamics365-supply-chain-management/warehouse-management-mobile-app-step-instructions) | [Configure promoted fields for steps in the mobile device](../warehousing/warehouse-app-promoted-fields.md)| Feature management (*Warehouse app promoted fields*) |
+| Inventory&nbsp;and&nbsp;logistics | [Pause tasks in the Warehouse Management mobile app](/dynamics365-release-plan/2021wave2/finance-operations/dynamics365-supply-chain-management/park-tasks-warehouse-management-mobile-app) | [Configure detours for steps in mobile device menu items](../supply-chain-management-mobile-app/detours.md) | Feature management (*Warehouse management app detours*) |
+| Inventory&nbsp;and&nbsp;logistics | [Warehouse app promoted fields](/dynamics365-release-plan/2021wave2/finance-operations/dynamics365-supply-chain-management/warehouse-management-mobile-app-step-instructions) | [Configure promoted fields for steps in the mobile device](../supply-chain-management-mobile-app/promoted-fields.md)| Feature management (*Warehouse app promoted fields*) |
 | Manufacturing | [Manufacturing execution systems integration](/dynamics365-release-plan/2021wave2/finance-operations/dynamics365-supply-chain-management/manufacturing-execution-systems-integration) | [Integrate with third-party manufacturing execution systems](../production-control/mes-integration.md) | Feature management (*Manufacturing execution system integration*) |
 | Manufacturing | [Report on co- and by-products from the production floor execution interface](/dynamics365-release-plan/2021wave2/finance-operations/dynamics365-supply-chain-management/enhanced-production-floor-execution-interface-process-manufacturing) | [How workers use the production floor execution interface](../production-control/production-floor-execution-use.md) | Feature management (*Report on co- and by-products from the production floor execution interface*) |
 | Planning | [Planning Optimization support for priority-based planning](/dynamics365-release-plan/2021wave2/finance-operations/dynamics365-supply-chain-management/planning-optimization-support-priority-based-planning) | [Priority-based planning](../master-planning/planning-optimization/priority-based-planning.md) | Feature management (*Priority driven MRP support for Planning Optimization*) |
@@ -68,12 +68,12 @@ We have recently added or significantly updated the following help articles. The
 | Master planning | [Safety stock fulfillment for items](../master-planning/safety-stock-replenishment.md) now provides more information about using minimum/maximum keys. |
 | Master planning | [Inventory forecasts](../master-planning/inventory-forecast.md) now provides more information about allocating forecasts. |
 | Master planning | [Supply schedule](../master-planning/supply-schedule.md) |
-| Warehouse management | [Global mobile device parameters](../warehousing/mobile-device-parameters.md) |
+| Warehouse management | [Global mobile device parameters](../supply-chain-management-mobile-app/mobile-device-parameters.md) |
 | Warehouse management | [Anchoring](../warehousing/anchoring.md) |
 | Sales and marketing | Intercompany trade is now described in detail, starting with [Set up intercompany trade](../sales-marketing/intercompany-trade-set-up.md) and its related articles. |
 | Sales and marketing | [Sales history cleanup performance improvements](../sales-marketing/sales-update-history-cleanup-performance-improvements.md) |
 | Inventory management | Inventory Visibility documentation has been expanded and updated, starting with [Inventory Visibility Add-in overview](../inventory/inventory-visibility.md) and its related articles. |
-| Warehouse management | [Mobile device user accounts](../warehousing/mobile-device-work-users.md) |
+| Warehouse management | [Mobile device user accounts](../supply-chain-management-mobile-app/mobile-device-work-users.md) |
 
 ## Related information
 

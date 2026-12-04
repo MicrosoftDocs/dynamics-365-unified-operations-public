@@ -77,7 +77,7 @@ In addition to using entity messages to create outbound shipment orders, you can
 
 The *receiving completed* process updates the load status to *Received* and generates [shipment receipts](#shipment-receipts). The shipment receipts then trigger a business event for the external systems.
 
-Workers can manually trigger the *receiving completed* process from the load by using either the web client or the Warehouse Management mobile app. To enable workers to use the Warehouse Management mobile app, set up a **Receiving completed confirmation** mobile device menu item. You can add this menu item as part of a [detour](warehouse-app-detours.md) in the inbound receiving flows.
+Workers can manually trigger the *receiving completed* process from the load by using either the web client or the Warehouse Management mobile app. To enable workers to use the Warehouse Management mobile app, set up a **Receiving completed confirmation** mobile device menu item. You can add this menu item as part of a [detour](../supply-chain-management-mobile-app/detours.md) in the inbound receiving flows.
 
 You can specify whether workers should capture a packing slip ID and date for each shipment that's associated with an inbound load. On the **Warehouse management parameters** page, on the **Loads** tab, in the **Capture receiving completed packing slip** field, select one of the following values to specify the system behavior:
 

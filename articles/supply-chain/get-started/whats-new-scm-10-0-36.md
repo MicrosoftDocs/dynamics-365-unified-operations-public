@@ -147,11 +147,11 @@ The table also lists features that were previously in public preview but have ch
 | Warehouse management | Hazardous materials enhancements | Mandatory |
 | Warehouse management | Include Confirmed ship and Confirmed receipt dates into date filters on Load planning workbench | Mandatory |
 | Warehouse management | [Inventory status changes for catch weight products](../warehousing/catch-weight-processing.md) | Mandatory |
-| Warehouse management | [License plate receiving enhancements](../warehousing/warehousing-mobile-device-app-license-plate-receiving.md) | Mandatory |
+| Warehouse management | [License plate receiving enhancements](../supply-chain-management-mobile-app/license-plate-receiving.md) | Mandatory |
 | Warehouse management | License plate validation on source document lines | Mandatory |
 | Warehouse management | Line reservation enhancements for the batch number reservation form feature | Mandatory |
 | Warehouse management | [Location directive scopes](../warehousing/create-location-directive.md) | Mandatory |
-| Warehouse management | [Multi-level detours for the Warehouse Management mobile app](../warehousing/warehouse-app-detours.md) | Mandatory |
+| Warehouse management | [Multi-level detours for the Warehouse Management mobile app](../supply-chain-management-mobile-app/detours.md) | Mandatory |
 | Warehouse management | [Multiple product receipt postings per load](../warehousing/inbound-load-handling.md) | Mandatory |
 | Warehouse management | [Over receipt of load quantities](../warehousing/inbound-load-handling.md) | Mandatory |
 | Warehouse management | [Packing work for packing stations](../warehousing/packing-work.md) | Mandatory |
@@ -163,7 +163,7 @@ The table also lists features that were previously in public preview but have ch
 | Warehouse management | [Use existing catch weight tags when reporting production orders as finished](../warehousing/catch-weight-processing.md) | Mandatory |
 | Warehouse management | [Warehouse-specific inventory transactions](../warehousing/warehouse-transactions.md) | Mandatory |
 | Warehouse management | [Work policy enhancements for inbound work](../warehousing/warehouse-work-policies.md) | Mandatory |
-| Warehouse management | [Auto-submit detour steps for the Warehouse Management mobile app](../warehousing/warehouse-app-detours.md) | On by default |
+| Warehouse management | [Auto-submit detour steps for the Warehouse Management mobile app](../supply-chain-management-mobile-app/detours.md) | On by default |
 | Warehouse management | Options for validating ingredient batch expiration dates | On by default |
 | Warehouse management | [Pack containers using the Warehouse Management mobile app](../warehousing/warehouse-app-packing-containers.md) | On by default |
 
@@ -175,9 +175,9 @@ We have recently added or significantly updated the following help articles. The
 |---|---|
 | Procurement and sourcing | [Review and accept changes to confirmed purchase orders](../procurement/purchase-order-changes-after-confirmation.md) |
 | Responsible AI | [Responsible AI FAQs for Dynamics 365 Supply Chain Management](../responsible-ai-overview.md) |
-| Warehouse management | [Install the Warehouse Management mobile app](../warehousing/install-configure-warehouse-management-app.md) now describes how to authenticate using device code flow |
+| Warehouse management | [Install the Warehouse Management mobile app](../supply-chain-management-mobile-app/install-configure-mobile-app.md) now describes how to authenticate using device code flow |
 | Warehouse management | [Optimize location directive queries](../warehousing/location-directives-optimize.md) |
-| Warehouse management | [Warehouse Management mobile app accessibility features](../warehousing/warehouse-app-accessibility.md) |
+| Warehouse management | [Warehouse Management mobile app accessibility features](../supply-chain-management-mobile-app/accessibility.md) |
 
 ## Related information
 
