@@ -4,7 +4,7 @@
 title: Preboarding FAQ (preview)
 description: This article answers frequently asked questions about preboarding in Microsoft Dynamics 365 Human Resources.
 author: ramagadu
-ms.date: 10/29/2026
+ms.date: 12/01/2026
 ms.topic: faq
 ms.reviewer: twheeloc
 # optional metadata
@@ -51,8 +51,23 @@ The candidate lifecycle settings need the Recruiting app. These settings are **I
 
 Yes, if you use preboarding with the Recruiting app. Set **Offer timing type** to **Preboarding first** for the legal entity. To run preboarding after the offer, select **Offer first**. Both options need **Integration to new recruiting app**. Each candidate keeps the order that you set when you create the candidate.
 
-> [!NOTE]
-> Offer management in the Recruiting app isn't released yet. Until it's released, the offer phase is completed automatically, whichever option you choose.
+If you use offer management in the Recruiting app, the offer outcome is reported to Human Resources automatically. If you don't use offer management, the offer phase is completed automatically. For more information, see [Use preboarding with offer management](hr-preboarding-setup.md#use-preboarding-with-offer-management).
+
+#### I installed the Recruiting app, but I don't see preboarding. Why?
+
+Preboarding requires Human Resources version 10.0.50 or later. On earlier versions, the installation skips the **HCM Recruiting Preboarding** solution, and the rest of the Recruiting app works as usual. After you upgrade Human Resources, see [Add preboarding after you upgrade Human Resources](hr-preboarding-setup.md#add-preboarding-after-you-upgrade-human-resources).
+
+#### Why does the Preboarding page in the Recruiting app say it couldn't read the setting?
+
+When preboarding isn't installed, the **Preboarding (preview)** page in the Recruiting app shows "Couldn't read the preboarding setting. Try again later." You can ignore this message, offers work as usual.
+
+#### Why are the lists on the careers site empty?
+
+If candidates can't select a country/region, state, postal code, identification type, skill, education level, certificate type, or screening type, the careers site can't read these lists from Human Resources. Check that **Anonymous access user id** is set in Human Resources, and that the user has the **Dataverse Virtual entity anonymous user** and **Portal authenticated user for Recruitment** roles. For more information, see [Give the careers site access to Human Resources data](hr-preboarding-setup.md#give-the-careers-site-access-to-human-resources-data).
+
+#### Why doesn't support see errors from the careers site?
+
+The careers site records errors through the **Preboarding Flow X - Portal Failure Telemetry** cloud flow. Make sure that the flow is added to the site with the **Preboarding Candidate** web role. For more information, see [Add the telemetry flow to the careers site](hr-preboarding-setup.md#add-the-telemetry-flow-to-the-careers-site).
 
 #### Which steps do candidates see?
 
@@ -137,6 +152,7 @@ Candidates you create while preboarding is on continue with it. New candidates s
 - Custom fields need a site setting - For each custom field, add its column to the **Webapi/**_table_**/fields** site setting. Changes can take a few minutes to appear.
 - Save your work - A step is saved when the candidate selects **Next**, **Save and close**, or **Save details**. Candidates are asked before they leave a form with unsaved changes.
 - Email outages delay submissions - If the Outlook connection fails, flows that send candidate emails retry the email before they fail, and the next submission waits for them. Check the connection if submissions are slow to reach Human Resources.
+- Telemetry flow - After you update the careers site or move it to another environment, check that **Preboarding Flow X - Portal Failure Telemetry** is still added to the site with the **Preboarding Candidate** web role.
 
 #### Related information
 

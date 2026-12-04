@@ -4,7 +4,7 @@
 title: Manage preboarding as HR (preview)
 description: Learn how HR professionals use preboarding in Microsoft Dynamics 365 Human Resources to invite candidates, review submissions, request rework, record the pre-employment check, and track progress.
 author: ramagadu
-ms.date: 10/29/2026
+ms.date: 12/01/2026
 ms.topic: how-to
 ms.reviewer: twheeloc
 # optional metadata
@@ -121,6 +121,8 @@ The preboarding status changes to **Initiated**, and the candidate receives an i
 > [!IMPORTANT]
 > The careers site shows the start date that was on the candidate when you initiated preboarding. If you change the candidate's **Availability date** after you initiate preboarding, select **Reinitiate** so that the new date is shown to the candidate. Until you reinitiate, the candidate sees the old date. For more information, see [Correct the candidate's details or send the email again](#correct-the-candidates-details-or-send-the-email-again).
 
+When the candidate accepts the invitation, preboarding checks that the careers site account they used has the email address that the invitation was sent to. Differences in upper and lower case, and extra spaces, are ignored. If the addresses differ, for example, because the candidate signed in with a personal Microsoft or Google account, or someone else used the invitation link, the candidate's **Assigned HR** and the notification recipients of the legal entity receive a **Preboarding sign-in email differs from the invitation** warning in Teams. It shows both addresses, how the candidate signed in, and when. This warning is always sent, whatever notifications are turned on. It doesn't block the candidate.
+
 When the candidate saves on the careers site for the first time, the preboarding status changes to **In progress**. When they submit, it changes to **Submitted**. The candidate's **Assigned HR** and the notification recipients of the legal entity receive Teams notifications for these events, depending on the notifications that are turned on.
 
 > [!TIP]
@@ -151,12 +153,16 @@ If an invitation fails, the preboarding status is **Failed**, and a **Preboardin
 
 When a candidate submits, their information is written to the candidate record. Review it on the candidate's tabs, and then do one of the following:
 
-> [!NOTE]
-> Phone numbers and email addresses keep the description the candidate entered. Their purpose is written as **Business**, **Home**, or **Other**, matching **Business**, **Personal**, or **Other** on the careers site. These purposes must exist under **Organization administration** > **Global address book** > **Address and contact information purpose**. If a purpose can't be found, the contact is saved with the default purpose instead.
-
 - To accept the submission, select **Approve**, and confirm. The preboarding status changes to **Approved**, and the candidate receives an email.
 - To ask for changes, request rework.
 - To stop preboarding, disqualify the candidate.
+
+> [!NOTE]
+> Addresses, phone numbers, and email addresses are written with the purpose that the candidate selected, from your list of address and contact information purposes. For more information, see [Address and contact information purposes](hr-preboarding-configuration.md#address-and-contact-information-purposes).
+
+When a candidate changes the level of a skill, for example, after rework. The candidate's existing rows for that skill are replaced by one row at the new level, dated the day of the submission.
+
+If postal code validation is on and a postal code isn't valid, the submission isn't written to Human Resources. The candidate sees which postal code to fix, and can submit again. The candidate's personal details, which are written first, are kept. For more information, see [Postal code validation](hr-preboarding-configuration.md#postal-code-validation).
 
 #### Request rework
 
@@ -231,10 +237,11 @@ To stop hiring a candidate whose hiring is still in progress, use **Do not hire*
 
 #### Keep the candidate and the applicant in sync
 
-When you use the Recruiting app, each candidate exists in two places: the candidate in Human Resources, and the applicant in the Recruiting app. They're kept in snyc automatically:
+When you use the Recruiting app, each candidate exists in two places: the candidate in Human Resources, and the applicant in the Recruiting app. They're kept in sync automatically:
 
-- The offer outcome in the Recruiting app (sent, accepted, declined, or withdrawn) is reported to Human Resources, which moves the candidate on.
-- The candidate status in Human Resources is copied to the applicant. While the candidate is in preboarding, the applicant's status in the Recruiting app is **Ready for preboarding** or **Preboarding in progress**.
+- The offer outcome in the Recruiting app is reported to Human Resources, which moves the candidate on. When the offer is sent, the offer phase starts. When it's accepted, the offer phase is complete. When it's declined or rejected, the candidate is **Not hired**.
+- The candidate status in Human Resources is copied to the applicant. The applicant's status in the Recruiting app is **Ready for offer**, **Ready for preboarding**, **Preboarding in progress**, or **Ready to onboard**. With offer management, the applicant stays **Ready for offer** while the offer is in progress. The offer's progress is shown in the applicant's **Offer status**.
+- When a candidate withdraws their application on the careers site, the applicant is **Withdrawn**, and the candidate is **Dismissed** in Human Resources. The applicant stays **Withdrawn**. When HR dismisses the candidate in Human Resources, the applicant is **Rejected**.
 
 Sometimes they can get out of sync, for example if an update failed during a service outage, or if a change was made while the recruiting integration was off. You might see that:
 

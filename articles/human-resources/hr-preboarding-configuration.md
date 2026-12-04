@@ -4,7 +4,7 @@
 title: Configure preboarding in Dynamics 365 Human Resources (preview)
 description: This article explains how to configure preboarding in Microsoft Dynamics 365 Human Resources, including the portal steps, documents, pre-employment check vendors, notifications, sender address, and email templates.
 author: ramagadu
-ms.date: 10/29/2026
+ms.date: 12/01/2026
 ms.topic: how-to
 ms.reviewer: twheeloc
 # optional metadata
@@ -54,17 +54,18 @@ When you set **Enable preboarding** to **Yes** in the legal entity, new candidat
 When it's **No**, new candidates skip preboarding, and you can't change the other preboarding settings.
 
 In the **Offer timing type** field, select:
- - **Preboarding first** - if you want candidates to complete preboarding and the pre-employment check before the offer.
- - **Offer first** - if you want candidates to complete the offer before preboarding.
-You can select **Offer first** only when **Integration to new recruiting app** is set to **Yes** on the **Recruitment** tab. Without the integration, there's no offer phase, so preboarding always comes first. 
+
+- **Preboarding first** - if you want candidates to complete preboarding and the pre-employment check before the offer.
+- **Offer first** - if you want candidates to complete the offer before preboarding.
+You can select **Offer first** only when **Integration to new recruiting app** is set to **Yes** on the **Recruitment** tab. Without the integration, there's no offer phase, so preboarding always comes first.
 
 ### Candidate portal
 
 On the **Candidate portal**, the following options are available:
 
 - **Preboarding portal name** - The name that's used in the emails that are sent to candidates, for example in the subject line and in the footer. For example, **Contoso careers**.
-- **Career portal URL** - The web address of your careers site. It's used to build the links in candidate emails. If it's blank, the address in the **Preboarding Portal Url** environment variable is used. If that's blank too, the address of the Power Pages site in the environment is used, when the environment has only one site. Set this field.
-- **Sender email address** - Optional. The address that candidate emails are sent from, for example a shared careers mailbox. The account that owns the Outlook connection must have **Send As** permission on it. Leave it blank to send from that account. For more information, see [Send candidate emails from a shared mailbox](#send-candidate-emails-from-a-shared-mailbox).
+- **Career portal URL** - The web address of your careers site. It's used to build the links in candidate emails. If it's blank, the address in the **Preboarding portal url** environment variable is used. If that's blank too, the address of the Power Pages site in the environment is used, when the environment has only one site. Set this field.
+- **Sender email address** - Optional. The address that candidate emails are sent from, for example a shared careers mailbox. The account that owns the Outlook connection must have **Send as** permission on it. Leave it blank to send from that account. For more information, see [Send candidate emails from a shared mailbox](#send-candidate-emails-from-a-shared-mailbox).
 - **Maximum document file size** - The largest file, in MB, that a candidate can upload on the careers site. Enter a value from 1 through 10. If it's blank, the limit is 10 MB.
 
 Under **Set up links for candidates**, add the links that candidates see on the **Preboarding** page of the careers site, such as your employee handbook or benefits site. Select **New link**, and enter:
@@ -90,14 +91,28 @@ Choose which steps candidates see on the careers site, and which steps they must
 - Screenings
 - Documentation
 
-- **Enabled** shows the step on the careers site and lets HR request rework on it. For the **Documentation** step, the option is named **Enable document collection**. When it's off, candidates don't upload documents.
+- **Enabled** shows the step on the careers site and lets HR request rework on it.
+- The **Enable document collection** option lets candidates upload documents.
 - **Mandatory** requires the candidate to complete the step before they can submit. You can set **Mandatory** only while the step is enabled.
 
 The **Personal details** and **Review and finish** steps are always shown.
 
+### Address and contact information purposes
+
+On the careers site, candidates select a purpose for each address, phone number, and email address.
+To view the lists that Human Resources provides, go to **Organization administration** > **Global address book** > **Address and contact information purpose**. The addresses' lists the purpose that apply to postal addresses, and the phone numbers and email addresses' lists the purpose that apply to contact information. Candidates see the description in their language if you add a translation.
+
+Changes are copied to the careers site automatically. The **Preboarding Flow F4 - Address Setup Daily Refresh** flow also copies them once a day.
+
+### Postal code validation
+
+If you turn on ZIP or postal code validation in Human Resources, the careers site checks each postal code against the postal codes that are set up for the selected country or region. To update the setting, go to **Organization administration** > **Global address book** > **Addresses** > **Address setup**, and select the **Parameters** tab. The careers site accepts ZIP+4 codes for countries or regions that use them. The check runs again when the candidate submits. If a postal code isn't valid, the submission is returned to the candidate with a message.  
+
+When the setting is off, the careers site accepts any postal code.
+
 ### Pre-employment check
 
-In **Default pre-employment check vendor**, select the vendor that's preselected when HR starts a pre-employment check. HR can select another vendor. The vendor must be set up for this legal entity. For more information, see [Set up pre-employment check vendors](#set-up-pre-employment-check-vendors).
+In **Default pre-employment check vendor**, select the vendor that's preselected when HR starts a pre-employment check. HR can select another vendor. Set up the vendor for this legal entity. For more information, see [Set up pre-employment check vendors](#set-up-pre-employment-check-vendors).
 
 ### Notifications
 
@@ -107,16 +122,16 @@ For each candidate, HR can select an **Assigned HR** worker, on the **Overview**
 
 **Notification recipients** - add workers to receive notifications about every candidate in the legal entity, in addition to the candidate's **Assigned HR**.
 
-If you want only the HR person who looks after each candidate to be notified, set **Assigned HR** on each candidate, leave **Notification recipients** and the **Preboarding Notify Email** environment variable empty. |
+If you want only the HR person who looks after each candidate to be notified, set **Assigned HR** on each candidate, leave **Notification recipients** and the **Preboarding notify email** field empty. |
 If you want a central HR team to be notified about every candidate, add the team members under **Notification recipients**. You can also set **Assigned HR** on candidates, so that the assigned person is notified too.
 
-To add notification recipients:
+To add notification recipients, follow these steps:
 
 1. Under **Notification recipients**, select **New**, select the **Worker** who receives the notifications, and check their **Email**.
 1. Add a row for each person.
 
 > [!NOTE]
-> If a legal entity has no notification recipients, notifications go to the address in the **Preboarding notify email** environment variable. To notify only the **Assigned HR**, leave both empty. The daily **Stuck candidate reminder** covers several candidates, so it goes to the notification recipients of the legal entity, or to that address when there are none. It isn't sent to each candidate's **Assigned HR**. To set the address, in [Power Apps](https://make.powerapps.com/), select **Solutions** > **Default Solution** > **Environment variables**, open **Preboarding notify email**, and enter a **Current value**.
+> If a legal entity has no notification recipients, notifications go to the address in the **Preboarding notify email** field. To notify only the **Assigned HR**, leave both empty. The daily **Stuck candidate reminder** covers several candidates, it goes to the notification recipients of the legal entity, or to that address when there are no notification recipients. It isn't sent to each candidate's **Assigned HR**. To set the address, in [Power Apps](https://make.powerapps.com/), select **Solutions** > **Default solution** > **Environment variables**, open **Preboarding notify email**, and enter a **Current value**.
 
 Under **Send a Teams notification for these events**, turn off any events that you don't want notifications for. All events are on by default.
 
@@ -133,7 +148,7 @@ Under **Send a Teams notification for these events**, turn off any events that y
 Under **Reminders**:
 
 - **Stuck candidate reminder** – When it's on, recipients receive one Teams summary each day of candidates who were invited but didn't start.
-- **Stuck candidate threshold (days)** – How many days after the invitation a candidate who didn't start is included in the reminder. The default is 3.
+- **Stuck candidate threshold (days)** – How many days after the invitation a candidate who didn't start is included in the reminder. The default is three.
 
 ### Insights and monitoring
 
@@ -141,8 +156,8 @@ These thresholds control the insights on the **Preboarding (preview)** tab of th
 
 | Field | Description |
 | --- | --- |
-| **Pending action threshold (days)** | Candidates who you invited, or who submitted, longer ago than this number of days appear in **Pending preboarding invitations** and **HR review overdue**. The default is 7. |
-| **Joining nearing threshold (days)** | Candidates whose start date is within this number of days, or has passed, and who didn't submit, appear in **Joining date approaching or passed, details incomplete**. The default is 7. |
+| **Pending action threshold (days)** | Candidates who you invited, or who submitted, longer ago than this number of days appear in **Pending preboarding invitations** and **HR review overdue**. The default is seven. |
+| **Joining nearing threshold (days)** | Candidates whose start date is within this number of days, or has passed, and who didn't submit, appear in **Joining date approaching or passed, details incomplete**. The default is seven. |
 
 #### Set up documents
 
@@ -173,7 +188,24 @@ To set the file type, follow these steps:
 
 On the careers site, candidates can upload only the accepted formats for each document, up to the **Maximum document file size**.
 
-For security, the careers site never accepts files that can contain content that runs in a browser, even if you add their format to **Accepted formats**. It refuses these file extensions: **html**, **htm**, **xhtml**, **mht**, **mhtml**, **xml**, **svg**, **svgz**, **shtml**, **xsl**, **xslt**, and **js**. It checks the last extension of the file name, so a file named *CV.pdf.html* is refused. It also refuses web page, SVG, XML, and script files that have no extension. These formats aren't shown to the candidate in the accepted formats or in the file picker. If a document requirement accepts only these formats, the candidate can't upload anything for it.
+For security, the careers site never accepts files that can contain content that runs in a browser, even if you add their format to **Accepted formats**.
+
+The following file extensions aren't accepted:
+
+- **html**
+- **htm**
+- **xhtml**
+- **mht**
+- **mhtml**
+- **xml**
+- **svg**
+- **svgz**
+- **shtml**
+- **xsl**
+- **xslt**
+- **js**
+
+  It checks the last extension of the file name, so a file named *CV.pdf.html* is refused. It also refuses web page, SVG, XML, and script files that have no extension. These formats aren't shown to the candidate in the accepted formats or in the file picker. If a document requirement accepts only these formats, the candidate can't upload anything for it.
 
 When a file is refused, the candidate sees this message: *"CV.pdf.html" can't be uploaded. This file type isn't allowed for security reasons.* To change it, edit the **PreJoin/Step12/BlockedType** content snippet. Use **{name}** where the file name goes.
 
@@ -191,7 +223,7 @@ To set up a pre-employment check vendor, follow these steps:
 1. Fill in the following:
 
 - **Vendor name** - The vendor's name.
-- **Vendor code** - A code for the vendor. This is required, and unique in the legal entity.
+- **Vendor code** - A code for the vendor. This field is required, and must be unique in the legal entity.
 - **Contact email** - The vendor's contact email.
 - **SLA days** - The number of days the vendor usually takes.
 - **Status** - **Active** or **Inactive**. Only active vendors can be selected.
@@ -199,10 +231,10 @@ To set up a pre-employment check vendor, follow these steps:
 
 #### Update existing candidates
 
-Candidates that you created before you turned on preboarding have the candidate status **Not Processed**. The **Process candidate statuses** job moves them into the hiring lifecycle: to **Ready for offer**, **Ready for preboarding**, or **Ready to onboard**.
+Candidates that you created before you turned on preboarding have the **Candidate status** field set to **Not processed**. The **Process candidate statuses** job moves them into the hiring lifecycle: to **Ready for offer**, **Ready for preboarding**, or **Ready to onboard**.
 
 > [!IMPORTANT]
-> The job places each candidate according to the settings of the legal entity at the moment it runs. You can't move a candidate back to **Not Processed** afterwards. A candidate that you placed with the wrong settings stays on that path. For example, if **Integration to new recruiting app** is off when the job runs and candidates get no offer phase.
+> The job places each candidate according to the settings of the legal entity at the moment it runs. You can't move a candidate back to **Not processed** afterwards. A candidate that you placed with the wrong settings stays on that path. For example, if **Integration to new recruiting app** is off when the job runs and candidates get no offer phase.
 
 ### Before you run the job
 
@@ -219,7 +251,9 @@ Ensure that everything is set up the way you want it for the legal entity:
 
 ### Test the job on one candidate
 
-1. On the **Human resources parameters** > **Set up preboarding** > **Preboarding (preview)** tab, select **Process candidate statuses**.
+To test the job, follow these steps:
+
+1. Go to **Human resources parameters** > **Set up preboarding** > **Preboarding (preview)** tab, select **Process candidate statuses**.
 1. Under **Records to include**, select **Filter**.
 1. In the **Candidate** range, enter the ID of one test candidate. The **Candidate status** range is fixed to **Not Processed**.
 1. Select **OK** to run the job.
@@ -232,7 +266,7 @@ Ensure that everything is set up the way you want it for the legal entity:
 1. To run the job as a batch job, expand **Run in the background**, and set it up.
 1. Select **OK**.
 
-When the job finishes, a message shows how many candidates were initialized and how many were skipped. The job only changes candidates that are **Not Processed**, so you can run it again safely. Run it in each legal entity.
+When the job finishes, a message shows how many candidates were initialized and how many were skipped. The job only changes candidates that are **Not processed**, so you can run it again safely. Run it in each legal entity.
 
 A candidate who already has a preboarding submission is skipped, unless their pre-employment check was completed or skipped. Set the status of a skipped candidate manually.
 
@@ -253,13 +287,13 @@ You need the Exchange administrator or Global administrator role.
 
 A shared mailbox that's smaller than 50 GB doesn't need a license.
 
-### Give the connection account Send as permission
+### Give the connection account **Send as** permission
 
 1. In the [Exchange admin center](https://admin.exchange.microsoft.com), go to **Recipients** > **Mailboxes**, and open the shared mailbox.
 1. Select **Delegation** > **Send as** > **Edit** > **Add members**.
 1. Add the account that owns the **Recruiting office 365 outlook connection**, and save.
 
-Select **Send as**, not **Send on behalf**. With **Send on behalf**, candidates see "*user* on behalf of *mailbox*". The permission can take up to an hour to apply.
+Select **Send as**, not **Send on behalf**. By using **Send on behalf**, candidates see "*user* on behalf of *mailbox*". It can take up to an hour for the permission to apply.
 
 ### Enter the sender address
 
@@ -267,9 +301,9 @@ Select **Send as**, not **Send on behalf**. With **Send on behalf**, candidates 
 1. Under **Candidate portal**, in **Sender email address**, enter the shared mailbox address.
 1. Select **Save**.
 
-Set the sender address for each legal entity. Set it in each legal entity that uses preboarding.
+Set the sender address in each legal entity that uses preboarding.
 
-When you set the sender address, each candidate email is sent from that address. If a send from that address fails, for example, because the Send as permission isn't applied yet. The email is sent again from the connection account, so the candidate still receives it. When the sender address is blank, emails come from the connection account.
+When you set the sender address, each candidate email is sent from that address. If a send from that address fails, for example, because the **Send as** permission isn't applied yet. The email is sent again from the connection account, so the candidate still receives it. When the sender address is blank, emails come from the connection account.
 
 > [!NOTE]
 > The sender address applies to preboarding emails only. HR notifications in Teams aren't affected. The Recruiting app's own emails are set up in the Recruiting app under **Setup** > **Email Accounts**.
@@ -281,7 +315,7 @@ Preboarding emails use email templates in Dataverse. You can change their wordin
 | Email template | Sent when |
 | --- | --- |
 | Preboarding portal invitation | HR initiates preboarding. |
-| Preboarding portal invitation Reminder | HR reinitiates preboarding for a candidate who didn't accept their invitation yet. |
+| Preboarding portal invitation Reminder | HR reinitiates preboarding for a candidate who hadn't accept their invitation yet. |
 | Preboarding ready to start | HR initiates preboarding for a candidate who already has an account on the careers site. |
 | Preboarding submission received | The candidate submits. |
 | Preboarding submission failed | The submission couldn't be saved in Human Resources. |
@@ -299,14 +333,14 @@ The templates contain placeholders in square brackets, such as `[CandidateName]`
 
 To change an email, edit its template, and keep the template title unchanged. The flows find each template by its title and language.
 
-To send an email in another language, create a copy of the template with the same title in that language. Candidates whose language is set to that language receive the translated email. Other candidates receive the English template. For **Preboarding Candidate Message**, only the layout around the message is translated; the message itself is the text that HR writes.
+To send an email in another language, create a copy of the template with the same title in that language. Candidates whose language is set to that language receive the translated email. Other candidates receive the English template. For **Preboarding candidate message**, only the layout around the message is translated; the message itself is the text that HR writes.
 
 > [!IMPORTANT]
 > Don't rename the templates or remove the **Preboarding rework section labels** template. It isn't an email; it holds the section names that are listed in the rework email.
 
 #### Customize the preboarding pages on the careers site
 
-The text on the preboarding pages comes from content snippets on the careers site. To change it, sign in to [Power Pages](https://make.powerpages.microsoft.com/), select your careers site, select the ellipsis (**...**), select **Power Pages management**, and then select **Content snippets**.
+The text on the preboarding pages comes from content snippets on the careers site. To change it, sign into [Power Pages](https://make.powerpages.microsoft.com/), select your careers site, select the ellipsis (**...**), select **Power Pages management**, and then select **Content snippets**.
 
 | What to change | Content snippet |
 | --- | --- |

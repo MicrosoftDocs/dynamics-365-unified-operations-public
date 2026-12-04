@@ -4,7 +4,7 @@
 title: Prerequisites for preboarding in Dynamics 365 Human Resources (preview)
 description: Learn what prerequisites are needed before you install and set up preboarding in Microsoft Dynamics 365 Human Resources.
 author: ramagadu
-ms.date: 10/29/2026
+ms.date: 12/01/2026
 ms.topic: how-to
 ms.reviewer: twheeloc
 # optional metadata
@@ -37,7 +37,7 @@ Before you set up preboarding in Dynamics 365 Human Resources (preview), ensure 
 
 ## Environment
 
-- A Dynamics 365 Human Resources environment, Dynamics 365 Human Resources version 10.0.50 or later, with the latest quality update. For more information, see [Deploy a new environment](../fin-ops-core/dev-itpro/deployment/deployenvironment-newinfrastructure.md).
+- A Dynamics 365 Human Resources environment, Dynamics 365 Human Resources version 10.0.50 or later, with the latest quality update. You can install the HR Recruiting app on earlier versions, but preboarding isn't installed until you upgrade. For more information, see [Add preboarding after you upgrade Human Resources](hr-preboarding-setup.md#add-preboarding-after-you-upgrade-human-resources) and [Deploy a new environment](../fin-ops-core/dev-itpro/deployment/deployenvironment-newinfrastructure.md).
 - The environment is linked to a Microsoft Dataverse environment. If it isn't linked yet, see [Connect finance and operations apps with a new Microsoft Dataverse instance](../fin-ops-core/dev-itpro/power-platform/environment-lifecycle-connect-finops-new-dv.md) or [Connect finance and operations apps with an existing Microsoft Dataverse instance](../fin-ops-core/dev-itpro/power-platform/environment-lifecycle-connect-finops-existing-dv.md).
 - The **Finance and Operations Virtual Entity** solution is installed in the Dataverse environment. Preboarding reads and writes candidate data in Human Resources through virtual tables.
 
@@ -45,7 +45,7 @@ Before you set up preboarding in Dynamics 365 Human Resources (preview), ensure 
 
 Preboarding is part of the HR Recruiting app (**Dynamics 365 Human Resource recruiting add-on**), and candidates complete preboarding on the Recruiting careers site (**Dynamics 365 Human Resources careers**), so set up both. Setting up both is the first step in [Install and set up preboarding](hr-preboarding-setup.md#set-up-the-recruiting-app). After that, choose how to use them:
 
-- Preboarding on its own - You create candidates in Human Resources and run preboarding for them, for example, because you use a third-party recruiting solution. You don't use any other feature of the Recruiting app or the careers site, such as job ads, applications, interviews, or Offer Management. The careers site is used only for preboarding, and preboarding always comes first.
+- Preboarding on its own - You create candidates in Human Resources and run preboarding for them, for example, because you use a third-party recruiting solution. You don't use any other feature of the Recruiting app or the careers site, such as job ads, applications, interviews, or Offer Management. You use the careers site only for preboarding, and preboarding always comes first.
 - Preboarding with the Recruiting app - You use the Recruiting app and the careers site for recruiting as well. Applicants move from the Recruiting app into Human Resources, and the offer and preboarding create one candidate lifecycle. This option lets you choose whether preboarding comes before or after the offer.
 
 If you use the Recruiting app for applicants and offers, turn on the integration between the Recruiting app and Human Resources in each legal entity:
@@ -75,6 +75,8 @@ For more information, see [HR recruiting app licensing overview](recruit-license
 You need a user who has system administrator permissions for both Dynamics 365 Human Resources and the Dataverse environment to complete the setup.
 
 HR users who work with preboarding in Dynamics 365 Human Resources need the **Human resource assistant** security role, or both the **Human resource assistant** and **Human resource manager** roles. For more information, see [User access](hr-preboarding-setup.md#user-access).
+
+The careers site reads lists from Human Resources, such as countries/regions, identification types, and skills, as an anonymous access user in Human Resources. That user needs the **Dataverse Virtual entity anonymous user** and **Portal authenticated user for Recruitment** roles. For more information, see [Give the careers site access to Human Resources data](hr-preboarding-setup.md#give-the-careers-site-access-to-human-resources-data).
 
 #### Email, Teams, and connections
 

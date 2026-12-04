@@ -4,7 +4,7 @@
 title: Complete preboarding as a candidate (preview)
 description: This article describes how candidates complete preboarding on the careers site in Microsoft Dynamics 365 Human Resources, from accepting the invitation to submitting their information and updating it when HR asks.
 author: ramagadu
-ms.date: 10/29/2026
+ms.date: 12/01/2026
 ms.topic: how-to
 ms.reviewer: twheeloc
 # optional metadata
@@ -55,7 +55,7 @@ If you used the careers site before, for example, to apply for this job, you don
 1. In the menu at the top of the page, select **Preboarding (preview)**.
 
 > [!NOTE]
-> If you're already signed in to the careers site when HR starts your preboarding, **Preboarding (preview)** can take up to 5 minutes to appear in the menu. Wait a few minutes, and then refresh the page.
+> If you're already signed in to the careers site when HR starts your preboarding, **Preboarding (preview)** can take up to 15 minutes to appear in the menu. Wait a few minutes, and then refresh the page. Signing out and in again won't make it appear sooner.
 
 ### If you're new to the careers site
 
@@ -103,11 +103,11 @@ The following steps can appear. Fields that are marked with an asterisk (\*) are
 | Step | What you provide |
 | --- | --- |
 | Personal details | Your name, date of birth, nationality, and gender. Check your role, start date, hiring manager, and legal entity, and then select **I confirm the above role details are correct.** If something is wrong, contact your HR representative. |
-| Address | Your addresses, with a description, purpose (**Current**, **Permanent**, or **Previous**), country/region, city, street, and zip code. |
-| Contact details | Your phone numbers under **Phone details**, and your email addresses under **Email addresses**. Mark your primary phone number and email address. |
+| Address | Your addresses, with a description, purpose, country/region, city, street, and zip code. The purposes are set up by your employer. If your employer checks postal codes, the zip code must be a valid code for the country/region you selected. |
+| Contact details | Your phone numbers under **Phone details**, and your email addresses under **Email addresses**. Select a purpose for each one, and mark your primary phone number and email address. |
 | Dependents | Your dependents, for benefits enrollment. A date of birth can't be in the future. Leave it empty if you have none. |
 | Emergency contact | The people to contact in an emergency, with their relationship and phone number. |
-| Identification | Your identification documents, such as a passport or driver's license, with their ID type, ID number, issuing authority, and expiry date. Select **Enter manually** to add each one. |
+| Identification | Your identification documents, such as a passport or driver's license, with their ID type, ID number, issuing authority, and expiry date. Select **Primary** for your main identification. You can mark more than one as primary. Select **Enter manually** to add each one. |
 | Professional experience | Your previous employers, positions, and dates. |
 | Education | Your education, starting with the discipline. |
 | Skills | Your skills, with the rating and level. |
