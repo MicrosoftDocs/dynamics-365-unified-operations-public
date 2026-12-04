@@ -59,11 +59,11 @@ Typically, the vendor confirms the inbound load record before the shipment arriv
 
 - **A Warehouse Management mobile app that is configured to support load receiving and all related [warehouse setup enabled](get-started-with-setting-up-module.md)**
 
-The [Warehouse Management mobile app](../warehousing/install-configure-warehouse-management-app.md) for mobile devices supports the following receiving work creation processes:
+The [Warehouse Management mobile app](../supply-chain-management-mobile-app/install-configure-mobile-app.md) for mobile devices supports the following receiving work creation processes:
 
 - License plate receiving (and putaway)
 - Load item receiving (and putaway)
-- Mixed license plate receiving (and putaway), where the **Source document line identification method** field for the mobile device menu item is set to *Load item receiving*. Learn more in [Mixed license plate receiving](mixed-license-plate-receiving.md).
+- Mixed license plate receiving (and putaway), where the **Source document line identification method** field for the mobile device menu item is set to *Load item receiving*. Learn more in [Mixed license plate receiving](../supply-chain-management-mobile-app/mixed-license-plate-receiving.md).
 
 > [!NOTE]
 > In a typical receiving flow, the system generates inbound warehouse work to take quantities that are registered in the receiving location and put them away in the regular storage locations. When mobile device menu item processes with *put away* are used, the device instructs the worker who registered the load quantity to do the putaway work as part of the receiving task. By contrast, for the other flows that are considered "two-step" processes, another warehouse worker typically processes the movement of the inbound inventory. However, many different configuration options exist to control the flow. In some cases, it might not make sense to create warehouse work. In these cases, you can configure the [work policies](warehouse-work-policies.md) so that they don't create inbound warehouse work. In other cases, it might make sense to include an [inspection/quality process](../inventory/quality-management-for-warehouses-processes.md).
@@ -240,7 +240,7 @@ You can leave all other settings at their default values.
 
 :::image type="content" source="media/inbound-mobile-menu-items.png" alt-text="Screenshot of mobile device menu item settings.":::
 
-For more information about how to set up mobile device menu items, see [Create and configure mobile device menu items](configure-mobile-devices-warehouse.md).
+For more information about how to set up mobile device menu items, see [Create and configure mobile device menu items](../supply-chain-management-mobile-app/mobile-device-menu-items.md).
 
 1. After you finish setting up the menu item, go to **Warehouse management > Setup > Mobile device > Mobile device menu**, and add the menu item to the menu structure for your mobile devices.
 

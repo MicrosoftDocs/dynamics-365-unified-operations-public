@@ -54,5 +54,5 @@ When you use the *Workload insights with Copilot* feature, follow these recommen
 
 ## Related information
 
-- [Workload insights with Copilot in the Warehouse Management mobile app](warehousing/warehouse-management-mobile-app-insights.md)
+- [Workload insights with Copilot in the Warehouse Management mobile app](supply-chain-management-mobile-app/mobile-app-insights.md)
 - [Transparency note for Copilot data security and privacy in Microsoft Power Platform](/power-platform/transparency-note-copilot-data-security-privacy)

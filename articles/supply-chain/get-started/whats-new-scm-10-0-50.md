@@ -41,7 +41,7 @@ The following table lists the features that are included in this release. We mig
 | Sales and marketing | Automatically assign the sales responsible worker for a sales order based on the customer | [Default the sales responsible worker from the customer](../sales-marketing/default-sales-responsible-from-customer.md) | Enabled by default |
 | Sales and marketing | Exclude purchase, production, and inbound transfer supply from ATP calculations | [Exclude purchase, production, or inbound transfer supply from ATP calculations](../sales-marketing/available-to-promise-supply-exclusions.md) | Feature management:<br>*Configurable ATP with Receipt Control* |
 | Sales and marketing | Point of sale margin checks with Unified pricing management | [Margin checks at point of sale](../unified-pricing-management/upm-pos-margin-check.md) | Feature management:<ul><li>*Unified pricing management*</li><li>*Unified pricing margin check on POS*</li></ul> |
-| Warehouse management | Capture photos and videos in the Warehouse Management mobile app | [Capture photos and videos by using Warehouse Management mobile app detours](../warehousing/warehouse-app-media-capture.md) | Feature management:<br>*(Preview) Media capture in the warehouse mobile app* |
+| Warehouse management | Capture photos and videos in the Warehouse Management mobile app | [Capture photos and videos by using Warehouse Management mobile app detours](../supply-chain-management-mobile-app/media-capture.md) | Feature management:<br>*(Preview) Media capture in the warehouse mobile app* |
 | Warehouse management | Despatch advice for transfer orders to external shared warehouses | [Despatch advice messages for transfer orders to external shared warehouses](../warehousing/wms-only-mode-transfer-order-despatch-advice.md) | Enabled by default |
 
 <a name="enhancements"></a>
@@ -110,7 +110,7 @@ For information about the bug fixes included in version 10.0.50, sign in to Micr
 
 ### What's new or changed in the Warehouse Management mobile app
 
-The Warehouse Management mobile app is updated regularly following a different schedule than Supply Chain Management. For information about the latest versions and features, go to [What's new or changed in the Warehouse Management mobile app](../warehousing/warehouse-app-whats-new.md).
+The Warehouse Management mobile app is updated regularly following a different schedule than Supply Chain Management. For information about the latest versions and features, go to [What's new or changed in the Warehouse Management mobile app](../supply-chain-management-mobile-app/whats-new.md).
 
 ### What's new or changed in Demand planning
 

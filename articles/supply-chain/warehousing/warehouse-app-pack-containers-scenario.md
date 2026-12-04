@@ -14,7 +14,7 @@ ms.search.form: WHSMobileAppFlowStepListPage, WHSMobileAppFlowStepAddDetour,WHSM
 
 [!INCLUDE [banner](../includes/banner.md)]
 
-This article provides an example scenario that shows how to set up a Warehouse Management mobile app packing flow, and how to use the flow in the Warehouse Management mobile app to process a simple outbound sales order by packing a container and closing it. The scenario takes advantage of the [detour](warehouse-app-detours.md) and [data inquiry](warehouse-app-data-inquiry.md) capabilities of the mobile app. For more information about the feature that enables this functionality, see [Pack containers using the Warehouse Management mobile app](warehouse-app-packing-containers.md).
+This article provides an example scenario that shows how to set up a Warehouse Management mobile app packing flow, and how to use the flow in the Warehouse Management mobile app to process a simple outbound sales order by packing a container and closing it. The scenario takes advantage of the [detour](../supply-chain-management-mobile-app/detours.md) and [data inquiry](../supply-chain-management-mobile-app/data-inquiry.md) capabilities of the mobile app. For more information about the feature that enables this functionality, see [Pack containers using the Warehouse Management mobile app](warehouse-app-packing-containers.md).
 
 The following illustration shows the packing functionality that this scenario adds to the mobile app.
 
@@ -61,7 +61,7 @@ For each worker that uses the Warehouse Management mobile app to pack containers
 
     - **Site:** Select *6*. This site is the site for the warehouse that is used in this scenario.
     - **Warehouse:** Select *62*. This warehouse is already enabled for the packing process in the demo data.
-    - **Location:** Select *Pack*. The Warehouse Management mobile app always prompts workers to confirm this value. Workers can edit it as required. If you don't provide a default packing location, workers must always scan or look up the packing location. You can enable that functionality by using the [data inquiry](warehouse-app-data-inquiry.md) capability.
+    - **Location:** Select *Pack*. The Warehouse Management mobile app always prompts workers to confirm this value. Workers can edit it as required. If you don't provide a default packing location, workers must always scan or look up the packing location. You can enable that functionality by using the [data inquiry](../supply-chain-management-mobile-app/data-inquiry.md) capability.
 
 1. On the Action Pane, select **Save**.
 
@@ -130,7 +130,7 @@ After you create the required mobile device menu items, add them to the mobile d
 
 ## Add a detour for creating a container
 
-The setup that you completed so far now enables workers to use the mobile app to pack items into containers. However, because workers must be able to access the *Create container* and *Close container* processes directly from the menu, you can streamline the process further. You add a [detour](warehouse-app-detours.md) so that workers can create containers from within the packing flow.
+The setup that you completed so far now enables workers to use the mobile app to pack items into containers. However, because workers must be able to access the *Create container* and *Close container* processes directly from the menu, you can streamline the process further. You add a [detour](../supply-chain-management-mobile-app/detours.md) so that workers can create containers from within the packing flow.
 
 Follow these steps to enable new containers to be created on the packing flow page that prompts workers to scan the container that they want to pack.
 
@@ -177,7 +177,7 @@ Follow these steps to enable new containers to be created on the packing flow pa
 
 ## Add a detour for closing a container
 
-Add another [detour](warehouse-app-detours.md) so that workers can close a container from within the packing flow.
+Add another [detour](../supply-chain-management-mobile-app/detours.md) so that workers can close a container from within the packing flow.
 
 Follow these steps to enable containers to be closed on the packing flow page that prompts workers to scan an item.
 
@@ -207,7 +207,7 @@ Follow these steps to enable containers to be closed on the packing flow page th
 
 ## Create the five lookup menu items
 
-The setup that you completed so far enables workers to use the mobile app to pack inventory into containers. However, you can still add more lookup logic by using the [data inquiry](warehouse-app-data-inquiry.md) capability as part of the process. You add the following lookup mobile device menu items:
+The setup that you completed so far enables workers to use the mobile app to pack inventory into containers. However, you can still add more lookup logic by using the [data inquiry](../supply-chain-management-mobile-app/data-inquiry.md) capability as part of the process. You add the following lookup mobile device menu items:
 
 - **Look up location** – This menu item inquires about packing locations that inventory should be packed from.
 - **Look up shipment** – This menu item inquires about shipments that must be packed.
@@ -447,7 +447,7 @@ The new mobile device menu items can be added to the mobile device menu. You nee
 1. In the **Available menus and menu items** list, in the **Menus** section, select your new *Inquire* menu. Then select the **Add** button (right arrow) to move that item into the **Menu structure** list.
 
     > [!TIP]
-    > Workers can only access menu items that are included in the menu assigned to their [mobile device user account](mobile-device-work-users.md) (or a submenu of that menu). This restriction also applies to menu items that are intended for use as [detours](warehouse-app-detours.md), but which you might not want workers to access directly from the menu. In this case, add the detour items to the relevant menus and then hide the items. To hide an item included in a menu, right-click on it in the **Menu structure** column and select **Hide**. To show an item that is currently hidden, right-click on it and select **Show**.
+    > Workers can only access menu items that are included in the menu assigned to their [mobile device user account](../supply-chain-management-mobile-app/mobile-device-work-users.md) (or a submenu of that menu). This restriction also applies to menu items that are intended for use as [detours](../supply-chain-management-mobile-app/detours.md), but which you might not want workers to access directly from the menu. In this case, add the detour items to the relevant menus and then hide the items. To hide an item included in a menu, right-click on it in the **Menu structure** column and select **Hide**. To show an item that is currently hidden, right-click on it and select **Show**.
 
 ## Configure detours in your mobile device steps
 
@@ -666,7 +666,7 @@ The inventory items are brought to the packing area and they're ready to pack in
 1. Select **OK** to close the container.
 
 > [!NOTE]
-> The different field values shown on Warehouse Management mobile app pages can be sorted and highlighted by using the [Promoted fields](warehouse-app-promoted-fields.md) capability.
+> The different field values shown on Warehouse Management mobile app pages can be sorted and highlighted by using the [Promoted fields](../supply-chain-management-mobile-app/promoted-fields.md) capability.
 
 > [!TIP]
-> As part of the process, consider using [packing work to pack outbound containers and process shipments](packing-work.md), including adding different types of [data inquiry](warehouse-app-data-inquiry.md) menu items for this data.
+> As part of the process, consider using [packing work to pack outbound containers and process shipments](packing-work.md), including adding different types of [data inquiry](../supply-chain-management-mobile-app/data-inquiry.md) menu items for this data.

@@ -79,7 +79,7 @@ After the inbound shipment order and despatch advice messages are accepted, foll
 
 1. Go to **Warehouse management** \> **Loads** \> **All loads**, and open the load that was created for the inbound shipment order.
 1. On the Action Pane, on the **Ship and receive** tab, in the **Receive** group, select **Packing structure**. Confirm that the expected license plates, cases, items, quantities, and tracking dimensions are present.
-1. In the Warehouse Management mobile app, open a menu item that uses the *License plate receiving* or *License plate receiving and put away* process. Learn more in [License plate receiving via the Warehouse Management mobile app](warehousing-mobile-device-app-license-plate-receiving.md).
+1. In the Warehouse Management mobile app, open a menu item that uses the *License plate receiving* or *License plate receiving and put away* process. Learn more in [License plate receiving via the Warehouse Management mobile app](../supply-chain-management-mobile-app/license-plate-receiving.md).
 1. Scan the license plate that was shipped from the source warehouse, and complete the receiving steps.
 1. Complete the [receiving completed process](wms-only-mode-shared-and-external-detail-use.md#receiving-completed) for the inbound load. The resulting external warehouse inbound shipment order update returns the received quantities to the order-processing legal entity and updates the transfer order.
 

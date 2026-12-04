@@ -34,7 +34,7 @@ The following table lists the features that are included in this release. We mig
 | Make-to-order supply automation | [Make-to-order supply automation](/dynamics365-release-plan/2022wave2/finance-operations/dynamics365-supply-chain-management/make-to-order-supply-automation) | [Make-to-order supply automation](../master-planning/make-to-order-supply-automation.md) | Feature management:<br>*Make-to-order supply automation* |
 | Planning | [View and apply detailed insights for DDMRP](/dynamics365-release-plan/2022wave2/finance-operations/dynamics365-supply-chain-management/view-apply-detailed-insights-ddmrp) | [Demand Driven Material Requirements Planning overview](../master-planning/planning-optimization/ddmrp-overview.md) | Feature management:<br>*DDMRP for Planning Optimization* |
 | Production control | [Make finished goods physically available before posting to journals](/dynamics365-release-plan/2022wave2/finance-operations/dynamics365-supply-chain-management/make-finished-goods-physically-before-posting) | [Make finished goods physically available before posting to journals](../production-control/deferred-posting.md) | Feature management:<br>*Make finished goods physically available before posting to journals* |
-| Warehouse management | [Look up relevant data within the warehouse mobile app](/dynamics365-release-plan/2022wave2/finance-operations/dynamics365-supply-chain-management/look-up-relevant-data-within-warehouse-mobile-app) | [Query data using Warehouse Management mobile app detours](../warehousing/warehouse-app-data-inquiry.md) | Feature management:<br>*Warehouse management app data inquiry flow* |
+| Warehouse management | [Look up relevant data within the warehouse mobile app](/dynamics365-release-plan/2022wave2/finance-operations/dynamics365-supply-chain-management/look-up-relevant-data-within-warehouse-mobile-app) | [Query data using Warehouse Management mobile app detours](../supply-chain-management-mobile-app/data-inquiry.md) | Feature management:<br>*Warehouse management app data inquiry flow* |
 
 ## Feature enhancements included in this release
 
@@ -176,7 +176,7 @@ The table also lists features that were previously in public preview but have ch
 | Warehouse management | [New load planning workbench pages](whats-new-scm-10-0-24.md) | Generally available |
 | Warehouse management | [Outbound workload visualization](../warehousing/outbound-workload-visualization.md) | Mandatory |
 | Warehouse management | [Planned cross docking](../warehousing/planned-cross-docking.md) | Mandatory |
-| Warehouse management | [Process warehouse app events](../warehousing/warehouse-app-events.md) | Mandatory |
+| Warehouse management | [Process warehouse app events](../supply-chain-management-mobile-app/events.md) | Mandatory |
 | Warehouse management | Query enhancement for the co-product and by-product put away work template | Mandatory |
 | Warehouse management | [Round quantities down to nearest sales unit on release to warehouse](../supply-chain-dev/whats-new-scm-10-0-19.md) | Mandatory |
 | Warehouse management | [Saved view for the load planning workbench](saved-views-scm.md) | Mandatory |
@@ -189,10 +189,10 @@ The table also lists features that were previously in public preview but have ch
 | Warehouse management | [Slot mixed units](../supply-chain-dev/whats-new-scm-10-0-21.md) | Mandatory |
 | Warehouse management | [Use faster API for containers closing/reopening on packing station](../supply-chain-dev/whats-new-scm-10-0-21.md) | On by default |
 | Warehouse management | [Validate templates selected for replenishment jobs](../supply-chain-dev/whats-new-scm-10-0-20.md) | On by default |
-| Warehouse management | [Warehouse app promoted fields](../warehousing/warehouse-app-promoted-fields.md) | Mandatory |
-| Warehouse management | [Warehouse app step instructions](../warehousing/mobile-app-titles-instructions.md) | Mandatory |
+| Warehouse management | [Warehouse app promoted fields](../supply-chain-management-mobile-app/promoted-fields.md) | Mandatory |
+| Warehouse management | [Warehouse app step instructions](../supply-chain-management-mobile-app/mobile-app-titles-instructions.md) | Mandatory |
 | Warehouse management | [Warehouse location status](../warehousing/warehouse-location-status.md) | Mandatory |
-| Warehouse management | [Warehouse management app detours](../warehousing/warehouse-app-detours.md) | On by default |
+| Warehouse management | [Warehouse management app detours](../supply-chain-management-mobile-app/detours.md) | On by default |
 | Warehouse management | [Wave batch job details](../warehousing/wave-processing.md) | Mandatory |
 | Warehouse management | [Wave execution notifications](../warehousing/wave-execution-notifications.md) | Mandatory |
 

@@ -318,9 +318,9 @@ To manually print a container label, follow one of these steps:
 
 To help reduce the number of steps that workers must perform when they print container labels, consider these suggestions for customizing and fine-tuning this scenario:
 
-- Set up the mobile device menu item to [query data by using Warehouse Management mobile app detours](warehouse-app-data-inquiry.md). By using this method, the menu item can look up a container ID instead of prompting the worker to enter it manually.
+- Set up the mobile device menu item to [query data by using Warehouse Management mobile app detours](../supply-chain-management-mobile-app/data-inquiry.md). By using this method, the menu item can look up a container ID instead of prompting the worker to enter it manually.
 - When a worker selects the **Print container label** mobile device menu item on the **Outbound** menu, the app automatically submits the current **User ID** and **Warehouse** values. If workers want to specify a **Location** value, they can do so in the app.
-- If you want the **Location** value to be assigned automatically when a worker selects **Print container label** from the **Pack inventory into containers** menu item, set up a [detour]( warehouse-app-detours.md).
+- If you want the **Location** value to be assigned automatically when a worker selects **Print container label** from the **Pack inventory into containers** menu item, set up a [detour]( ../supply-chain-management-mobile-app/detours.md).
 
 ## Related information
 

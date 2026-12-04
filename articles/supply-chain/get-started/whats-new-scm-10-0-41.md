@@ -164,7 +164,7 @@ The following table lists features that were removed from Feature management in 
 | Transportation management | *Small Parcel Shipping* | [Small parcel shipping](../warehousing/small-parcel-shipping.md) |
 | Transportation management | *Options for updating the mode of delivery for sales order lines when creating loads* | &nbsp; |
 | Warehouse management | *Physical product dimensions per product variant* | &nbsp; |
-| Warehouse management | *Auto-submit detour steps for the Warehouse Management mobile app* | [Configure detours for steps in mobile device menu items](../warehousing/warehouse-app-detours.md)<br><br>[Example scenario – Pack containers with the Warehouse Management mobile app](../warehousing/warehouse-app-pack-containers-scenario.md) |
+| Warehouse management | *Auto-submit detour steps for the Warehouse Management mobile app* | [Configure detours for steps in mobile device menu items](../supply-chain-management-mobile-app/detours.md)<br><br>[Example scenario – Pack containers with the Warehouse Management mobile app](../warehousing/warehouse-app-pack-containers-scenario.md) |
 | Warehouse management | *Parent license plates cannot be target license plates.* | &nbsp; |
 | Warehouse management | *Pack containers using the Warehouse Management mobile app* | [Packing containers with the Warehouse Management mobile app](../warehousing/warehouse-app-packing-containers.md)<br><br>[Example scenario – Pack containers with the Warehouse Management mobile app](../warehousing/warehouse-app-pack-containers-scenario.md)<br><br>[Container label layouts and printing](../warehousing/print-container-labels.md) |
 

@@ -13288,7 +13288,7 @@
     {
       "source_path": "talent/localizations/noam-usa-generate-payroll-reports.md",
       "redirect_url": "/dynamics365/fin-and-ops/hr/localizations/noam-usa-enter-beginning-balances",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "talent/localizations/noam-usa-issue-worker-payments.md",
@@ -13448,7 +13448,7 @@
     {
       "source_path": "hr/localizations/noam-usa-generate-payroll-reports.md",
       "redirect_url": "/dynamics365/core/hr/localizations/noam-usa-enter-beginning-balances",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "hr/localizations/noam-usa-issue-worker-payments.md",
@@ -13668,122 +13668,122 @@
     {
       "source_path": "dev-itpro/data-entities/data-entities-public-sector.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-retail.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-sales-marketing-pre-sales.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-accounts-receivable.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-beginning-balances.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-budget-plan.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-expense-management.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-global-address-book.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-human-resources.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-production-control.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-project-accounting.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-inventory-management.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-master-plan.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-sales-marketing.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-system-administration.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-workflow.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-accounts-payable-taxes.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-bank.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-budgeting.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-costing.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-fixed-assets.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-general-ledger.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-procurement-sourcing.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "dev-itpro/data-entities/data-entities-product-information-management.md",
       "redirect_url": "/dynamics365/ dev-itpro/data-entities/data-entities-report",
-      "redirect_document_id": "true"
+      "redirect_document_id": "false"
     },
     {
       "source_path": "articles/supply-chain/warehousing/tasks/define-partial-location-cycle-counting-process-microsoft-dynamics-365-finance-operations-enterprise-edition-july-2017-update.md",
@@ -27276,7 +27276,7 @@
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/warehousing/invalid-license-plate.md",
-      "redirect_url": "/dynamics365/supply-chain/warehousing/configure-mobile-devices-warehouse#resolve-an-invalid-license-plate-scan"
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-menu-items#resolve-an-invalid-license-plate-scan"
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/warehousing/inventory-owner-not-allowed.md",
@@ -27331,11 +27331,11 @@
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/warehousing/mixed-license-plate-receiving.md",
-      "redirect_url": "/dynamics365/supply-chain/warehousing/mixed-license-plate-receiving#where-it-applies"
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mixed-license-plate-receiving#where-it-applies"
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/warehousing/mobile-app-emulator-administrator.md",
-      "redirect_url": "/dynamics365/supply-chain/warehousing/configure-mobile-devices-warehouse#test-mobile-device-menu-items"
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-menu-items#test-mobile-device-menu-items"
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/warehousing/move-basic-to-advanced-warehousing.md",
@@ -27362,11 +27362,11 @@
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/warehousing/partial-picking-warehouse-app.md",
-      "redirect_url": "/dynamics365/supply-chain/warehousing/configure-mobile-devices-warehouse#menu-options"
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-menu-items#menu-options"
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/warehousing/partial-quantity-inventory-status.md",
-      "redirect_url": "/dynamics365/supply-chain/warehousing/configure-mobile-devices-warehouse#change-inventory-status-for-part-of-a-batch"
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-menu-items#change-inventory-status-for-part-of-a-batch"
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/warehousing/physical-remaining-q.md",
@@ -27424,7 +27424,7 @@
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/warehousing/quantity-invalid-split-pick.md",
-      "redirect_url": "/dynamics365/supply-chain/warehousing/configure-mobile-devices-warehouse#menu-options"
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-menu-items#menu-options"
     },
     {
       "source_path": "articles/supply-chain/troubleshooting/warehousing/released-qty-cannot-be-negative.md",
@@ -28543,7 +28543,7 @@
     },
     {
       "source_path": "articles/supply-chain/warehousing/warehouse-app-install-certificate.md",
-      "redirect_url": "/dynamics365/supply-chain/warehousing/warehouse-app-migrating-from-v3-v4",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/migrating-from-v3-v4",
       "redirect_document_id": false
     },
     {
@@ -28583,12 +28583,12 @@
     },
     {
       "source_path": "articles/supply-chain/warehousing/warehouse-app-authenticate-service-based.md",
-      "redirect_url": "/dynamics365/supply-chain/warehousing/warehouse-app-user-based-auth-faq",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/user-based-auth-faq",
       "redirect_document_id": false
     },
     {
       "source_path": "articles/supply-chain/warehousing/warehouse-app-intune.md",
-      "redirect_url": "/dynamics365/supply-chain/warehousing/warehouse-app-user-based-auth-faq",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/user-based-auth-faq",
       "redirect_document_id": false
     },
     {
@@ -28598,7 +28598,7 @@
     },
     {
       "source_path": "articles/supply-chain/warehousing/whats-new-wma.md",
-      "redirect_url": "/dynamics365/supply-chain/warehousing/warehouse-app-whats-new",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/whats-new",
       "redirect_document_id": false
     },
     {
@@ -28638,7 +28638,7 @@
     },
     {
       "source_path": "articles/supply-chain/warehousing/warehouse-app-support-info-v3.md",
-      "redirect_url": "/dynamics365/supply-chain/warehousing/warehouse-app-support-info",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/support-info",
       "redirect_document_id": false
     },
     {
@@ -28798,13 +28798,13 @@
     },
     {
       "source_path": "articles/supply-chain/warehousing/tasks/set-up-mobile-device-menu.md",
-      "redirect_url": "/dynamics365/supply-chain/warehousing/tasks/set-up-mobile-device-menu-item-purchase-order-putaway",
-      "redirect_document_id": true
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/set-up-mobile-device-menu-item-purchase-order-putaway",
+            "redirect_document_id": false
     },
     {
       "source_path": "articles/supply-chain/warehousing/warehouse-app-user-settings-themes.md",
-      "redirect_url": "/dynamics365/supply-chain/warehousing/warehouse-app-user-settings",
-      "redirect_document_id": true
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/user-settings",
+            "redirect_document_id": false
     },
     {
       "source_path": "articles/commerce/product-recommendations.md",
@@ -28860,6 +28860,286 @@
       "source_path": "articles/commerce/faq-recommendations.md",
       "redirect_url": "/dynamics365/commerce/create-editorial-recommendation-lists",
       "redirect_document_id": false
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-whats-new.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/whats-new",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-control-updates.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/control-updates",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-support-info.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/support-info",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-migrating-from-v3-v4.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/migrating-from-v3-v4",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/install-configure-warehouse-management-app.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/install-configure-mobile-app",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-connection-settings.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/connection-settings",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-client-settings.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/client-settings",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-authenticate-user-based.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/authenticate-user-based",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-user-based-auth-faq.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/user-based-auth-faq",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-custom-app-registration.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/custom-app-registration",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-conditional-access-enable.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/conditional-access-enable",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-qr-code.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/qr-code",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-intune-user-based.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/intune-user-based",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-authenticate-qr-code.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/authenticate-qr-code",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/mobile-device-work-users.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-work-users",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/mobile-barcode-support.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-barcode-support",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/scan-bar-codes-using-a-camera.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/scan-bar-codes-using-a-camera",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-adv-scanner-config.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/adv-scanner-config",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/configure-app-field-names-priorities-warehouse.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/configure-field-names-priorities",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/configure-mobile-devices-warehouse.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-menu-items",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/license-plate-build.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/license-plate-build",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/mobile-device-movement-menu.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-movement-menu",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/mobile-device-move-by-template-menu.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-move-by-template-menu",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/tasks/set-up-mobile-device-menu-item-purchase-order-putaway.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/set-up-mobile-device-menu-item-purchase-order-putaway",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/tasks/set-up-mobile-device-menu-item-register-received-items.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/set-up-mobile-device-menu-item-register-received-items",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/pick-line-overview.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/pick-line-overview",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/tasks/create-mobile-device-license-plate-consolidation.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/create-mobile-device-license-plate-consolidation",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/mobile-device-complete-mixed-lp-menu.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-complete-mixed-lp-menu",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/display-older-batches-within-warehouses.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/display-older-batches-within-warehouses",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/pick-oldest-batch.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/pick-oldest-batch",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehousing-mobile-device-app-license-plate-receiving.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/license-plate-receiving",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/mixed-license-plate-receiving.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mixed-license-plate-receiving",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/mobile-app-titles-instructions.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-app-titles-instructions",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-promoted-fields.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/promoted-fields",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-item-inquiry.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/item-inquiry",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-detours.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/detours",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-data-inquiry.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/data-inquiry",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-media-capture.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/media-capture",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-company-logo.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/company-logo",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/mobile-device-parameters.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-parameters",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/mobile-device-workspace.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-workspace",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/mobile-device-user-settings.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-user-settings",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-events.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/events",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/work-user-sessions.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/work-user-sessions",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-hardware-integration.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/hardware-integration",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/supply-chain-dev/process-guide-framework.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/process-guide-framework",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/step-icons-titles.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/step-icons-titles",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-user-settings.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/user-settings",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-autosubmit-behavior.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/autosubmit-behavior",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-calculator.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/calculator",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-haptic-feedback.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/haptic-feedback",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-accessibility.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/accessibility",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-management-mobile-app-insights.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-app-insights",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-log-view.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/log-view",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-network-diagnostics.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/network-diagnostics",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "articles/supply-chain/warehousing/warehouse-app-whats-new-archive.md",
+      "redirect_url": "/dynamics365/supply-chain/supply-chain-management-mobile-app/whats-new-archive",
+      "redirect_document_id": true
     }
   ]
 }

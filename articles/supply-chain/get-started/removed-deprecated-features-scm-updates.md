@@ -130,7 +130,7 @@ Use this list to help you consider these removals and deprecations for your own 
 
 | &nbsp;  | &nbsp;  |
 |---|---|
-| **Reason for deprecation or removal** | The [process guide framework](../supply-chain-dev/process-guide-framework.md) offers enhanced extensibility support and allows for easier changes in the feature behavior. The framework is now required for all mobile device menu items that use the *Adjustment out* work creation process. |
+| **Reason for deprecation or removal** | The [process guide framework](../supply-chain-management-mobile-app/process-guide-framework.md) offers enhanced extensibility support and allows for easier changes in the feature behavior. The framework is now required for all mobile device menu items that use the *Adjustment out* work creation process. |
 | **Replaced by another feature?**  | No. The process guide framework is required for all mobile device menu items that use the *Adjustment out* work creation process. The ability to turn off this option is being removed from the product. |
 | **Product areas affected** | Supply Chain Management – Warehouse management |
 | **Deployment option** | Cloud and on-premises |
@@ -140,11 +140,11 @@ Use this list to help you consider these removals and deprecations for your own 
 
 | &nbsp;  | &nbsp;  |
 |---|---|
-| **Reason for deprecation or removal** | The [process guide framework](../supply-chain-dev/process-guide-framework.md) offers enhanced extensibility support and allows for easier changes in the feature behavior. The framework is now required for all mobile device menu items that use the *Spot cycle counting* work creation process. |
+| **Reason for deprecation or removal** | The [process guide framework](../supply-chain-management-mobile-app/process-guide-framework.md) offers enhanced extensibility support and allows for easier changes in the feature behavior. The framework is now required for all mobile device menu items that use the *Spot cycle counting* work creation process. |
 | **Replaced by another feature?**  | No. The process guide framework is required for all mobile device menu items that use the *Spot cycle counting* work creation process. The ability to turn off this option is being removed from the product. |
 | **Product areas affected** | Supply Chain Management – Warehouse management |
 | **Deployment option** | Cloud and on-premises |
-| **Status** | The **Use process guide** setting for mobile device menu items that use the *Spot cycle counting* work creation process is enabled by default in Supply Chain Management version 10.0.45, and it's mandatory in version 10.0.47. Approximately one year after the release of version 10.0.47, the non-process guide implementation is no longer supported and might eventually be removed from the product. Learn more in [Create and configure mobile device menu items](../warehousing/configure-mobile-devices-warehouse.md). |
+| **Status** | The **Use process guide** setting for mobile device menu items that use the *Spot cycle counting* work creation process is enabled by default in Supply Chain Management version 10.0.45, and it's mandatory in version 10.0.47. Approximately one year after the release of version 10.0.47, the non-process guide implementation is no longer supported and might eventually be removed from the product. Learn more in [Create and configure mobile device menu items](../supply-chain-management-mobile-app/mobile-device-menu-items.md). |
 
 ## Features removed or deprecated in the Supply Chain Management 10.0.42 release
 
@@ -234,7 +234,7 @@ Use this list to help you consider these removals and deprecations for your own 
 | **Replaced by another feature?**   | Yes. Service-based authentication is being replaced by user-based authentication (device code flow), which is more secure. |
 | **Product areas affected** | Supply Chain Management – Warehouse management |
 | **Deployment option** | Cloud and on-premises |
-| **Status** | <p>Removed. As of July 15, 2024, Microsoft discontinued support for using service-based authentication methods (certificate and shared secret) to connect the Warehouse Management mobile app to Supply Chain Management. Service-based authentication has been replaced by user-based authentication (device code flow). Administrators must update all devices to use user-based authentication before July 15, 2024. For more information about device code flow, see [User-based authentication FAQ](../warehousing/warehouse-app-user-based-auth-faq.md) and [User-based authentication](../warehousing/warehouse-app-authenticate-user-based.md).</p><p>Mass deployment with Microsoft Intune isn't yet supported for user-based authentication, but we expect to add support for it soon. For more information and the latest news about mass deploying to mobile devices for user-based authentication, see [Mass deploy the mobile app with user-based authentication](../warehousing/warehouse-app-intune-user-based.md).</p> |
+| **Status** | <p>Removed. As of July 15, 2024, Microsoft discontinued support for using service-based authentication methods (certificate and shared secret) to connect the Warehouse Management mobile app to Supply Chain Management. Service-based authentication has been replaced by user-based authentication (device code flow). Administrators must update all devices to use user-based authentication before July 15, 2024. For more information about device code flow, see [User-based authentication FAQ](../supply-chain-management-mobile-app/user-based-auth-faq.md) and [User-based authentication](../supply-chain-management-mobile-app/authenticate-user-based.md).</p><p>Mass deployment with Microsoft Intune isn't yet supported for user-based authentication, but we expect to add support for it soon. For more information and the latest news about mass deploying to mobile devices for user-based authentication, see [Mass deploy the mobile app with user-based authentication](../supply-chain-management-mobile-app/intune-user-based.md).</p> |
 
 ## Features removed or deprecated in the Supply Chain Management 10.0.35 release
 
@@ -278,7 +278,7 @@ Use this list to help you consider these removals and deprecations for your own 
 
 | &nbsp;  | &nbsp; |
 |------------|--------------------|
-| **Reason for deprecation or removal** | Effective April 2021, *Supply Chain Management – Warehousing* (the warehouse app) is deprecated and won't be supported after April 2022. It's now replaced by the *Warehouse Management mobile app*, which was released with version 10.0.17 of Supply Chain Management. The new app is a complete replacement but uses same underlying framework, which makes migration easy.<br><br>For more information about the new Warehouse Management mobile app, see [Warehouse Management mobile application](/dynamics365-release-plan/2021wave1/finance-operations/dynamics365-supply-chain-management/warehouse-management-mobile-application) and [Install the Warehouse Management mobile app](../warehousing/install-configure-warehouse-management-app.md). |
+| **Reason for deprecation or removal** | Effective April 2021, *Supply Chain Management – Warehousing* (the warehouse app) is deprecated and won't be supported after April 2022. It's now replaced by the *Warehouse Management mobile app*, which was released with version 10.0.17 of Supply Chain Management. The new app is a complete replacement but uses same underlying framework, which makes migration easy.<br><br>For more information about the new Warehouse Management mobile app, see [Warehouse Management mobile application](/dynamics365-release-plan/2021wave1/finance-operations/dynamics365-supply-chain-management/warehouse-management-mobile-application) and [Install the Warehouse Management mobile app](../supply-chain-management-mobile-app/install-configure-mobile-app.md). |
 | **Replaced by another feature?**   | Yes, replaced by the new Warehouse Management mobile app. |
 | **Product areas affected**         | Supply Chain Management – warehouse app |
 | **Deployment option**              | Cloud and on-premises |

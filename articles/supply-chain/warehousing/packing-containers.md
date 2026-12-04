@@ -257,7 +257,7 @@ Follow these steps to set up a *worker/person* record for the packing process.
     - **Packing profile ID** – Select a packing profile ID that defines the packing policy and container settings that should be used. If the selected packing profile ID is associated with a container packing policy, you can't change the setting of the **Container packing policy** field on this page.
 
 1. On the **Default packing station** FastTab, select the default site, warehouse, and location that apply to the worker.
-1. If the worker uses the Warehouse Management mobile app to manage and register their container packing work, on the **Users** FastTab, set up one or more accounts that the worker can use to sign in to the app. Learn more in [Mobile device user accounts](mobile-device-work-users.md).
+1. If the worker uses the Warehouse Management mobile app to manage and register their container packing work, on the **Users** FastTab, set up one or more accounts that the worker can use to sign in to the app. Learn more in [Mobile device user accounts](../supply-chain-management-mobile-app/mobile-device-work-users.md).
 
 ## <a name="scenario"></a>Example scenario
 

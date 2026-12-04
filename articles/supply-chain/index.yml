@@ -202,13 +202,13 @@ additionalContent:
         text: Cycle counting
     - title: Warehouse Management mobile app
       links: 
-      - url: /dynamics365/supply-chain/warehousing/install-configure-warehouse-management-app
+      - url: /dynamics365/supply-chain/supply-chain-management-mobile-app/install-configure-mobile-app
         text: Install the mobile app
-      - url: /dynamics365/supply-chain/warehousing/configure-mobile-devices-warehouse
+      - url: /dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-menu-items
         text: Create and configure mobile device menu items
-      - url: /dynamics365/supply-chain/warehousing/mobile-device-work-users
+      - url: /dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-work-users
         text: Mobile device user accounts
-      - url: /dynamics365/supply-chain/warehousing/mobile-device-user-settings
+      - url: /dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-user-settings
         text: Mobile device user settings
     - title: Inventory management  
       links: 

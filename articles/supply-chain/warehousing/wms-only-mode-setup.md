@@ -94,7 +94,7 @@ If the order numbers that the external system provides don't match the order num
 
 ## Set up mobile device menu items
 
-To enable warehouse workers to use the Warehouse Management mobile app to register inbound shipment transactions, set up one or more mobile device menu items that use one of the following [processes](configure-mobile-devices-warehouse.md#configure-menu-items-to-create-work-for-another-worker-or-process). Each of these processes requires an inbound load.
+To enable warehouse workers to use the Warehouse Management mobile app to register inbound shipment transactions, set up one or more mobile device menu items that use one of the following [processes](../supply-chain-management-mobile-app/mobile-device-menu-items.md#configure-menu-items-to-create-work-for-another-worker-or-process). Each of these processes requires an inbound load.
 
 - *License plate receiving (and put away)*
 - *Load item receiving (and put away)*
@@ -104,7 +104,7 @@ To enable warehouse workers to use the Warehouse Management mobile app to regist
 - *Inbound shipment order line receiving (and put away)*
 - *Inbound shipment order item receiving (and put away)*
 
-For more information, see [Create and configure mobile device menu items](configure-mobile-devices-warehouse.md).
+For more information, see [Create and configure mobile device menu items](../supply-chain-management-mobile-app/mobile-device-menu-items.md).
 
 ## Set up master data and business events
 

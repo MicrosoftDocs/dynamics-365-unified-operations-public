@@ -138,7 +138,7 @@ The table also lists features that were previously in public preview but have ch
 | Warehouse management | Evaluate work header breaks before work header maximums during work creation | On by default |
 | Warehouse management | Include Confirmed ship and Confirmed receipt dates into date filters on Load planning workbench | On by default |
 | Warehouse management | [Item consolidation location utilization](../warehousing/item-consolidation-location-utilization.md) | Mandatory |
-| Warehouse management | [License plate receiving enhancements](../warehousing/warehousing-mobile-device-app-license-plate-receiving.md) | On by default |
+| Warehouse management | [License plate receiving enhancements](../supply-chain-management-mobile-app/license-plate-receiving.md) | On by default |
 | Warehouse management | License plate receiving history | Mandatory |
 | Warehouse management | License plate validation on source document lines | On by default |
 | Warehouse management | Line reservation enhancements for the batch number reservation form feature | On by default |
@@ -167,7 +167,7 @@ The table also lists features that were previously in public preview but have ch
 | Warehouse management | System directed work sequencing | Mandatory |
 | Warehouse management | [Use faster API for containers closing/reopening on packing station](../supply-chain-dev/whats-new-scm-10-0-21.md) | Mandatory |
 | Warehouse management | [Validate templates selected for replenishment jobs](../supply-chain-dev/whats-new-scm-10-0-20.md) | Mandatory |
-| Warehouse management | [Warehouse management app data inquiry flow](../warehousing/warehouse-app-data-inquiry.md) | Mandatory |
+| Warehouse management | [Warehouse management app data inquiry flow](../supply-chain-management-mobile-app/data-inquiry.md) | Mandatory |
 | Warehouse management | [Warehouse management application - blank GTD](whats-new-scm-10-0-26.md) | Mandatory |
 | Warehouse management | [Warehouse release rule](../warehousing/release-to-warehouse-rule.md) | Mandatory |
 | Warehouse management | [Wave Load building feature](../warehousing/advanced-load-building-during-wave.md) | Mandatory |

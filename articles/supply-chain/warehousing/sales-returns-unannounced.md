@@ -385,7 +385,7 @@ Follow these steps to receive products to a mixed license plate in a warehouse w
 
 ### <a name="complete-mixed-license-plate-receiving"></a> Complete mixed license plate receiving
 
-The returned products are now on a mixed license plate for further processing. (Learn more in [Mixed license plate receiving](mixed-license-plate-receiving.md).) Follow these steps to finish receiving the returned items.
+The returned products are now on a mixed license plate for further processing. (Learn more in [Mixed license plate receiving](../supply-chain-management-mobile-app/mixed-license-plate-receiving.md).) Follow these steps to finish receiving the returned items.
 
 1. Go to **Warehouse Management** > **Inquiries and reports** > **Mixed license plate receiving**.
 1. In the **License plate** grid, find the mixed license plate that you processed by using the mobile app.
@@ -394,7 +394,7 @@ The returned products are now on a mixed license plate for further processing. (
 After you complete mixed license plate receiving, Supply Chain Management automatically creates an RMA order that's prepared for further downstream processing, as described in [Sales returns](../sales-marketing/sales-returns.md).
 
 > [!TIP]
-> You can set up your mobile device menu item for processing returns to include a step that lets workers complete mixed license plate receiving directly from the mobile device while receiving the return. Then you don't need to [complete this step](mixed-license-plate-receiving.md) later in the Supply Chain Management web client. To do so, create a [detour](warehouse-app-detours.md) item with the **Activity code** *Complete mixed license plate*. Learn more in [Set up a mobile device menu item for completing mixed license plates](mobile-device-complete-mixed-lp-menu.md).
+> You can set up your mobile device menu item for processing returns to include a step that lets workers complete mixed license plate receiving directly from the mobile device while receiving the return. Then you don't need to [complete this step](../supply-chain-management-mobile-app/mixed-license-plate-receiving.md) later in the Supply Chain Management web client. To do so, create a [detour](../supply-chain-management-mobile-app/detours.md) item with the **Activity code** *Complete mixed license plate*. Learn more in [Set up a mobile device menu item for completing mixed license plates](../supply-chain-management-mobile-app/mobile-device-complete-mixed-lp-menu.md).
 
 ## Example scenario 2: Customer return with a return details policy
 
@@ -483,7 +483,7 @@ Follow these steps to receive returned items into the warehouse.
 
 ### Complete mixed license plate receiving
 
-The returned products are now on a mixed license plate for further processing. (Learn more in [Mixed license plate receiving](mixed-license-plate-receiving.md).) Follow these steps to finish receiving the returned items.
+The returned products are now on a mixed license plate for further processing. (Learn more in [Mixed license plate receiving](../supply-chain-management-mobile-app/mixed-license-plate-receiving.md).) Follow these steps to finish receiving the returned items.
 
 1. Go to **Warehouse Management** > **Inquiries and reports** > **Mixed license plate receiving**.
 1. In the **License plate** grid, find the mixed license plate that you processed by using the mobile app.
@@ -492,7 +492,7 @@ The returned products are now on a mixed license plate for further processing. (
 After you complete mixed license plate receiving, Supply Chain Management automatically creates an RMA order that's prepared for further downstream processing, as described in [Sales returns](../sales-marketing/sales-returns.md).
 
 > [!TIP]
-> You can set up your mobile device menu item for processing returns to include a step that lets workers complete mixed license plate receiving directly from the mobile device while receiving the return. Then you don't need to [complete this step](mixed-license-plate-receiving.md) later in the Supply Chain Management web client. To do so, create a [detour](warehouse-app-detours.md) item with the **Activity code** *Complete mixed license plate*. Learn more in [Set up a mobile device menu item for completing mixed license plates](mobile-device-complete-mixed-lp-menu.md).
+> You can set up your mobile device menu item for processing returns to include a step that lets workers complete mixed license plate receiving directly from the mobile device while receiving the return. Then you don't need to [complete this step](../supply-chain-management-mobile-app/mixed-license-plate-receiving.md) later in the Supply Chain Management web client. To do so, create a [detour](../supply-chain-management-mobile-app/detours.md) item with the **Activity code** *Complete mixed license plate*. Learn more in [Set up a mobile device menu item for completing mixed license plates](../supply-chain-management-mobile-app/mobile-device-complete-mixed-lp-menu.md).
 
 ## Example scenario 3: Nonpacking scenarios for return details
 

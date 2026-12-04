@@ -57,14 +57,14 @@ Not every combination of settings is valid. Supply Chain Management validates th
 
 Creating a disposition code doesn't make it appear on a mobile device. Workers are prompted to enter a code only when the mobile device menu item that they use is configured to ask for one.
 
-To enable the prompt, go to **Warehouse management** > **Setup** > **Mobile device** > **Mobile device menu items**, select the relevant menu item, and set the **Display disposition code** option to *Yes*. Learn more in [Create and configure mobile device menu items](../configure-mobile-devices-warehouse.md).
+To enable the prompt, go to **Warehouse management** > **Setup** > **Mobile device** > **Mobile device menu items**, select the relevant menu item, and set the **Display disposition code** option to *Yes*. Learn more in [Create and configure mobile device menu items](../../supply-chain-management-mobile-app/mobile-device-menu-items.md).
 
 For sales order returns, if the prompt isn't shown during receiving, a Supply Chain Management user must enter a disposition code when they complete the mixed license plate.
 
 ## Related information
 
 - [Receive unannounced sales returns](../sales-returns-unannounced.md)
-- [Create and configure mobile device menu items](../configure-mobile-devices-warehouse.md)
+- [Create and configure mobile device menu items](../../supply-chain-management-mobile-app/mobile-device-menu-items.md)
 - [Control warehouse work by using work templates and location directives](../control-warehouse-location-directives.md)
 - [Return reason codes and disposition codes](../../sales-marketing/disposition-and-return-reason-codes.md)
 - [Set up return disposition codes](../../sales-marketing/set-up-disposition-codes.md)

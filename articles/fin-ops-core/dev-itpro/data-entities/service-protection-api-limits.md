@@ -155,7 +155,7 @@ This error doesn't necessarily indicate that any single user or integration is c
 The service protection API limits don't apply to all Microsoft services. The following services are currently exempt from them:
 
 - [Document Routing Agent (DRA)](../analytics/install-document-routing-agent.md)
-- [Warehouse Management mobile app (WHSMobile)](../../../supply-chain/warehousing/configure-app-field-names-priorities-warehouse.md)
+- [Warehouse Management mobile app (WHSMobile)](../../../supply-chain/supply-chain-management-mobile-app/configure-field-names-priorities.md)
 - [Retail Server API](../../../commerce/dev-itpro/consume-retail-server-api.md)
 - [Office Integration](../office-integration/office-integration.md)
 - [Data Import/Export Framework (DIXF)](../../fin-ops/data-entities/data-import-export-job.md)

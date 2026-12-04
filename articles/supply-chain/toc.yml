@@ -4356,134 +4356,6 @@ items:
             href: warehousing/work-split.md
           - name: Material handling equipment interface (MHAX)
             href: warehousing/mhax.md
-      - name: The Warehouse Management mobile app
-        items:
-        - name: App news, versions, and release schedule
-          items:
-          - name: What's new or changed in the Warehouse Management mobile app
-            href: warehousing/warehouse-app-whats-new.md
-          - name: Warehouse Management mobile app release schedule
-            href: warehousing/warehouse-app-control-updates.md
-          - name: Support policy for the Warehouse Management mobile app
-            href: warehousing/warehouse-app-support-info.md
-          - name: Migrate the Warehouse Management mobile app from V3 to V4
-            href: warehousing/warehouse-app-migrating-from-v3-v4.md
-        - name: Install, set up, and connect mobile devices
-          items:
-          - name: Install the Warehouse Management mobile app
-            href: warehousing/install-configure-warehouse-management-app.md
-          - name: Connection settings reference
-            href: warehousing/warehouse-app-connection-settings.md
-          - name: Client settings reference
-            href: warehousing/warehouse-app-client-settings.md
-          - name: User-based authentication
-            href: warehousing/warehouse-app-authenticate-user-based.md
-          - name: User-based authentication FAQ
-            href: warehousing/warehouse-app-user-based-auth-faq.md
-          - name: Create a custom application registration
-            href: warehousing/warehouse-app-custom-app-registration.md
-          - name: Brokered authentication and Conditional Access
-            href: warehousing/warehouse-app-conditional-access-enable.md
-          - name: Import connection settings from a QR code
-            href: warehousing/warehouse-app-qr-code.md
-          - name: Mass deploy the mobile app with user-based authentication
-            href: warehousing/warehouse-app-intune-user-based.md
-          - name: QR code and PIN sign-in
-            href: warehousing/warehouse-app-authenticate-qr-code.md
-          - name: Mobile device user accounts
-            href: warehousing/mobile-device-work-users.md
-          - name: Set up bar code scanning
-            items:
-            - name: Mobile bar code support
-              href: warehousing/mobile-barcode-support.md
-            - name: Scan bar codes using a camera in the Warehouse Management mobile app
-              href: warehousing/scan-bar-codes-using-a-camera.md
-            - name: Advanced barcode scanner configuration
-              href: warehousing/warehouse-app-adv-scanner-config.md
-        - name: Set up fields and menus for mobile devices
-          items:
-          - name: Configure fields for the Warehouse Management mobile app
-            href: warehousing/configure-app-field-names-priorities-warehouse.md
-          - name: Create and configure mobile device menu items
-            href: warehousing/configure-mobile-devices-warehouse.md
-          - name: Examples of mobile device menu item configurations
-            items:
-            - name: Set up a mobile device menu item for license plate build in the warehouse
-              href: warehousing/license-plate-build.md
-            - name: Set up a mobile device menu item for moving items in the warehouse
-              href: warehousing/mobile-device-movement-menu.md
-            - name: Set up a mobile device menu item for moving items by template
-              href: warehousing/mobile-device-move-by-template-menu.md
-            - name: Set up a mobile device menu item for completing work in a purchase order
-              href: warehousing/tasks/set-up-mobile-device-menu-item-purchase-order-putaway.md
-            - name: Set up a mobile device menu item to register received items
-              href: warehousing/tasks/set-up-mobile-device-menu-item-register-received-items.md
-            - name: Set up a mobile device menu item to provide a pick line overview
-              href: warehousing/pick-line-overview.md
-            - name: Create a mobile device menu item for license plate consolidation
-              href: warehousing/tasks/create-mobile-device-license-plate-consolidation.md
-            - name: Set up a mobile device menu item for completing mixed license plates
-              href: warehousing/mobile-device-complete-mixed-lp-menu.md
-          - name: Configure Display older batches within warehouse on a mobile device
-            href: warehousing/display-older-batches-within-warehouses.md
-          - name: Pick oldest batch on a mobile device
-            href: warehousing/pick-oldest-batch.md
-          - name: License plate receiving via the Warehouse Management mobile app
-            href: warehousing/warehousing-mobile-device-app-license-plate-receiving.md
-          - name: Mixed license plate receiving on a mobile device
-            href: warehousing/mixed-license-plate-receiving.md
-          - name: Customize step titles and instructions for the Warehouse Management mobile app
-            href: warehousing/mobile-app-titles-instructions.md
-          - name: Configure promoted fields for steps in the mobile device
-            href: warehousing/warehouse-app-promoted-fields.md
-          - name: Query item data on a mobile device
-            href: warehousing/warehouse-app-item-inquiry.md
-          - name: Configure detours for steps in mobile device menu items
-            href: warehousing/warehouse-app-detours.md
-          - name: Query data using Warehouse Management mobile app detours
-            href: warehousing/warehouse-app-data-inquiry.md
-          - name: Capture photos and videos by using Warehouse Management mobile app detours (preview)
-            href: warehousing/warehouse-app-media-capture.md
-          - name: Customize the company logo shown in the Warehouse Management mobile app
-            href: warehousing/warehouse-app-company-logo.md
-        - name: Manage mobile devices and sessions from Supply Chain Management
-          items:
-          - name: Global mobile device parameters
-            href: warehousing/mobile-device-parameters.md
-          - name: Warehouse mobile devices workspace
-            href: warehousing/mobile-device-workspace.md
-          - name: Mobile device user settings
-            href: warehousing/mobile-device-user-settings.md
-          - name: Warehouse app event processing
-            href: warehousing/warehouse-app-events.md
-          - name: Inspect details of active Warehouse Management mobile app sessions
-            href: warehousing/work-user-sessions.md
-        - name: Extend and customize the Warehouse Management mobile app
-          items:
-          - name: Integrate hardware with the Warehouse Management mobile app
-            href: warehousing/warehouse-app-hardware-integration.md
-          - name: Process guide framework
-            href: supply-chain-dev/process-guide-framework.md
-          - name: Assign step icons and titles
-            href: warehousing/step-icons-titles.md
-        - name: Work with the Warehouse Management mobile app
-          items:
-          - name: Warehouse Management mobile app user settings
-            href: warehousing/warehouse-app-user-settings.md
-          - name: Data submission behavior in the Warehouse Management mobile app
-            href: warehousing/warehouse-app-autosubmit-behavior.md
-          - name: Warehouse Management mobile app calculator
-            href: warehousing/warehouse-app-calculator.md
-          - name: Haptic feedback through external wearable devices
-            href: warehousing/warehouse-app-haptic-feedback.md
-          - name: Warehouse Management mobile app accessibility features
-            href: warehousing/warehouse-app-accessibility.md
-          - name: Workload insights with Copilot
-            href: warehousing/warehouse-management-mobile-app-insights.md
-          - name: View the app log on a mobile device
-            href: warehousing/warehouse-app-log-view.md
-          - name: Check Wi-Fi connectivity and performance
-            href: warehousing/warehouse-app-network-diagnostics.md
       - name: Warehouse configuration
         items:
         - name: Warehouse configuration overview
@@ -4626,6 +4498,136 @@ items:
           href: warehousing/wms-only-mode-example.md
         - name: Warehouse management only mode frequently asked questions
           href: warehousing/wms-only-mode-faq.md
+    - name: The Warehouse Management mobile app
+      items:
+      - name: App news, versions, and release schedule
+        items:
+        - name: What's new or changed in the Warehouse Management mobile app
+          href: supply-chain-management-mobile-app/whats-new.md
+        - name: Warehouse Management mobile app renamed for version 5
+          href: supply-chain-management-mobile-app/app-renamed-version-5.md
+        - name: Warehouse Management mobile app release schedule
+          href: supply-chain-management-mobile-app/control-updates.md
+        - name: Support policy for the Warehouse Management mobile app
+          href: supply-chain-management-mobile-app/support-info.md
+        - name: Migrate the Warehouse Management mobile app from V3 to V4
+          href: supply-chain-management-mobile-app/migrating-from-v3-v4.md
+      - name: Install, set up, and connect mobile devices
+        items:
+        - name: Install the Warehouse Management mobile app
+          href: supply-chain-management-mobile-app/install-configure-mobile-app.md
+        - name: Connection settings reference
+          href: supply-chain-management-mobile-app/connection-settings.md
+        - name: Client settings reference
+          href: supply-chain-management-mobile-app/client-settings.md
+        - name: User-based authentication
+          href: supply-chain-management-mobile-app/authenticate-user-based.md
+        - name: User-based authentication FAQ
+          href: supply-chain-management-mobile-app/user-based-auth-faq.md
+        - name: Create a custom application registration
+          href: supply-chain-management-mobile-app/custom-app-registration.md
+        - name: Brokered authentication and Conditional Access
+          href: supply-chain-management-mobile-app/conditional-access-enable.md
+        - name: Import connection settings from a QR code
+          href: supply-chain-management-mobile-app/qr-code.md
+        - name: Mass deploy the mobile app with user-based authentication
+          href: supply-chain-management-mobile-app/intune-user-based.md
+        - name: QR code and PIN sign-in
+          href: supply-chain-management-mobile-app/authenticate-qr-code.md
+        - name: Mobile device user accounts
+          href: supply-chain-management-mobile-app/mobile-device-work-users.md
+        - name: Set up bar code scanning
+          items:
+          - name: Mobile bar code support
+            href: supply-chain-management-mobile-app/mobile-barcode-support.md
+          - name: Scan bar codes using a camera in the Warehouse Management mobile app
+            href: supply-chain-management-mobile-app/scan-bar-codes-using-a-camera.md
+          - name: Advanced barcode scanner configuration
+            href: supply-chain-management-mobile-app/adv-scanner-config.md
+      - name: Set up fields and menus for mobile devices
+        items:
+        - name: Configure fields for the Warehouse Management mobile app
+          href: supply-chain-management-mobile-app/configure-field-names-priorities.md
+        - name: Create and configure mobile device menu items
+          href: supply-chain-management-mobile-app/mobile-device-menu-items.md
+        - name: Examples of mobile device menu item configurations
+          items:
+          - name: Set up a mobile device menu item for license plate build in the warehouse
+            href: supply-chain-management-mobile-app/license-plate-build.md
+          - name: Set up a mobile device menu item for moving items in the warehouse
+            href: supply-chain-management-mobile-app/mobile-device-movement-menu.md
+          - name: Set up a mobile device menu item for moving items by template
+            href: supply-chain-management-mobile-app/mobile-device-move-by-template-menu.md
+          - name: Set up a mobile device menu item for completing work in a purchase order
+            href: supply-chain-management-mobile-app/set-up-mobile-device-menu-item-purchase-order-putaway.md
+          - name: Set up a mobile device menu item to register received items
+            href: supply-chain-management-mobile-app/set-up-mobile-device-menu-item-register-received-items.md
+          - name: Set up a mobile device menu item to provide a pick line overview
+            href: supply-chain-management-mobile-app/pick-line-overview.md
+          - name: Create a mobile device menu item for license plate consolidation
+            href: supply-chain-management-mobile-app/create-mobile-device-license-plate-consolidation.md
+          - name: Set up a mobile device menu item for completing mixed license plates
+            href: supply-chain-management-mobile-app/mobile-device-complete-mixed-lp-menu.md
+        - name: Configure Display older batches within warehouse on a mobile device
+          href: supply-chain-management-mobile-app/display-older-batches-within-warehouses.md
+        - name: Pick oldest batch on a mobile device
+          href: supply-chain-management-mobile-app/pick-oldest-batch.md
+        - name: License plate receiving via the Warehouse Management mobile app
+          href: supply-chain-management-mobile-app/license-plate-receiving.md
+        - name: Mixed license plate receiving on a mobile device
+          href: supply-chain-management-mobile-app/mixed-license-plate-receiving.md
+        - name: Customize step titles and instructions for the Warehouse Management mobile app
+          href: supply-chain-management-mobile-app/mobile-app-titles-instructions.md
+        - name: Configure promoted fields for steps in the mobile device
+          href: supply-chain-management-mobile-app/promoted-fields.md
+        - name: Query item data on a mobile device
+          href: supply-chain-management-mobile-app/item-inquiry.md
+        - name: Configure detours for steps in mobile device menu items
+          href: supply-chain-management-mobile-app/detours.md
+        - name: Query data using Warehouse Management mobile app detours
+          href: supply-chain-management-mobile-app/data-inquiry.md
+        - name: Capture photos and videos by using Warehouse Management mobile app detours (preview)
+          href: supply-chain-management-mobile-app/media-capture.md
+        - name: Customize the company logo shown in the Warehouse Management mobile app
+          href: supply-chain-management-mobile-app/company-logo.md
+      - name: Manage mobile devices and sessions from Supply Chain Management
+        items:
+        - name: Global mobile device parameters
+          href: supply-chain-management-mobile-app/mobile-device-parameters.md
+        - name: Warehouse mobile devices workspace
+          href: supply-chain-management-mobile-app/mobile-device-workspace.md
+        - name: Mobile device user settings
+          href: supply-chain-management-mobile-app/mobile-device-user-settings.md
+        - name: Warehouse app event processing
+          href: supply-chain-management-mobile-app/events.md
+        - name: Inspect details of active Warehouse Management mobile app sessions
+          href: supply-chain-management-mobile-app/work-user-sessions.md
+      - name: Extend and customize the Warehouse Management mobile app
+        items:
+        - name: Integrate hardware with the Warehouse Management mobile app
+          href: supply-chain-management-mobile-app/hardware-integration.md
+        - name: Process guide framework
+          href: supply-chain-management-mobile-app/process-guide-framework.md
+        - name: Assign step icons and titles
+          href: supply-chain-management-mobile-app/step-icons-titles.md
+      - name: Work with the Warehouse Management mobile app
+        items:
+        - name: Warehouse Management mobile app user settings
+          href: supply-chain-management-mobile-app/user-settings.md
+        - name: Data submission behavior in the Warehouse Management mobile app
+          href: supply-chain-management-mobile-app/autosubmit-behavior.md
+        - name: Warehouse Management mobile app calculator
+          href: supply-chain-management-mobile-app/calculator.md
+        - name: Haptic feedback through external wearable devices
+          href: supply-chain-management-mobile-app/haptic-feedback.md
+        - name: Warehouse Management mobile app accessibility features
+          href: supply-chain-management-mobile-app/accessibility.md
+        - name: Workload insights with Copilot
+          href: supply-chain-management-mobile-app/mobile-app-insights.md
+        - name: View the app log on a mobile device
+          href: supply-chain-management-mobile-app/log-view.md
+        - name: Check Wi-Fi connectivity and performance
+          href: supply-chain-management-mobile-app/network-diagnostics.md
     - name: Message processor
       items:
       - name: Monitor and control message processor messages

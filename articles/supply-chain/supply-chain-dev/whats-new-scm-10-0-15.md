@@ -39,7 +39,7 @@ The following features are included in this release. Follow the links to the [re
 
 - [New user experience for production floor execution](/dynamics365-release-plan/2020wave2/finance-operations/dynamics365-supply-chain-management/mes-terminal-enhancements-discrete-manufacturing)<br> - Learn more in [How workers use the production floor execution interface](../production-control/production-floor-execution-use.md).
 
-- [Process warehouse app events](/dynamics365-release-plan/2020wave2/finance-operations/dynamics365-supply-chain-management/process-warehouse-app-events)<br> - Learn more in [Warehouse app event processing](../warehousing/warehouse-app-events.md).
+- [Process warehouse app events](/dynamics365-release-plan/2020wave2/finance-operations/dynamics365-supply-chain-management/process-warehouse-app-events)<br> - Learn more in [Warehouse app event processing](../supply-chain-management-mobile-app/events.md).
 
 - [Saved views for the Released products page](/dynamics365-release-plan/2020wave2/finance-operations/dynamics365-supply-chain-management/saved-views-released-products-page)<br> - Learn more in [Saved views](../../fin-ops-core/dev-itpro/get-started/saved-views.md).
 

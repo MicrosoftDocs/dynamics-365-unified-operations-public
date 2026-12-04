@@ -32,7 +32,7 @@ To take advantage of all the supported packing processes in the Warehouse Manage
 - **Container deletion** - This menu item is used to delete a container.
 - **Print container label** - This menu item is used to manually print a container label.
 
-We recommend that you use the [detour]( warehouse-app-detours.md) functionality. This functionality makes Warehouse Management mobile app operations easier by embedding the *Container creation* and *Container closing* processes into the **Pack inventory into containers** menu item, especially when manual container creation and closing operations are used. We also recommend that you add several lookup options to the Warehouse Management mobile app by using [data inquiries](warehouse-app-data-inquiry.md) in combination with the [detour]( warehouse-app-detours.md) functionality. This approach is especially effective in situations where bar codes are unreadable or missing.
+We recommend that you use the [detour]( ../supply-chain-management-mobile-app/detours.md) functionality. This functionality makes Warehouse Management mobile app operations easier by embedding the *Container creation* and *Container closing* processes into the **Pack inventory into containers** menu item, especially when manual container creation and closing operations are used. We also recommend that you add several lookup options to the Warehouse Management mobile app by using [data inquiries](../supply-chain-management-mobile-app/data-inquiry.md) in combination with the [detour]( ../supply-chain-management-mobile-app/detours.md) functionality. This approach is especially effective in situations where bar codes are unreadable or missing.
 
 ### Pack inventory into containers
 
@@ -40,7 +40,7 @@ The *Pack inventory into containers* process is controlled by the [mobile device
 
 The process requires the following information (at a minimum):
 
-- **Packing location** – This value identifies the location where the container is created. You can assign a default value for each worker by going to **Warehouse management \> Setup \> Worker** and/or by setting up a [detour](warehouse-app-detours.md) to look up the value.
+- **Packing location** – This value identifies the location where the container is created. You can assign a default value for each worker by going to **Warehouse management \> Setup \> Worker** and/or by setting up a [detour](../supply-chain-management-mobile-app/detours.md) to look up the value.
 - **Shipment ID** or **License plate ID** – These values are used to validate which inventory items should be packed. The process depends on the mobile device menu item's **[Packing policy ID](warehouse-app-pack-containers-policies.md)** setting.
 
 ### Record and view container line packing details
@@ -71,8 +71,8 @@ To view the logs created when **Create container line packing details** is set t
 
 To create containers by using the Warehouse Management mobile app, workers must have the following information:
 
-- **Packing location** – This value identifies the location where the container is created. You can assign a default value for each worker by going to **Warehouse management \> Setup \> Worker** and/or by setting up a [detour](warehouse-app-detours.md) to look up the value. When the *Create container* function is called from a detour that has a location, you can pass the value.
-- **Shipment ID** – This value is used to validate which inventory items should be packed into the container. (You can assign a default value by setting up a [detour](warehouse-app-detours.md).)
+- **Packing location** – This value identifies the location where the container is created. You can assign a default value for each worker by going to **Warehouse management \> Setup \> Worker** and/or by setting up a [detour](../supply-chain-management-mobile-app/detours.md) to look up the value. When the *Create container* function is called from a detour that has a location, you can pass the value.
+- **Shipment ID** – This value is used to validate which inventory items should be packed into the container. (You can assign a default value by setting up a [detour](../supply-chain-management-mobile-app/detours.md).)
 - **Container type ID** – This value is used to identify the maximum physical volume and maximum weight capacity of the container.
 - **Container ID** – This value is a unique number that identifies the shipping container.
 
@@ -86,7 +86,7 @@ In Supply Chain Management version 10.0.45 and later, the system records the ID 
 
 ### Close containers
 
-Workers can trigger the *Container closing* process directly, by using a Warehouse Management mobile app menu. Alternatively, you can set up a [detour](warehouse-app-detours.md) to embed the process into the **Pack inventory into containers** menu item. During the *Container closing* process, the following values must be specified:
+Workers can trigger the *Container closing* process directly, by using a Warehouse Management mobile app menu. Alternatively, you can set up a [detour](../supply-chain-management-mobile-app/detours.md) to embed the process into the **Pack inventory into containers** menu item. During the *Container closing* process, the following values must be specified:
 
 - **Container ID** – The container that is being closed.
 - **Weight** – The weight of the container. The system assigns a default value, based on the item master weight definition.
@@ -117,19 +117,19 @@ The following table shows which processes are and aren't supported when the cont
 | Delete container | Yes | Containers can be deleted by using the **Container deletion** mobile device menu item. The container must be in the *Open* state, but it can have packed container lines. Those lines will also be deleted.  |
 | Change container packing policy | No | The default policy that is assigned to each worker on the **Worker** page (**Warehouse management \> Setup \> Worker**) is always used. |
 | Release shipment | No | |
-| Work details | (Yes) | You can make this information visible (read-only) by setting up a [data inquiry detour](warehouse-app-data-inquiry.md). |
-| Containers for shipment (Open/Closed) | (Yes) | You can make this information visible (read-only) by setting up a [data inquiry detour](warehouse-app-data-inquiry.md). |
-| Shipment details | (Yes) | You can make this information visible (read-only) by setting up a [data inquiry detour](warehouse-app-data-inquiry.md). |
-| Display dimensions | (No) | You can make this information visible (read-only) by setting up a [data inquiry detour](warehouse-app-data-inquiry.md). However, capture of dimensions isn't supported. |
+| Work details | (Yes) | You can make this information visible (read-only) by setting up a [data inquiry detour](../supply-chain-management-mobile-app/data-inquiry.md). |
+| Containers for shipment (Open/Closed) | (Yes) | You can make this information visible (read-only) by setting up a [data inquiry detour](../supply-chain-management-mobile-app/data-inquiry.md). |
+| Shipment details | (Yes) | You can make this information visible (read-only) by setting up a [data inquiry detour](../supply-chain-management-mobile-app/data-inquiry.md). |
+| Display dimensions | (No) | You can make this information visible (read-only) by setting up a [data inquiry detour](../supply-chain-management-mobile-app/data-inquiry.md). However, capture of dimensions isn't supported. |
 | Manifest containers | No | Only automatic manifesting setup is supported |
 | Unmanifest containers | No | |
 | Manifest container group | No | No weight capturing process is supported. |
 | Unmanifest container group | No | |
 | Manifest shipment | No | No weight capturing process is supported. |
 | Unmanifest shipment | No | |
-| Transport route rate details | (No) | You can make this information visible (read-only) by setting up a [data inquiry detour](warehouse-app-data-inquiry.md). |
-| Transport shipment accessorial charges | (No) | You can make this information visible (read-only) by setting up a [data inquiry detour](warehouse-app-data-inquiry.md). |
-| Transport status | (No) | You can make this information visible (read-only) by setting up a [data inquiry detour](warehouse-app-data-inquiry.md). |
+| Transport route rate details | (No) | You can make this information visible (read-only) by setting up a [data inquiry detour](../supply-chain-management-mobile-app/data-inquiry.md). |
+| Transport shipment accessorial charges | (No) | You can make this information visible (read-only) by setting up a [data inquiry detour](../supply-chain-management-mobile-app/data-inquiry.md). |
+| Transport status | (No) | You can make this information visible (read-only) by setting up a [data inquiry detour](../supply-chain-management-mobile-app/data-inquiry.md). |
 | Print packing slip | (Yes) | The setting for automatically processing sales packing slips as part of closing the last container for a shipment is supported by using the *Print packing slip asynchronously* process on the [container packing policy](packing-containers.md#packing-policy). |
 | Print container content | (No) | Only automatic printing (as part of the *Container closing* process) can be set up. |
 | Print shipping label | (No) | Only automatic printing (as part of the *Container closing* process) can be set up. |

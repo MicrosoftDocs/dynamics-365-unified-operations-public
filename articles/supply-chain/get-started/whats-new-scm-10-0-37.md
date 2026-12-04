@@ -35,8 +35,8 @@ The following table lists the features that are included in this release. We mig
 | Warehouse management | [Automatically re-wave to add unfulfilled lines to new waves](/dynamics365/release-plan/2023wave2/finance-supply-chain/dynamics365-supply-chain-management/automatically-re-wave-add-unfulfilled-lines-new-waves) | [Automatic rewaving of nonallocated shipment lines](../warehousing/auto-rewave-shipments.md) | Enabled by default |
 | Warehouse management | [Automatically update documents when receiving purchase orders](/dynamics365/release-plan/2023wave2/finance-supply-chain/dynamics365-supply-chain-management/automatically-update-documents-when-receiving-purchase-orders) | [Mark a load as receive complete](../warehousing/inbound-load-handling.md#receive-complete-confirm) | Enabled by default |
 | Warehouse management | Confirm serial numbers during picking | [Batch, serial, and license plate confirmation](../warehousing/batch-and-license-plate-confirmation.md) | Enabled by default |
-| Warehouse management | Warehouse mobile devices workspace | [Warehouse mobile devices workspace](../warehousing/mobile-device-workspace.md) | Enabled by default |
-| Warehouse management | Work user session query range utility tool | [Query data using Warehouse Management mobile app detours](../warehousing/warehouse-app-data-inquiry.md) | Enabled by default |
+| Warehouse management | Warehouse mobile devices workspace | [Warehouse mobile devices workspace](../supply-chain-management-mobile-app/mobile-device-workspace.md) | Enabled by default |
+| Warehouse management | Work user session query range utility tool | [Query data using Warehouse Management mobile app detours](../supply-chain-management-mobile-app/data-inquiry.md) | Enabled by default |
 
 ## Feature enhancements included in this release
 

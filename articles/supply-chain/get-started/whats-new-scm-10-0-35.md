@@ -58,7 +58,7 @@ We have recently added or significantly updated the following help articles. The
 
 | Feature area | New or updated articles |
 |---|---|
-| Warehouse management | [Inspect details of active Warehouse Management mobile app sessions](../warehousing/work-user-sessions.md) |
+| Warehouse management | [Inspect details of active Warehouse Management mobile app sessions](../supply-chain-management-mobile-app/work-user-sessions.md) |
 
 ## Related information
 

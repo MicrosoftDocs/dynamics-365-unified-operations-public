@@ -30,7 +30,7 @@ The following features are included in this release. The feature titles link to 
 
 - [Allow locking the job card touchscreen for sanitization](/dynamics365-release-plan/2020wave1/dynamics365-supply-chain-management/allow-locking-job-card-touchscreen-sanitization)<br> - Learn more in [Configure the production floor execution interface](../production-control/production-floor-execution-configure.md).
 
-- [Capture product variants and tracking dimensions in the warehouse app during load item receiving](/dynamics365-release-plan/2020wave1/dynamics365-supply-chain-management/capture-product-variants-tracking-dimensions-warehousing-app-during-load-item-receiving)<br> - Learn more in [Create and configure mobile device menu items](../warehousing/configure-mobile-devices-warehouse.md).
+- [Capture product variants and tracking dimensions in the warehouse app during load item receiving](/dynamics365-release-plan/2020wave1/dynamics365-supply-chain-management/capture-product-variants-tracking-dimensions-warehousing-app-during-load-item-receiving)<br> - Learn more in [Create and configure mobile device menu items](../supply-chain-management-mobile-app/mobile-device-menu-items.md).
 
 - Cost calculation level (new BOM level)<br> - Learn more in [Cost calculation level](../cost-management/cost-calculation-level.md).
 
@@ -38,9 +38,9 @@ The following features are included in this release. The feature titles link to 
 
 - [IoT intelligence core insights](/dynamics365-release-plan/2020wave1/dynamics365-supply-chain-management/iot-intelligence-core-insights) <br> - Learn more in [IoT Intelligence home page](iot-intelligence-home-page.md).
 
-- [License plate receiving enhancements for the warehouse app (continued)](/dynamics365-release-plan/2020wave1/dynamics365-supply-chain-management/license-plate-receiving-enhancements-warehousing-mobile-app-continued)<br> - Learn more in [License plate receiving via the Warehouse Management mobile app](../warehousing/warehousing-mobile-device-app-license-plate-receiving.md).
+- [License plate receiving enhancements for the warehouse app (continued)](/dynamics365-release-plan/2020wave1/dynamics365-supply-chain-management/license-plate-receiving-enhancements-warehousing-mobile-app-continued)<br> - Learn more in [License plate receiving via the Warehouse Management mobile app](../supply-chain-management-mobile-app/license-plate-receiving.md).
 
-- [Mass deployment for Warehouse mobile app](/dynamics365-release-plan/2020wave1/dynamics365-supply-chain-management/mass-deployment-warehouse-mobile-app)<br> - Learn more in [Install the Warehouse Management mobile app](../warehousing/install-configure-warehouse-management-app.md).
+- [Mass deployment for Warehouse mobile app](/dynamics365-release-plan/2020wave1/dynamics365-supply-chain-management/mass-deployment-warehouse-mobile-app)<br> - Learn more in [Install the Warehouse Management mobile app](../supply-chain-management-mobile-app/install-configure-mobile-app.md).
 
 - [Maximum execution time for the warehouse management on-hand entries cleanup job](/dynamics365-release-plan/2020wave1/dynamics365-supply-chain-management/maximum-execution-time-warehouse-management-on-hand-entries-cleanup-job)<br> - Learn more in [Warehouse management on-hand entries cleanup job](../warehousing/onhand-cleanup.md).
 
