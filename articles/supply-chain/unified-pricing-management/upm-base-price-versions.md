@@ -4,7 +4,7 @@ description: Learn how base price versions work in Unified pricing management, i
 author: sherry-zheng
 ms.author: chuzheng
 ms.topic: article
-ms.date: 12/04/2026
+ms.date: 05/28/2026
 ms.custom: bap-template
 ms.reviewer: kamaybac
 ms.search.form: GUPBasePriceVersion, GUPItemBasePrice
@@ -44,27 +44,9 @@ The following table shows the rules for determining the base price.
 
 | Product type | Industries | How base prices are determined |
 |---|---|---|
-| Traded items that you procure and then sell | Retail, distribution | <ul><li>Unified pricing management calculates item base prices based on prices found on the **Base price versions** page.</li><li>Base prices are calculated by using the following formula: *Base price* = *Vendor list price* &plusmn; *Vendor price term agreement*.</li><li>Within a base-price calculation, the system selects the lowest calculated price for each price type and effective start date group.</li><li>You can activate a calculated item base price. If multiple activated base prices apply, the price engine uses the precedence described in [Selection among activated base prices](#selection-among-activated-base-prices), rather than always selecting the lowest price.</li></ul> |
+| Traded items that you procure and then sell | Retail, distribution | <ul><li>Unified pricing management calculates item base prices based on prices found on the **Base price versions** page.</li><li>IBase prices are calculated by using the following formula: *Base price* = *Vendor list price* &plusmn; *Vendor price term agreement*.<li>If multiple activated base prices apply to the same item, the price engine prioritizes the latest activation date, followed by the latest creation timestamp, inventory-dimension specificity, and finally the lowest price. Starting in version 10.0.48, when dimension-specific pricing precedence is enabled, inventory-dimension specificity is evaluated first. A later effective date alone doesn't give a price higher priority.</li><li>You can activate a calculated item base price. The price engine then uses that calculated price as the base price.</li></ul> |
 | Manufactured items (with BOMs) that use the standard cost model | Manufacturing | <ul><li>Microsoft Dynamics 365 Commerce and Dynamics 365 Supply Chain Management can calculate and activate item cost prices based on [costing versions](../cost-management/costing-versions.md).</li><li>You don't have to maintain item base prices on the **Base price versions** page.</li><li>The price engine uses the active item cost price as the base price.</li><li>Item selling prices are calculated by using the following formula: *Selling price* = *Active calculated item cost (base price)* &plusmn; *Margin component price adjustments*.</li></ul> |
 | Manufactured items (with BOMs) that don't use the standard cost model | Manufacturing | <ul><li>Item base prices are defined on the **Base price versions** page.</li><li>The price engine uses the active item base price as the base price.</li></ul> |
-
-### Selection among activated base prices
-
-Base-price calculation and selection among activated base prices are separate steps. The effective date determines when a price is eligible. A later effective date alone doesn't give a price higher priority.
-
-When multiple activated base prices are eligible and match the item, the price engine normally evaluates them in the following order:
-
-1. Latest activation date.
-2. Latest creation timestamp.
-3. Inventory-dimension specificity.
-4. Lowest converted price.
-
-Starting in version 10.0.48, when dimension-specific pricing precedence is enabled, the price engine evaluates inventory-dimension specificity first, followed by the latest activation date, the latest creation timestamp, and the lowest converted price. If dimension-specific pricing precedence isn't enabled, the activation-date-first order still applies.
-
-> [!NOTE]
-> An open-ended base price can coexist with a subsequently activated price. For equally specific matching records, a more recently activated higher price can take precedence without an expiration date on the older record. Selecting the replacement doesn't necessarily expire or delete the older record, and an older record's continued visibility doesn't mean that it's selected.
->
-> Overlapping vendor source prices can still affect subsequent base-price calculations. Maintain their validity periods separately from selection among activated base prices.
 
 ## Base price determination exception
 
