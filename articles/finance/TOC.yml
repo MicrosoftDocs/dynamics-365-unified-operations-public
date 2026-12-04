@@ -222,6 +222,8 @@
                   href: accounts-payable/vendor-copy.md
                 - name: Apply a payment schedule to the invoice journal
                   href: accounts-payable/payment-invoice-journal.md
+            - name: IRS IRIS 1099 tax reporting overview
+              href: accounts-payable/iris-1099.md
             - name: Accounts payable invoice matching
               items:
                 - name: Three-way matching policies
