@@ -30,7 +30,7 @@ Before you turn on Copilot, review the licensing requirements.
 
 ### Licensing
 
-Users need an eligible Dynamics 365 license to use Copilot in Dynamics 365 ERP apps.
+Users need an eligible Dynamics 365 license and an eligible Microsoft 365 subscription that provides access to Microsoft 365 Copilot Chat.
 
 - **Full users:** Eligible Finance, Supply Chain Management, Commerce, Project Operations, and Human Resources licenses, including Finance Premium and Supply Chain Management Premium, include the basic embedded experience without an additional Microsoft 365 Copilot license.
 - **Microsoft 365 grounding:** An additional eligible Microsoft 365 Copilot entitlement is required for grounding in Microsoft 365 content, such as email, chats, and files.
