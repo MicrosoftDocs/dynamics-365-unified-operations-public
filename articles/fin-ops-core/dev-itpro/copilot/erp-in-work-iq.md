@@ -89,6 +89,78 @@ To allow the Work IQ client, follow these steps.
 
 For more information, see [Allowed MCP clients](mcp/mcp-security.md#allowed-mcp-clients).
 
+### Step 3: Enable ERP data for search in Ask
+
+To make ERP data available for search in Work IQ Ask, the data entities must be available in Dataverse Search. The Ask tool is able to query data from any columns in the selected entities, and able to do fuzzy smart searching over columns selected for indexing in Dataverse Search. Below are the steps to enable this feature for the most commonly used entities for finance and operations apps.
+
+1. Verify the solution package for the **Finance and Operations Virtual Entity** app in your environment is on version `2.20.3624.1` or higher. You can verify this from the environment details page in the [Power Platform admin center](https://admin.powerplatform.microsoft.com). Open the **Dynamics 365 apps** list for the environment and open the details for the app to see the version. Apply the latest updates if needed.
+1. While signed in as a user with System administrator permissions in the Power Platform, open the following link, replacing `<your environment hostname>` with your environment:
+
+   ```http
+   https://<your environment hostname>/main.aspx?pagetype=entityrecord&etn=msdyn_configurationfinopsve
+   ```
+
+   For example, if your environment hostname is `contoso.crm.dynamics.com`, navigate to the following URL:
+
+   ```http
+   https://contoso.crm.dynamics.com/main.aspx?pagetype=entityrecord&etn=msdyn_configurationfinopsve
+   ```
+
+1. Set the **Name** value to `WorkIQ`.
+1. Copy the entire **Configuration JSON** below, and paste it into the **Configuration** field, and **Save**.
+
+Once the record is saved, the virtual entities begin provisioning in your Dataverse environment, indexing the selected columns in Dataverse Search and making them available in Work IQ.
+
+**Configuration JSON**
+
+```json
+[
+  { "PhysicalName": "AssetFixedAssetV2Entity", "Columns": ["FixedAssetNumber", "Name", "SearchName", "SerialNumber", "Make", "Model", "AssetLocationId", "FixedAssetGroupId", "ResponsibleName"] },
+  { "PhysicalName": "BankAccountEntity", "Columns": ["BankAccountId", "Name", "StatementName", "AccountNumber", "IBAN", "SWIFTCode", "RoutingNumber", "ContactName"] },
+  { "PhysicalName": "BatchJobEntity", "Columns": [] },
+  { "PhysicalName": "CustCustomerV3Entity", "Columns": ["CustomerAccount", "OrganizationName", "OrganizationPhoneticName", "PartyNumber", "FullPrimaryAddress", "PrimaryContactEmail"] },
+  { "PhysicalName": "CustomerPostalAddressEntity", "Columns": ["CustomerAccountNumber", "AddressDescription", "AddressStreet", "AddressCity", "AddressState", "FormattedAddress"] },
+  { "PhysicalName": "EcoResProductV2Entity", "Columns": ["ProductNumber", "ProductName", "ProductSearchName", "ProductDescription", "RetailProductCategoryName"] },
+  { "PhysicalName": "EcoResReleasedProductV2Entity", "Columns": ["ItemNumber", "ProductSearchName", "WarehouseMobileDeviceDescriptionLine1", "WarehouseMobileDeviceDescriptionLine2", "ItemModelGroupId"] },
+  { "PhysicalName": "ExpenseJournalHeaderEntity", "Columns": [] },
+  { "PhysicalName": "ExpenseJournalLineEntity", "Columns": [] },
+  { "PhysicalName": "FreeTextInvoiceHeaderEntity", "Columns": [] },
+  { "PhysicalName": "FreeTextInvoiceLineEntity", "Columns": [] },
+  { "PhysicalName": "HcmEmployeeV2Entity", "Columns": ["PersonnelNumber", "Name", "NameAlias", "FirstName", "LastName", "KnownAs", "PrimaryContactEmail", "OfficeLocation"] },
+  { "PhysicalName": "HcmJobEntity", "Columns": ["JobId", "Description", "JobDescription", "FunctionId", "JobFamilyId", "TitleId"] },
+  { "PhysicalName": "HcmPersonAddressEntity", "Columns": ["PartyNumber", "LocationId", "Description", "Street", "City", "State", "ZipCode", "Roles"] },
+  { "PhysicalName": "HcmPositionV2Entity", "Columns": ["PositionId", "Description", "WorkerName", "WorkerPersonnelNumber", "DepartmentNumber", "JobId", "TitleId"] },
+  { "PhysicalName": "HcmWorkerEntity", "Columns": [] },
+  { "PhysicalName": "InventOperationalSiteV2Entity", "Columns": ["SiteId", "SiteName", "FormattedPrimaryAddress", "PrimaryAddressDescription", "PrimaryAddressCity"] },
+  { "PhysicalName": "InventWarehouseEntity", "Columns": ["WarehouseId", "WarehouseName", "FormattedPrimaryAddress", "PrimaryAddressDescription", "OperationalSiteId", "PrimaryAddressCity"] },
+  { "PhysicalName": "LedgerJournalHeaderEntity", "Columns": [] },
+  { "PhysicalName": "LedgerJournalLineEntity", "Columns": [] },
+  { "PhysicalName": "OMLegalEntity", "Columns": ["LegalEntityId", "CompanyName", "Name", "NameAlias", "PartyNumber", "FullPrimaryAddress"] },
+  { "PhysicalName": "OMOperatingUnitEntity", "Columns": ["OperatingUnitNumber", "Name", "NameAlias", "PhoneticName", "ManagerName", "FullPrimaryAddress"] },
+  { "PhysicalName": "ProjContractEntity", "Columns": ["ProjectContractID", "Name", "InvoicingName", "PurposeText", "SalesResponsiblePersonnelNumber", "BankAccount"] },
+  { "PhysicalName": "PurchaseRequisitionHeaderV2Entity", "Columns": [] },
+  { "PhysicalName": "PurchaseRequisitionLineV2Entity", "Columns": [] },
+  { "PhysicalName": "PurchPurchaseOrderHeaderAIEntity", "Columns": ["PurchId", "InvoiceAccount", "CurrencyCode", "PurchStatus", "DataAreaId"] },
+  { "PhysicalName": "PurchPurchaseOrderLineV2Entity", "Columns": [] },
+  { "PhysicalName": "RAssetLocationEntity", "Columns": ["Location", "Name", "SalesTaxCode"] },
+  { "PhysicalName": "SalesInvoiceHeaderV4Entity", "Columns": [] },
+  { "PhysicalName": "SalesInvoiceLineV4Entity", "Columns": [] },
+  { "PhysicalName": "SalesOrderHeaderV4Entity", "Columns": [] },
+  { "PhysicalName": "SalesOrderLineV3Entity", "Columns": [] },
+  { "PhysicalName": "smmContactPersonV2Entity", "Columns": ["ContactPersonId", "ContactPersonName", "SearchName", "KnownAsName", "FirstName", "LastName", "PrimaryEmailAddress", "PrimaryPhoneNumber"] },
+  { "PhysicalName": "SystemUserEntity", "Columns": ["UserID", "UserName", "PersonName", "Alias", "Email", "NetworkDomain", "Company"] },
+  { "PhysicalName": "UnitOfMeasureEntity", "Columns": ["UnitSymbol", "UnitDescription", "NationalCode"] },
+  { "PhysicalName": "VendInvoiceJournalHeaderEntity", "Columns": [] },
+  { "PhysicalName": "VendInvoiceJournalLineEntity", "Columns": [] },
+  { "PhysicalName": "VendorInvoiceHeaderEntity", "Columns": [] },
+  { "PhysicalName": "VendorInvoiceLineEntity", "Columns": [] },
+  { "PhysicalName": "VendVendorPostalAddressEntity", "Columns": ["VendorAccountNumber", "AddressDescription", "AddressStreet", "AddressCity", "AddressStateId", "AddressZipCode", "FormattedAddress"] },
+  { "PhysicalName": "VendVendorV2Entity", "Columns": ["VendorAccountNumber", "VendorOrganizationName", "VendorKnownAsName", "FormattedPrimaryAddress"] },
+  { "PhysicalName": "WMSWarehouseLocationEntity", "Columns": ["WarehouseId", "WarehouseLocationId", "WarehouseAisleId", "WarehouseZoneId", "WarehouseLocationProfileId", "CheckDigits", "ItemNumberInLocation"] }
+]
+
+```
+
 ## Where you can use Dynamics 365 ERP in Work IQ
 
 The following table describes which capabilities are available in each client surface and how to configure each one.
